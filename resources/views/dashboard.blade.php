@@ -44,14 +44,14 @@
     .dash-rank-card { background:#fff; border-radius:2.5rem; padding:2rem; border:1px solid rgba(226,232,240,.8); box-shadow:0 2px 8px rgba(0,0,0,.04); }
     .app-dark .dash-rank-card { background:#182235!important; border-color:#2f3c53!important; }
 
-    .dash-pizza-spotlight { background:linear-gradient(135deg,#fd7e14,#ffc107); border-radius:1.5rem; padding:1.25rem 1.5rem; color:#fff; }
+    .dash-pizza-spotlight { background:linear-gradient(135deg,#15803d,#ffc107); border-radius:1.5rem; padding:1.25rem 1.5rem; color:#fff; }
 
     .dash-rank-bar-track { height:6px; border-radius:999px; background:rgba(226,232,240,.6); overflow:hidden; }
     .app-dark .dash-rank-bar-track { background:rgba(255,255,255,.08)!important; }
     .dash-rank-bar-fill { height:100%; border-radius:999px; transition:width .4s; }
 
     .dash-cat-badge { font-size:9px; font-weight:800; text-transform:uppercase; letter-spacing:.06em; padding:2px 8px; border-radius:999px; }
-    .dash-cat-pizza        { background:rgba(253,126,20,.14); color:#ea580c; }
+    .dash-cat-pizza        { background:rgba(253,126,20,.14); color:#15803d; }
     .dash-cat-hamburguesa  { background:rgba(239,68,68,.12);  color:#dc2626; }
     .dash-cat-alitas       { background:rgba(245,158,11,.14); color:#d97706; }
     .dash-cat-costillas    { background:rgba(239,68,68,.12);  color:#dc2626; }
@@ -85,7 +85,7 @@
                     <p class="text-slate-400 font-bold text-[11px] uppercase tracking-widest italic mb-8">Abre la caja para ver las métricas en tiempo real</p>
                     
                     {{-- Pon aquí la ruta real de tu POS --}}
-                    <a href="/venta/pos" class="inline-block w-full bg-amber-400 hover:bg-amber-500 text-slate-900 font-black py-4 rounded-2xl shadow-lg shadow-amber-100 uppercase italic tracking-tighter transition-all active:scale-95">
+                    <a href="/venta/pos" class="inline-block w-full bg-green-700 hover:bg-green-800 text-slate-900 font-black py-4 rounded-2xl shadow-lg shadow-green-100 uppercase italic tracking-tighter transition-all active:scale-95">
                         Ir al Punto de Venta
                     </a>
                 </div>
@@ -98,7 +98,7 @@
         <div class="flex justify-between items-center bg-white p-6 rounded-[2rem] border border-slate-100 shadow-sm dashboard-board">
             <div>
                 <h1 class="text-3xl font-black text-slate-900 italic tracking-tighter uppercase leading-none">
-                    Resumen de Hoy <span class="text-amber-400">.</span>
+                    Resumen de Hoy <span class="text-yellow-400">.</span>
                 </h1>
                 <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest italic mt-1">
                     {{ now()->format('d M, Y | h:i A') }}
@@ -109,7 +109,7 @@
                     <span class="block text-[9px] font-black text-slate-300 uppercase italic leading-none mb-1">Tickets hoy</span>
                     <span class="text-2xl font-black text-slate-800 italic leading-none">{{ $numVentas }}</span>
                 </div>
-                <div class="bg-amber-400 p-3 rounded-2xl shadow-lg shadow-amber-100 text-slate-900">
+                <div class="bg-green-700 p-3 rounded-2xl shadow-lg shadow-green-100 text-slate-900">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
                 </div>
             </div>
@@ -164,7 +164,7 @@
                 'Papas'       => 'dash-cat-papas',
             ];
             $catColors = [
-                'Pizza'       => '#fd7e14',
+                'Pizza'       => '#15803d',
                 'Hamburguesa' => '#ef4444',
                 'Alitas'      => '#f59e0b',
                 'Costillas'   => '#ef4444',
@@ -178,7 +178,7 @@
             {{-- TOP PIZZAS --}}
             <div class="dash-rank-card">
                 <div class="flex items-center gap-3 mb-5">
-                    <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#fd7e14] to-[#ffc107] flex items-center justify-center shadow-md text-xl shrink-0">🍕</div>
+                    <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#15803d] to-[#ffc107] flex items-center justify-center shadow-md text-xl shrink-0">🍕</div>
                     <div>
                         <h3 class="text-[13px] font-black text-slate-900 italic uppercase tracking-tight leading-none">Pizzas más vendidas</h3>
                         <p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest mt-0.5">Histórico — todas las ventas</p>
@@ -217,7 +217,7 @@
                                     <span class="text-[12px] font-black text-slate-600 italic shrink-0">{{ $p->total }}</span>
                                 </div>
                                 <div class="dash-rank-bar-track ml-6">
-                                    <div class="dash-rank-bar-fill bg-gradient-to-r from-[#fd7e14] to-[#ffc107]" style="width:{{ $pct }}%"></div>
+                                    <div class="dash-rank-bar-fill bg-gradient-to-r from-[#15803d] to-[#ffc107]" style="width:{{ $pct }}%"></div>
                                 </div>
                             </div>
                         @endforeach
@@ -247,7 +247,7 @@
                                 $pct      = round(($prod->total / $maxProd) * 100);
                                 $catKey   = $prod->categoria ?? 'Pizza';
                                 $badgeCls = $catClasses[$catKey] ?? 'dash-cat-pizza';
-                                $barColor = $catColors[$catKey] ?? '#fd7e14';
+                                $barColor = $catColors[$catKey] ?? '#15803d';
                                 $medals   = ['🥇','🥈','🥉'];
                             @endphp
                             <div>

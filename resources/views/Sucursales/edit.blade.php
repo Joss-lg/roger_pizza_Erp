@@ -9,19 +9,19 @@
         @csrf @method('PUT')
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Nombre de Sucursal <span class="text-red-500">*</span></label>
-            <input type="text" name="nombre" value="{{ $sucursal->nombre }}" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none">
+            <input type="text" name="nombre" value="{{ $sucursal->nombre }}" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none">
         </div>
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Dirección <span class="text-red-500">*</span></label>
-            <textarea name="direccion" rows="3" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none resize-none">{{ $sucursal->direccion }}</textarea>
+            <textarea name="direccion" rows="3" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none resize-none">{{ $sucursal->direccion }}</textarea>
         </div>
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Teléfono <span class="text-red-500">*</span></label>
-            <input type="text" name="telefono" value="{{ $sucursal->telefono }}" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none">
+            <input type="text" name="telefono" value="{{ $sucursal->telefono }}" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none">
         </div>
         
         <div class="flex gap-3 pt-4">
-            <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2">Guardar Cambios</button>
+            <button type="submit" class="bg-green-800 hover:bg-green-900 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2">Guardar Cambios</button>
             <a href="{{ route('sucursales.index') }}" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold">Cancelar</a>
         </div>
     </form>

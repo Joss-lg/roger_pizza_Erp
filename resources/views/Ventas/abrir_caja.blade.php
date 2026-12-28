@@ -5,7 +5,7 @@
     <div class="w-full max-w-md p-8 bg-white rounded-lg shadow-xl">
         <div class="text-center mb-8">
             <h2 class="text-2xl font-bold text-gray-800">Iniciar Nuevo Turno</h2>
-            <p class="text-gray-600">Pizzetos POS - Sucursal {{ auth()->user()->sucursal->nombre ?? 'Principal' }}</p>
+            <p class="text-gray-600">Roger Pizzas POS - Sucursal {{ auth()->user()->sucursal->nombre ?? 'Principal' }}</p>
         </div>
 
         <form action="{{ route('flujo.caja.abrir') }}" method="POST">

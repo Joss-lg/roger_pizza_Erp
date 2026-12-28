@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>Pizzetos - ERP</title>
+    <title>Roger Pizzas - ERP</title>
     
 {{-- FAVICON ESTÁNDAR --}}
     <link rel="icon" type="image/png" href="{{ asset('logocelular.png') }}">
@@ -13,7 +13,7 @@
     <link rel="apple-touch-icon" href="{{ asset('logocelular.png') }}">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Pizzetos">
+    <meta name="apple-mobile-web-app-title" content="Roger Pizzas">
 
     {{-- CONFIGURACIÓN PARA ANDROID (PWA) --}}
     <link rel="manifest" href="{{ asset('manifest.json') }}">
@@ -313,14 +313,14 @@
         .app-dark .text-cyan-600 {
             color: #60a5fa !important;
         }
-        .app-dark .bg-amber-400,
-        .app-dark .bg-amber-500,
         .app-dark .bg-\[\#ffc107\] {
             background-color: #d97706 !important;
             color: #fff7ed !important;
         }
         .app-dark .bg-green-500,
         .app-dark .bg-green-600,
+        .app-dark .bg-green-700,
+        .app-dark .bg-green-800,
         .app-dark .bg-\[\#28a745\] {
             background-color: #15803d !important;
             color: #f0fdf4 !important;
@@ -331,13 +331,13 @@
             color: #fef2f2 !important;
         }
         .app-dark .bg-blue-600,
-        .app-dark .bg-\[\#17a2b8\],
+        .app-dark .bg-\[\#eab308\],
         .app-dark .bg-cyan-500 {
             background-color: #0f766e !important;
             color: #ecfeff !important;
         }
-        .app-dark .bg-\[\#fd7e14\] {
-            background-color: #c2410c !important;
+        .app-dark .bg-\[\#15803d\] {
+            background-color: #166534 !important;
             color: #fff7ed !important;
         }
         .app-dark .bg-\[\#343a40\],
@@ -361,7 +361,7 @@
         .app-dark [class*='rounded-'][class*='border'][class*='bg-white'] {
             background-color: var(--app-dark-surface-soft) !important;
         }
-        html.app-dark .pizzetos-card,
+        html.app-dark .roger_pizzas-card,
         html.app-dark .resume-surface,
         html.app-dark .resume-chip,
         html.app-dark .gastos-card,
@@ -391,7 +391,7 @@
             background: var(--app-dark-surface-soft) !important;
             background-color: var(--app-dark-surface-soft) !important;
         }
-        html.app-dark [class*='shadow-amber-'],
+        html.app-dark [class*='shadow-green-'],
         html.app-dark [class*='shadow-blue-'],
         html.app-dark [class*='shadow-purple-'],
         html.app-dark [class*='shadow-emerald-'],
@@ -497,11 +497,11 @@
         }
 
         /* Slots de Rectangular y Barra (fondo naranja) */
-        .app-dark .bg-orange-50 {
+        .app-dark .bg-green-50 {
             background-color: rgba(194, 65, 12, 0.15) !important;
         }
-        .app-dark .border-\[\#fd7e14\] {
-            border-color: #c2410c !important;
+        .app-dark .border-\[\#15803d\] {
+            border-color: #166534 !important;
         }
 
         /* =====================================================
@@ -535,11 +535,11 @@
             color: var(--app-dark-text-soft) !important;
         }
         /* Bloque "Falta Cobrar / Completado / Excede" */
-        .app-dark .bg-orange-50.border-orange-200 {
+        .app-dark .bg-green-50.border-green-200 {
             background-color: rgba(194, 65, 12, 0.12) !important;
             border-color: rgba(194, 65, 12, 0.35) !important;
         }
-        .app-dark .text-orange-700 {
+        .app-dark .text-green-800 {
             color: #fb923c !important;
         }
         /* Labels de métodos de pago */
@@ -667,7 +667,7 @@
             @mouseenter="if(window.innerWidth >= 1024) { sidebarExpanded = true; freezeSidebarScrollSave = false; $nextTick(() => restoreSidebarScroll()); }"
             @mouseleave="if(window.innerWidth >= 1024) { sidebarExpanded = false; }"
 
-            class="fixed inset-y-0 left-0 z-50 bg-amber-400 text-slate-900 transition-all duration-300 ease-in-out transform lg:translate-x-0 flex flex-col justify-between shadow-2xl border-r border-amber-500/20 overflow-hidden">
+            class="fixed inset-y-0 left-0 z-50 bg-green-700 text-slate-900 transition-all duration-300 ease-in-out transform lg:translate-x-0 flex flex-col justify-between shadow-2xl border-r border-green-800/20 overflow-hidden">
             
             {{-- Contenedor superior: Agrupa Logo y Navegación con Scroll propio --}}
             <div class="flex flex-col flex-1 min-h-0 overflow-hidden">
@@ -677,9 +677,9 @@
                     
                     <div class="flex items-center gap-2 logo-container" :class="sidebarExpanded ? '' : 'lg:justify-center'">
                         <div class="sidebar-logo-badge bg-white p-1.5 rounded-xl shadow-sm shrink-0" style="background: #ffffff !important; background-color: #ffffff !important;">
-                            <img src="{{ asset('pizzetos.png') }}" alt="Logo" class="h-7 w-7 lg:h-8 lg:w-8 object-contain bg-white rounded-lg" style="background: #ffffff !important; background-color: #ffffff !important;">
+                            <img src="{{ asset('roger_pizzas.png') }}" alt="Logo" class="h-7 w-7 lg:h-8 lg:w-8 object-contain bg-white rounded-lg" style="background: #ffffff !important; background-color: #ffffff !important;">
                         </div>
-                        <span :class="sidebarExpanded ? 'block' : 'block lg:hidden'" class="sidebar-brand-text text-lg font-black italic tracking-tighter uppercase whitespace-nowrap transition-opacity">Pizzetos</span>
+                        <span :class="sidebarExpanded ? 'block' : 'block lg:hidden'" class="sidebar-brand-text text-lg font-black italic tracking-tighter uppercase whitespace-nowrap transition-opacity">Roger Pizzas</span>
                     </div>
 
                     {{-- Indicador hover (solo visual, el hover del aside controla la expansión) --}}
@@ -697,8 +697,8 @@
                 <nav class="flex-1 overflow-y-auto overflow-x-hidden p-3 space-y-0.5 content-start" x-ref="sidebarNav" x-init="restoreSidebarScroll(); setTimeout(() => restoreSidebarScroll(), 220)" @scroll.passive="saveSidebarScroll($event)">
 
                     @php
-                        $navItem = fn($active) => 'flex items-center px-3 py-2.5 rounded-xl transition-all border ' . ($active ? 'bg-black text-amber-400 shadow-xl border-black/40' : 'text-slate-900 font-bold border-transparent hover:bg-black/8 hover:border-black/[.14] hover:shadow-sm');
-                        $iconWrap = fn($active) => 'w-8 h-8 rounded-xl flex items-center justify-center shrink-0 ' . ($active ? 'bg-amber-400/20' : 'bg-black/[.07]');
+                        $navItem = fn($active) => 'flex items-center px-3 py-2.5 rounded-xl transition-all border ' . ($active ? 'bg-black text-yellow-400 shadow-xl border-black/40' : 'text-slate-900 font-bold border-transparent hover:bg-black/8 hover:border-black/[.14] hover:shadow-sm');
+                        $iconWrap = fn($active) => 'w-8 h-8 rounded-xl flex items-center justify-center shrink-0 ' . ($active ? 'bg-green-700/20' : 'bg-black/[.07]');
                     @endphp
 
                     <p :class="sidebarExpanded ? 'block' : 'block lg:hidden'" class="px-3 pt-2 pb-1.5 text-[9px] font-black text-black/35 uppercase tracking-[0.25em]">Operación</p>
@@ -863,9 +863,9 @@
                                 <svg :class="[sidebarExpanded ? 'block' : 'block lg:hidden', openCat ? 'rotate-180' : '']" class="w-3.5 h-3.5 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M19 9l-7 7-7-7"/></svg>
                             </button>
                             <div x-show="openCat && (sidebarExpanded || window.innerWidth < 1024)" x-cloak x-collapse class="pl-11 pr-3 space-y-0.5 pb-1 mt-0.5" :class="sidebarExpanded ? '' : 'lg:hidden'">
-                                <a href="{{ route('categorias.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('categorias.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">General</a>
-                                <a href="{{ route('pizzas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('pizzas.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Pizzas</a>
-                                <a href="{{ route('especialidades.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('especialidades.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Especialidades</a>
+                                <a href="{{ route('categorias.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('categorias.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">General</a>
+                                <a href="{{ route('pizzas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('pizzas.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Pizzas</a>
+                                <a href="{{ route('especialidades.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('especialidades.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Especialidades</a>
                             </div>
                         </div>
 
@@ -886,15 +886,15 @@
                                 <svg :class="[sidebarExpanded ? 'block' : 'block lg:hidden', openProd ? 'rotate-180' : '']" class="w-3.5 h-3.5 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M19 9l-7 7-7-7"/></svg>
                             </button>
                             <div x-show="openProd && (sidebarExpanded || window.innerWidth < 1024)" x-cloak x-collapse class="pl-11 pr-3 space-y-0.5 pb-1 mt-0.5" :class="sidebarExpanded ? '' : 'lg:hidden'">
-                                <a href="{{ route('alitas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('alitas.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Alitas</a>
-                                <a href="{{ route('costillas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('costillas.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Costillas</a>
-                                <a href="{{ route('hamburguesas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('hamburguesas.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Hamburguesas</a>
-                                <a href="{{ route('papas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('papas.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Papas</a>
-                                <a href="{{ route('mariscos.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('mariscos.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Mariscos</a>
-                                <a href="{{ route('rectangular.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('rectangular.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Rectangular</a>
-                                <a href="{{ route('spaguetty.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('spaguetty.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Spaguetty</a>
-                                <a href="{{ route('refrescos.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('refrescos.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Refrescos</a>
-                                <a href="{{ route('barra.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('barra.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Barra</a>
+                                <a href="{{ route('alitas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('alitas.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Alitas</a>
+                                <a href="{{ route('costillas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('costillas.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Costillas</a>
+                                <a href="{{ route('hamburguesas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('hamburguesas.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Hamburguesas</a>
+                                <a href="{{ route('papas.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('papas.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Papas</a>
+                                <a href="{{ route('mariscos.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('mariscos.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Mariscos</a>
+                                <a href="{{ route('rectangular.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('rectangular.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Rectangular</a>
+                                <a href="{{ route('spaguetty.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('spaguetty.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Spaguetty</a>
+                                <a href="{{ route('refrescos.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('refrescos.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Refrescos</a>
+                                <a href="{{ route('barra.index') }}" @click="handleSidebarNavigation($event)" class="flex items-center gap-2 py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('barra.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Barra</a>
                             </div>
                         </div>
 
@@ -915,10 +915,10 @@
                                 <svg :class="[sidebarExpanded ? 'block' : 'block lg:hidden', openAjustes ? 'rotate-180' : '']" class="w-3.5 h-3.5 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M19 9l-7 7-7-7"/></svg>
                             </button>
                             <div x-show="openAjustes && (sidebarExpanded || window.innerWidth < 1024)" x-cloak x-collapse class="pl-11 pr-3 space-y-0.5 pb-1 mt-0.5" :class="sidebarExpanded ? '' : 'lg:hidden'">
-                                <a href="{{ route('empleados.index') }}" @click="handleSidebarNavigation($event)" class="block py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('empleados.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Personal</a>
-                                <a href="{{ route('cargos.index') }}" @click="handleSidebarNavigation($event)" class="block py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('cargos.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Cargos</a>
-                                <a href="{{ route('sucursales.index') }}" @click="handleSidebarNavigation($event)" class="block py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('sucursales.*') ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Sucursales</a>
-                                <a href="{{ route('ventas.configuracion') }}" @click="handleSidebarNavigation($event)" class="block py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ (request()->routeIs('ventas.configuracion') || request()->is('Conf*')) ? 'bg-black text-amber-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Sistema</a>
+                                <a href="{{ route('empleados.index') }}" @click="handleSidebarNavigation($event)" class="block py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('empleados.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Personal</a>
+                                <a href="{{ route('cargos.index') }}" @click="handleSidebarNavigation($event)" class="block py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('cargos.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Cargos</a>
+                                <a href="{{ route('sucursales.index') }}" @click="handleSidebarNavigation($event)" class="block py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ request()->routeIs('sucursales.*') ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Sucursales</a>
+                                <a href="{{ route('ventas.configuracion') }}" @click="handleSidebarNavigation($event)" class="block py-2 px-3 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all {{ (request()->routeIs('ventas.configuracion') || request()->is('Conf*')) ? 'bg-black text-yellow-400' : 'text-black/70 hover:bg-black/8 hover:translate-x-0.5' }}">Sistema</a>
                             </div>
                         </div>
                     @endif
@@ -926,11 +926,11 @@
             </div>
 
             {{-- Logout Footer --}}
-            <div class="sticky bottom-0 z-10 p-3 border-t border-black/5 shrink-0 bg-amber-400" style="padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));">
+            <div class="sticky bottom-0 z-10 p-3 border-t border-black/5 shrink-0 bg-green-700" style="padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));">
                 <form action="{{ route('logout') }}" method="POST">
                     @csrf
                     <button type="submit" class="w-full flex items-center justify-center px-3 py-3.5 rounded-xl bg-black text-white hover:bg-slate-800 transition-all font-black text-[10px] uppercase tracking-widest italic shadow-xl" :class="sidebarExpanded ? 'gap-2' : 'gap-2 lg:gap-0'">
-                        <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
+                        <svg class="w-4 h-4 text-yellow-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
                         <span :class="sidebarExpanded ? 'block' : 'block lg:hidden'">Cerrar Sesión</span>
 
                     </button>
@@ -947,12 +947,12 @@
                 <div class="flex items-center gap-4">
                     
                     {{-- Botón Hamburger Solo para Móviles (Abre el sidebar flotante) --}}
-                    <button @click="sidebarOpen = true" class="lg:hidden p-2.5 bg-amber-400 rounded-2xl text-slate-900 shadow-sm hover:scale-105 transition-all active:scale-95">
+                    <button @click="sidebarOpen = true" class="lg:hidden p-2.5 bg-green-700 rounded-2xl text-slate-900 shadow-sm hover:scale-105 transition-all active:scale-95">
                         <svg class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M4 6h16M4 12h16m-7 6h7"/></svg>
                     </button>
 
                     <div class="hidden md:block">
-                        <h2 class="text-[10px] font-black text-slate-400 tracking-[0.3em] italic leading-none uppercase">Pizzetos Management</h2>
+                        <h2 class="text-[10px] font-black text-slate-400 tracking-[0.3em] italic leading-none uppercase">Roger Pizzas Management</h2>
                         <p class="text-xs font-bold text-slate-600 mt-1 italic tracking-tighter">By Ollintem Sistema POS</p>
                     </div>
                 </div>
@@ -978,7 +978,7 @@
                         <p class="text-[9px] font-black text-slate-400 uppercase tracking-widest leading-none mb-1">Usuario Activo</p>
                         <p class="text-sm font-black text-gray-900 uppercase italic leading-none tracking-tighter">{{ Auth::user()->nombre ?? 'Admin' }}</p>
                     </div>
-                    <div class="h-11 w-11 bg-amber-400 rounded-2xl flex items-center justify-center font-black text-lg text-slate-900 border-2 border-white shadow-md">
+                    <div class="h-11 w-11 bg-green-700 rounded-2xl flex items-center justify-center font-black text-lg text-slate-900 border-2 border-white shadow-md">
                         {{ substr(Auth::user()->nombre ?? 'A', 0, 1) }}
                     </div>
                 </div>
@@ -1095,7 +1095,7 @@
         }
 
         html.app-dark main .pos-product-card-drink {
-            border-left-color: #17a2b8 !important;
+            border-left-color: #eab308 !important;
         }
 
         html.app-dark main .pos-product-card-direct {

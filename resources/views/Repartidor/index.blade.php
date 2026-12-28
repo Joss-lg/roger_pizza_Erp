@@ -12,7 +12,7 @@
     .app-dark .rep-title   { color: #f1f5f9; }
     .app-dark .rep-sub     { color: #94a3b8; }
     .app-dark .rep-select  { background: #1e293b; color: #f1f5f9; border-color: rgba(255,255,255,.12); }
-    .app-dark .rep-select:focus { border-color: #fd7e14; outline: none; }
+    .app-dark .rep-select:focus { border-color: #15803d; outline: none; }
     .app-dark .rep-divider { border-color: rgba(255,255,255,.06); }
     .app-dark .stat-card   { background: #0f1929; border-color: rgba(255,255,255,.06); }
 
@@ -20,13 +20,13 @@
     html:not(.app-dark) .rep-title   { color: #111827; }
     html:not(.app-dark) .rep-sub     { color: #6b7280; }
     html:not(.app-dark) .rep-select  { background: #fff; color: #111827; border-color: rgba(0,0,0,.15); }
-    html:not(.app-dark) .rep-select:focus { border-color: #fd7e14; outline: none; }
+    html:not(.app-dark) .rep-select:focus { border-color: #15803d; outline: none; }
     html:not(.app-dark) .rep-divider { border-color: rgba(0,0,0,.06); }
     html:not(.app-dark) .stat-card   { background: #f8fafc; border-color: rgba(0,0,0,.06); }
 
     .status-bar-0 { background: linear-gradient(90deg, #64748b, #475569); }
     .status-bar-1 { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
-    .status-bar-2 { background: linear-gradient(90deg, #fd7e14, #fbbf24); }
+    .status-bar-2 { background: linear-gradient(90deg, #15803d, #fbbf24); }
     .status-bar-3 { background: linear-gradient(90deg, #22c55e, #16a34a); }
 
     .rep-card { transition: box-shadow .2s, border-color .2s; }
@@ -39,7 +39,7 @@
     <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
         <div class="flex items-center gap-3">
             <div class="w-11 h-11 rounded-2xl flex items-center justify-center shadow-lg text-2xl shrink-0"
-                 style="background: linear-gradient(135deg,#fd7e14,#ffc107);">🏍️</div>
+                 style="background: linear-gradient(135deg,#15803d,#ffc107);">🏍️</div>
             <div>
                 <h1 class="text-2xl font-black rep-title tracking-tight leading-none">Repartidor</h1>
                 <p class="text-[11px] rep-sub font-bold mt-0.5 uppercase tracking-widest">Domicilios del día</p>
@@ -73,8 +73,8 @@
             <p class="text-[10px] font-black uppercase tracking-widest mt-0.5" style="color:#f59e0b80;">Tomados</p>
         </div>
         <div class="stat-card border rounded-2xl p-3 text-center">
-            <p class="text-2xl font-black" style="color:#fd7e14;" x-text="enCamino"></p>
-            <p class="text-[10px] font-black uppercase tracking-widest mt-0.5" style="color:#fd7e1480;">En camino</p>
+            <p class="text-2xl font-black" style="color:#15803d;" x-text="enCamino"></p>
+            <p class="text-[10px] font-black uppercase tracking-widest mt-0.5" style="color:#15803d80;">En camino</p>
         </div>
         <div class="stat-card border rounded-2xl p-3 text-center">
             <p class="text-2xl font-black" style="color:#22c55e;" x-text="entregados"></p>
@@ -102,7 +102,7 @@
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <template x-for="p in pedidosActivos" :key="p.id_pdomicilio">
             <div class="rep-card rounded-2xl border overflow-hidden flex flex-col"
-                 :class="p._nuevo ? 'ring-2 ring-[#fd7e14] shadow-[0_0_24px_rgba(253,126,20,.2)]' : ''">
+                 :class="p._nuevo ? 'ring-2 ring-[#15803d] shadow-[0_0_24px_rgba(21,128,61,.22)]' : ''">
 
                 {{-- Barra de color de estado --}}
                 <div class="h-1" :class="`status-bar-${p.status_reparto}`"></div>
@@ -112,12 +112,12 @@
                     {{-- Folio + status + hora --}}
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <span class="text-2xl font-black" style="color:#fd7e14;" x-text="'#' + p.id_venta"></span>
+                            <span class="text-2xl font-black" style="color:#15803d;" x-text="'#' + p.id_venta"></span>
                             <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full"
                                   :class="{
                                     'bg-slate-500/15 text-slate-400': p.status_reparto == 0,
-                                    'bg-amber-500/15 text-amber-400': p.status_reparto == 1,
-                                    'bg-orange-500/15 text-orange-400': p.status_reparto == 2,
+                                    'bg-green-800/15 text-yellow-400': p.status_reparto == 1,
+                                    'bg-green-800/15 text-yellow-400': p.status_reparto == 2,
                                     'bg-green-500/15 text-green-400': p.status_reparto == 3,
                                   }"
                                   x-text="['Sin asignar','Tomado','En camino','Entregado'][p.status_reparto]">
@@ -142,12 +142,12 @@
                     {{-- Total + repartidor --}}
                     <div class="flex items-center justify-between border-t rep-divider pt-3">
                         <div x-show="p.repartidor_nombre" class="flex items-center gap-1.5 text-xs rep-sub">
-                            <div class="w-5 h-5 rounded-full bg-[#fd7e14]/20 flex items-center justify-center text-[9px] font-black text-[#fd7e14]"
+                            <div class="w-5 h-5 rounded-full bg-[#15803d]/20 flex items-center justify-center text-[9px] font-black text-[#15803d]"
                                  x-text="(p.repartidor_nombre||'?')[0].toUpperCase()"></div>
                             <span x-text="p.repartidor_nombre"></span>
                         </div>
                         <div x-show="!p.repartidor_nombre" class="text-xs rep-sub opacity-50">Sin asignar</div>
-                        <span class="font-black text-lg" style="color:#fd7e14;" x-text="'$'+Number(p.total).toFixed(2)"></span>
+                        <span class="font-black text-lg" style="color:#15803d;" x-text="'$'+Number(p.total).toFixed(2)"></span>
                     </div>
 
                     {{-- ── ACCIONES ── --}}
@@ -166,7 +166,7 @@
                                 </select>
                                 <button @click="asignar(p)" :disabled="!selections[p.id_pdomicilio]"
                                         class="px-4 py-2.5 rounded-xl font-black text-xs uppercase tracking-wide transition-all disabled:opacity-30 text-white shrink-0"
-                                        style="background: linear-gradient(135deg,#fd7e14,#fbbf24);">
+                                        style="background: linear-gradient(135deg,#15803d,#fbbf24);">
                                     Asignar
                                 </button>
                             </div>
@@ -188,7 +188,7 @@
                                         style="background:#f59e0b;" title="Reasignar">↺</button>
                                 <button @click="salir(p)"
                                         class="px-3 py-2 rounded-xl font-black text-xs text-white shrink-0 transition-all flex items-center gap-1"
-                                        style="background: linear-gradient(135deg,#fd7e14,#e96b00);">
+                                        style="background: linear-gradient(135deg,#15803d,#e96b00);">
                                     🏍️ Camino
                                 </button>
                             </div>

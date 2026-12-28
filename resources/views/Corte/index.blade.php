@@ -77,9 +77,9 @@
 
         <form method="GET" action="{{ route('corte.index') }}" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
             <div class="relative">
-                <input type="month" name="mes" value="{{ $mesSeleccionado }}" class="border border-gray-200 text-gray-600 text-sm rounded-lg px-4 py-2.5 focus:ring-amber-400 focus:border-amber-400 outline-none w-full sm:w-48 font-medium">
+                <input type="month" name="mes" value="{{ $mesSeleccionado }}" class="border border-gray-200 text-gray-600 text-sm rounded-lg px-4 py-2.5 focus:ring-yellow-400 focus:border-green-700 outline-none w-full sm:w-48 font-medium">
             </div>
-            <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-white px-5 py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2 transition-colors shadow-sm cursor-pointer w-full sm:w-auto">
+            <button type="submit" class="bg-green-800 hover:bg-green-900 text-white px-5 py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2 transition-colors shadow-sm cursor-pointer w-full sm:w-auto">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" /></svg>
                 Actualizar
             </button>
@@ -123,7 +123,7 @@
         <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-5 border-l-4 border-l-amber-400 relative overflow-hidden">
             <div class="flex justify-between items-start mb-2">
                 <p class="text-[11px] text-gray-400 font-bold uppercase tracking-wider">Métodos de Pago</p>
-                <div class="p-1.5 bg-amber-50 rounded-lg text-amber-500"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div>
+                <div class="p-1.5 bg-amber-50 rounded-lg text-yellow-500"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div>
             </div>
             <div class="space-y-1.5 text-xs">
                 <div class="flex justify-between"><span class="text-gray-500 flex items-center gap-1">Efectivo:</span> <span class="font-bold text-green-500">${{ number_format($ingresosEfectivo, 2) }}</span></div>
@@ -195,7 +195,7 @@
                     >
                         {{-- Número del día --}}
                         <span class="text-[11px] md:text-[13px] font-black leading-none
-                            {{ $esHoy ? 'text-amber-500' : ($tieneData ? 'cal-day-num-active text-gray-700' : 'cal-day-num-empty text-gray-300') }}">
+                            {{ $esHoy ? 'text-yellow-500' : ($tieneData ? 'cal-day-num-active text-gray-700' : 'cal-day-num-empty text-gray-300') }}">
                             {{ $dia['dia'] }}
                         </span>
 
@@ -241,7 +241,7 @@
             </div>
 
             <div x-show="loading" class="p-12 flex justify-center items-center flex-1 bg-gray-50/50">
-                <svg class="animate-spin h-10 w-10 text-amber-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                <svg class="animate-spin h-10 w-10 text-yellow-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
             </div>
 
             <div x-show="!loading" class="flex-1 overflow-y-auto p-6 bg-gray-50/50">
@@ -310,10 +310,10 @@
 
                 <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
                     <div class="border-b flex text-center">
-                        <button @click="tab = 'ingresos'" :class="tab === 'ingresos' ? 'border-amber-500 text-amber-600 bg-amber-50/30' : 'border-transparent text-gray-500 hover:bg-gray-50'" class="flex-1 py-4 text-sm font-bold border-b-2 transition-colors">
+                        <button @click="tab = 'ingresos'" :class="tab === 'ingresos' ? 'border-green-800 text-amber-600 bg-amber-50/30' : 'border-transparent text-gray-500 hover:bg-gray-50'" class="flex-1 py-4 text-sm font-bold border-b-2 transition-colors">
                             Detalle de Ingresos (<span x-text="datos.lista_ingresos.length"></span>)
                         </button>
-                        <button @click="tab = 'gastos'" :class="tab === 'gastos' ? 'border-amber-500 text-amber-600 bg-amber-50/30' : 'border-transparent text-gray-500 hover:bg-gray-50'" class="flex-1 py-4 text-sm font-bold border-b-2 transition-colors">
+                        <button @click="tab = 'gastos'" :class="tab === 'gastos' ? 'border-green-800 text-amber-600 bg-amber-50/30' : 'border-transparent text-gray-500 hover:bg-gray-50'" class="flex-1 py-4 text-sm font-bold border-b-2 transition-colors">
                             Detalle de Gastos (<span x-text="datos.lista_gastos.length"></span>)
                         </button>
                     </div>

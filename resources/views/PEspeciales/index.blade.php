@@ -49,7 +49,7 @@
                                 <tr class="border-b border-gray-100 hover:bg-cyan-50/30 transition-colors">
                                     <td class="p-4">
                                         <span class="block font-black text-black text-[15px]">{{ \Carbon\Carbon::parse($esp->fecha_entrega)->format('d/m/Y') }}</span>
-                                        <span class="text-[#17a2b8] font-bold">{{ \Carbon\Carbon::parse($esp->fecha_entrega)->format('h:i A') }}</span>
+                                        <span class="text-[#eab308] font-bold">{{ \Carbon\Carbon::parse($esp->fecha_entrega)->format('h:i A') }}</span>
                                     </td>
                                     <td class="p-4">
                                         <span class="block font-black text-gray-800">#{{ str_pad($esp->id_venta, 5, '0', STR_PAD_LEFT) }}</span>
@@ -73,7 +73,7 @@
                                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                                             </button>
 
-                                            <button @click="abrirCobro({{ json_encode($esp) }})" class="bg-[#17a2b8] hover:bg-[#138496] text-white px-3 py-2.5 rounded-lg font-bold shadow-sm transition-all text-[11px] uppercase tracking-wider flex items-center gap-1">
+                                            <button @click="abrirCobro({{ json_encode($esp) }})" class="bg-[#eab308] hover:bg-[#ca8a04] text-white px-3 py-2.5 rounded-lg font-bold shadow-sm transition-all text-[11px] uppercase tracking-wider flex items-center gap-1">
                                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                                 Entregar
                                             </button>
@@ -91,7 +91,7 @@
 
     <div x-show="modalCobrar" x-cloak class="fixed inset-0 bg-black/40 z-[100] flex items-center justify-center p-4 backdrop-blur-sm">
         <div class="bg-white rounded-2xl shadow-2xl w-[400px] flex flex-col overflow-hidden" @click.away="modalCobrar = false">
-            <div class="bg-[#17a2b8] p-5 flex justify-between items-center text-white">
+            <div class="bg-[#eab308] p-5 flex justify-between items-center text-white">
                 <h2 class="text-lg font-black uppercase italic tracking-wider">Liquidar Pedido #<span x-text="pedidoActual?.id_venta"></span></h2>
                 <button @click="modalCobrar = false" class="hover:text-gray-200 font-black text-2xl leading-none">&times;</button>
             </div>
@@ -128,7 +128,7 @@
 
     <div x-show="modalAbono" x-cloak class="fixed inset-0 bg-black/40 z-[100] flex items-center justify-center p-4 backdrop-blur-sm">
         <div class="bg-white rounded-2xl shadow-2xl w-[450px] flex flex-col overflow-hidden" @click.away="modalAbono = false">
-            <div class="bg-amber-400 p-5 flex justify-between items-center text-black">
+            <div class="bg-green-700 p-5 flex justify-between items-center text-black">
                 <h2 class="text-lg font-black uppercase italic tracking-wider">Abonar a Pedido #<span x-text="pedidoActual?.id_venta"></span></h2>
                 <button @click="modalAbono = false" class="hover:text-gray-800 font-black text-2xl leading-none">&times;</button>
             </div>
@@ -150,17 +150,17 @@
                     
                     <div class="flex items-center gap-3">
                         <label class="w-20 text-[11px] font-black text-slate-500 uppercase">Efectivo $</label>
-                        <input type="number" step="0.1" min="0" x-model.number="abonos.efectivo" placeholder="0.00" class="flex-1 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 font-black text-[#28a745] focus:outline-none focus:border-amber-400 transition-colors">
+                        <input type="number" step="0.1" min="0" x-model.number="abonos.efectivo" placeholder="0.00" class="flex-1 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 font-black text-[#28a745] focus:outline-none focus:border-green-700 transition-colors">
                     </div>
                     <div class="flex items-center gap-3">
                         <label class="w-20 text-[11px] font-black text-slate-500 uppercase">Tarjeta $</label>
-                        <input type="number" step="0.1" min="0" x-model.number="abonos.tarjeta" placeholder="0.00" class="flex-1 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 font-black text-[#28a745] focus:outline-none focus:border-amber-400 transition-colors">
+                        <input type="number" step="0.1" min="0" x-model.number="abonos.tarjeta" placeholder="0.00" class="flex-1 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 font-black text-[#28a745] focus:outline-none focus:border-green-700 transition-colors">
                     </div>
                     <div class="flex items-center gap-3">
                         <label class="w-20 text-[11px] font-black text-slate-500 uppercase">Transf. $</label>
                         <div class="flex-1 flex gap-2">
-                            <input type="number" step="0.1" min="0" x-model.number="abonos.transferencia" placeholder="0.00" class="w-1/2 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 font-black text-[#28a745] focus:outline-none focus:border-amber-400 transition-colors">
-                            <input type="text" x-model="abonos.referencia" placeholder="Ref." class="w-1/2 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 text-sm font-bold text-slate-600 focus:outline-none focus:border-[#17a2b8] transition-colors">
+                            <input type="number" step="0.1" min="0" x-model.number="abonos.transferencia" placeholder="0.00" class="w-1/2 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 font-black text-[#28a745] focus:outline-none focus:border-green-700 transition-colors">
+                            <input type="text" x-model="abonos.referencia" placeholder="Ref." class="w-1/2 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 text-sm font-bold text-slate-600 focus:outline-none focus:border-[#eab308] transition-colors">
                         </div>
                     </div>
                     <p class="text-[10px] text-red-500 font-bold mt-2 text-center" x-show="getTotalAbono() > pedidoActual?.restante">El abono no puede ser mayor al dinero restante</p>

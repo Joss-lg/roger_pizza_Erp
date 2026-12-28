@@ -18,7 +18,7 @@ return new class extends Migration
 
             $table->foreign('id_clie')->references('id_clie')->on('Clientes');
             $table->foreign('id_dir')->references('id_dir')->on('Direcciones');
-            $table->foreign('id_venta')->references('id_venta')->on('Venta');
+            $table->foreign('id_venta')->references('id_venta')->on('Venta')->onDelete('cascade');
         });
     }
 

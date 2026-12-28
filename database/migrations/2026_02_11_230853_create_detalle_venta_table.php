@@ -34,7 +34,7 @@ return new class extends Migration
             $table->json('pizza_mitad')->nullable();
             
             // Llaves foráneas con nombres de tablas corregidos (CamelCase)
-            $table->foreign('id_venta')->references('id_venta')->on('Venta');
+            $table->foreign('id_venta')->references('id_venta')->on('Venta')->onDelete('cascade');
             $table->foreign('id_hamb')->references('id_hamb')->on('Hamburguesas');
             $table->foreign('id_cos')->references('id_cos')->on('Costillas');
             $table->foreign('id_alis')->references('id_alis')->on('Alitas');

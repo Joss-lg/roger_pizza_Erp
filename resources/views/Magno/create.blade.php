@@ -9,24 +9,24 @@
         @csrf
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Especialidad <span class="text-red-500">*</span></label>
-            <select name="id_especialidad" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none bg-white">
+            <select name="id_especialidad" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none bg-white">
                 <option value="" disabled selected>Selecciona una especialidad</option>
                 @foreach($especialidades as $esp) <option value="{{ $esp->id_esp }}">{{ $esp->nombre }}</option> @endforeach
             </select>
         </div>
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Refresco <span class="text-red-500">*</span></label>
-            <select name="id_refresco" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none bg-white">
+            <select name="id_refresco" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none bg-white">
                 <option value="" disabled selected>Selecciona un refresco</option>
                 @foreach($refrescos as $ref) <option value="{{ $ref->id_refresco }}">{{ $ref->nombre }}</option> @endforeach
             </select>
         </div>
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Precio ($) <span class="text-red-500">*</span></label>
-            <input type="number" step="0.01" name="precio" required placeholder="Ej. 259.99" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none">
+            <input type="number" step="0.01" name="precio" required placeholder="Ej. 259.99" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none">
         </div>
         <div class="flex gap-3 pt-4">
-            <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2">Guardar Producto</button>
+            <button type="submit" class="bg-green-800 hover:bg-green-900 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2">Guardar Producto</button>
             <a href="{{ route('magno.index') }}" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold">Cancelar</a>
         </div>
     </form>

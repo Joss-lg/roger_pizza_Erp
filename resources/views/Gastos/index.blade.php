@@ -264,11 +264,11 @@
                 @csrf
                 <div>
                     <label class="block text-[11px] font-medium text-gray-500 uppercase tracking-wide mb-1">Descripción <span class="text-red-500">*</span></label>
-                    <input type="text" name="descripcion" required placeholder="Ej. Compra de jitomate..." class="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm text-gray-800 placeholder-gray-400 outline-none focus:ring-1 focus:ring-amber-400 focus:border-amber-400">
+                    <input type="text" name="descripcion" required placeholder="Ej. Compra de jitomate..." class="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm text-gray-800 placeholder-gray-400 outline-none focus:ring-1 focus:ring-yellow-400 focus:border-green-700">
                 </div>
                 <div>
                     <label class="block text-[11px] font-medium text-gray-500 uppercase tracking-wide mb-1">Monto ($) <span class="text-red-500">*</span></label>
-                    <input type="number" step="0.01" name="precio" required placeholder="0.00" class="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm text-gray-800 placeholder-gray-400 outline-none focus:ring-1 focus:ring-amber-400 focus:border-amber-400">
+                    <input type="number" step="0.01" name="precio" required placeholder="0.00" class="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm text-gray-800 placeholder-gray-400 outline-none focus:ring-1 focus:ring-yellow-400 focus:border-green-700">
                 </div>
                 <div class="pt-1">
                     <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-[#eab308] hover:bg-[#ca8a04] text-white font-semibold py-2.5 px-4 rounded-xl transition-colors text-sm">

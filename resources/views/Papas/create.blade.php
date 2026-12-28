@@ -9,21 +9,21 @@
         @csrf
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Tipo de Orden <span class="text-red-500">*</span></label>
-            <input type="text" name="orden" required placeholder="Ej. Papas a la Francesa, Papas Gajo..." class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none">
+            <input type="text" name="orden" required placeholder="Ej. Papas a la Francesa, Papas Gajo..." class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none">
         </div>
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Precio ($) <span class="text-red-500">*</span></label>
-            <input type="number" step="0.01" name="precio" required placeholder="Ej. 45.00" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none">
+            <input type="number" step="0.01" name="precio" required placeholder="Ej. 45.00" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none">
         </div>
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Categoría <span class="text-red-500">*</span></label>
-            <select name="id_cat" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 outline-none bg-white">
+            <select name="id_cat" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 outline-none bg-white">
                 <option value="" disabled selected>Selecciona una categoría</option>
                 @foreach($categorias as $cat) <option value="{{ $cat->id_cat }}">{{ $cat->descripcion }}</option> @endforeach
             </select>
         </div>
         <div class="flex gap-3 pt-4">
-            <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2">Guardar Papas</button>
+            <button type="submit" class="bg-green-800 hover:bg-green-900 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2">Guardar Papas</button>
             <a href="{{ route('papas.index') }}" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold">Cancelar</a>
         </div>
     </form>

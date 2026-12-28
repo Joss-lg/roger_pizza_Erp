@@ -10,42 +10,28 @@ class UsuarioAdminSeeder extends Seeder
 {
     public function run(): void
     {
-        // 1. Insertamos el Cargo (quitamos los timestamps que dan error)
-        // Si ya existe el ID 1, lo ignoramos para que no falle por duplicado
-        $cargoExiste = DB::table('cargos')->where('id_ca', 1)->first();
-        
-        if (!$cargoExiste) {
-            DB::table('cargos')->insert([
-                'id_ca' => 1,
-                'nombre' => 'Administrador',
+        $sucursal = DB::table('Sucursal')->first();
+        $id_suc = $sucursal
+            ? $sucursal->id_suc
+            : DB::table('Sucursal')->insertGetId([
+                'nombre'    => 'Principal',
+                'direccion' => 'Dirección por definir',
+                'telefono'  => '',
+            ]);
+
+        if (!DB::table('Empleados')->where('nickName', 'admin')->exists()) {
+            DB::table('Empleados')->insert([
+                'nombre'    => 'Administrador',
+                'direccion' => '',
+                'telefono'  => '',
+                'id_ca'     => 1,
+                'id_suc'    => $id_suc,
+                'nickName'  => 'admin',
+                'password'  => Hash::make('admin123'),
+                'status'    => 1,
             ]);
         }
 
-        // 2. Buscamos o creamos la sucursal (Tabla: Sucursal)
-        $sucursal = DB::table('Sucursal')->first();
-        $id_suc = $sucursal ? $sucursal->id_suc : DB::table('Sucursal')->insertGetId([
-            'nombre' => 'Miraflores',
-            'direccion' => 'Dirección Conocida',
-            'telefono' => '5500000000',
-        ]);
-
-        // 3. Insertamos el empleado (Tabla: Empleados)
-        // Nota: Asegúrate de que los nombres de las columnas sean id_ca e id_suc
-        DB::table('Empleados')->insert([
-            'nombre' => 'Josue Lazaro',
-            'direccion' => 'Dirección de prueba',
-            'telefono' => '1234567890',
-            'id_ca' => 1, 
-            'id_suc' => $id_suc,
-            'nickName' => 'admin@pizzetos.com',
-            'password' => Hash::make('password'), 
-            'status' => 1,
-        ]);
-
-        $this->command->info('¡Perfecto! Se creó el cargo y el administrador sin errores de timestamps.');
+        $this->command->info('Administrador creado: usuario "admin" / password "admin123"');
     }
 }
-
-
-
-

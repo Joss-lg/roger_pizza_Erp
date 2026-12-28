@@ -60,7 +60,7 @@
         </div>
         
         <div class="flex gap-3">
-            <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2">Guardar Cargo</button>
+            <button type="submit" class="bg-green-800 hover:bg-green-900 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2">Guardar Cargo</button>
             <a href="{{ route('cargos.index') }}" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold">Cancelar</a>
         </div>
     </form>

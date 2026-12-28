@@ -31,23 +31,23 @@ html.app-dark .clie-table tr:hover td { background:rgba(255,255,255,0.04)!import
 .clie-btn-blue:hover   { background:rgba(59,130,246,.2);color:#1d4ed8; }
 .clie-btn-red    { background:rgba(239,68,68,.1);color:#dc2626; }
 .clie-btn-red:hover    { background:rgba(239,68,68,.2);color:#b91c1c; }
-.clie-btn-orange { background:rgba(253,126,20,.1);color:#ea580c; }
-.clie-btn-orange:hover { background:rgba(253,126,20,.2);color:#c2410c; }
+.clie-btn-orange { background:rgba(21,128,61,.12);color:#15803d; }
+.clie-btn-orange:hover { background:rgba(21,128,61,.22);color:#166534; }
 html.app-dark .clie-btn-green  { background:rgba(34,197,94,.12)!important;color:#4ade80!important; }
 html.app-dark .clie-btn-green:hover  { background:rgba(34,197,94,.22)!important; }
 html.app-dark .clie-btn-blue   { background:rgba(59,130,246,.12)!important;color:#60a5fa!important; }
 html.app-dark .clie-btn-blue:hover   { background:rgba(59,130,246,.22)!important; }
 html.app-dark .clie-btn-red    { background:rgba(239,68,68,.12)!important;color:#f87171!important; }
 html.app-dark .clie-btn-red:hover    { background:rgba(239,68,68,.22)!important; }
-html.app-dark .clie-btn-orange { background:rgba(253,126,20,.12)!important;color:#fb923c!important; }
-html.app-dark .clie-btn-orange:hover { background:rgba(253,126,20,.22)!important; }
+html.app-dark .clie-btn-orange { background:rgba(74,222,128,.14)!important;color:#4ade80!important; }
+html.app-dark .clie-btn-orange:hover { background:rgba(74,222,128,.24)!important; }
 
 /* ── Search input ── */
 .clie-search { background:rgba(248,250,252,0.8);border:1.5px solid rgba(226,232,240,0.7);border-radius:12px;padding:9px 14px 9px 40px;font-size:13px;outline:none;transition:border-color .15s,box-shadow .15s;width:100%; }
-.clie-search:focus { border-color:#fd7e14;box-shadow:0 0 0 3px rgba(253,126,20,.1); }
+.clie-search:focus { border-color:#15803d;box-shadow:0 0 0 3px rgba(21,128,61,.12); }
 html.app-dark .clie-search { background:rgba(255,255,255,0.06)!important;border-color:rgba(255,255,255,0.12)!important;color:#f1f5f9!important; }
 html.app-dark .clie-search::placeholder { color:#475569!important; }
-html.app-dark .clie-search:focus { border-color:#fd7e14!important; }
+html.app-dark .clie-search:focus { border-color:#15803d!important; }
 
 /* ── Stats chip ── */
 .clie-stat { display:flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700; }
@@ -72,8 +72,8 @@ html.app-dark .clie-search:focus { border-color:#fd7e14!important; }
     $totalActivos   = $clientes->total() > 0 ? $clientes->getCollection()->where('status', 1)->count() : 0;
     $totalInactivos = $clientes->total() > 0 ? $clientes->getCollection()->where('status', 0)->count() : 0;
     $avatarColors = [
-        'bg-orange-500','bg-blue-500','bg-purple-500','bg-green-500',
-        'bg-rose-500','bg-cyan-500','bg-amber-500','bg-indigo-500',
+        'bg-green-800','bg-blue-500','bg-purple-500','bg-green-500',
+        'bg-rose-500','bg-cyan-500','bg-green-800','bg-indigo-500',
     ];
 @endphp
 
@@ -98,7 +98,7 @@ html.app-dark .clie-search:focus { border-color:#fd7e14!important; }
 
             {{-- Title + stats --}}
             <div class="flex items-start gap-4">
-                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#fd7e14] to-[#ffc107] flex items-center justify-center shadow-md shrink-0">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#15803d] to-[#ffc107] flex items-center justify-center shadow-md shrink-0">
                     <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                 </div>
                 <div>
@@ -136,7 +136,7 @@ html.app-dark .clie-search:focus { border-color:#fd7e14!important; }
                 </form>
 
                 <a href="{{ route('clientes.create') }}"
-                   class="bg-gradient-to-r from-[#fd7e14] to-[#ffc107] text-white w-full sm:w-auto px-5 py-2.5 rounded-xl text-sm font-black flex items-center justify-center gap-2 shadow-md hover:shadow-lg hover:brightness-105 transition-all whitespace-nowrap">
+                   class="bg-gradient-to-r from-[#15803d] to-[#ffc107] text-white w-full sm:w-auto px-5 py-2.5 rounded-xl text-sm font-black flex items-center justify-center gap-2 shadow-md hover:shadow-lg hover:brightness-105 transition-all whitespace-nowrap">
                     <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
                     Nuevo Cliente
                 </a>
@@ -368,8 +368,8 @@ html.app-dark .clie-search:focus { border-color:#fd7e14!important; }
                 <div class="space-y-2 max-h-48 overflow-y-auto mb-6 pr-1">
                     <template x-for="dir in direccionesActivas" :key="dir.id_dir">
                         <div class="border border-gray-100 rounded-xl p-3.5 relative bg-gray-50 flex gap-3">
-                            <div class="w-8 h-8 rounded-lg bg-orange-50 flex items-center justify-center shrink-0 mt-0.5">
-                                <svg class="w-4 h-4 text-orange-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <div class="w-8 h-8 rounded-lg bg-green-50 flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                             </div>
                             <div class="flex-1 min-w-0">
                                 <p class="text-sm font-bold text-gray-800" x-text="dir.calle"></p>
@@ -395,29 +395,29 @@ html.app-dark .clie-search:focus { border-color:#fd7e14!important; }
                     @csrf
                     <div>
                         <label class="block text-xs font-bold text-gray-500 mb-1.5 uppercase tracking-wide">Calle y número</label>
-                        <input type="text" name="calle" required placeholder="Ej. Av. Principal 123" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-100 transition-all">
+                        <input type="text" name="calle" required placeholder="Ej. Av. Principal 123" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-green-700 focus:ring-2 focus:ring-amber-100 transition-all">
                     </div>
                     <div class="grid grid-cols-2 gap-3">
                         <div>
                             <label class="block text-xs font-bold text-gray-500 mb-1.5 uppercase tracking-wide">Manzana</label>
-                            <input type="text" name="manzana" placeholder="Mzna" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-100 transition-all">
+                            <input type="text" name="manzana" placeholder="Mzna" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-green-700 focus:ring-2 focus:ring-amber-100 transition-all">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-gray-500 mb-1.5 uppercase tracking-wide">Lote</label>
-                            <input type="text" name="lote" placeholder="Lote" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-100 transition-all">
+                            <input type="text" name="lote" placeholder="Lote" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-green-700 focus:ring-2 focus:ring-amber-100 transition-all">
                         </div>
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-gray-500 mb-1.5 uppercase tracking-wide">Colonia</label>
-                        <input type="text" name="colonia" placeholder="Colonia" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-100 transition-all">
+                        <input type="text" name="colonia" placeholder="Colonia" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-green-700 focus:ring-2 focus:ring-amber-100 transition-all">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-gray-500 mb-1.5 uppercase tracking-wide">Referencia</label>
-                        <input type="text" name="referencia" placeholder="Punto de referencia" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-100 transition-all">
+                        <input type="text" name="referencia" placeholder="Punto de referencia" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm outline-none focus:border-green-700 focus:ring-2 focus:ring-amber-100 transition-all">
                     </div>
                     <div class="flex justify-end gap-3 pt-4 border-t mt-2 pb-4">
                         <button type="button" @click="mostrarModalDirecciones = false" class="px-5 py-2.5 rounded-xl font-bold text-sm text-gray-600 bg-gray-100 hover:bg-gray-200 transition-colors">Cerrar</button>
-                        <button type="submit" class="px-5 py-2.5 rounded-xl font-black text-sm text-white bg-gradient-to-r from-[#fd7e14] to-[#ffc107] shadow-md hover:brightness-105 transition-all">Agregar</button>
+                        <button type="submit" class="px-5 py-2.5 rounded-xl font-black text-sm text-white bg-gradient-to-r from-[#15803d] to-[#ffc107] shadow-md hover:brightness-105 transition-all">Agregar</button>
                     </div>
                 </form>
             </div>

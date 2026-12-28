@@ -23,15 +23,15 @@
     <div class="px-4 pt-4 space-y-4 max-w-lg mx-auto">
         <template x-for="p in pedidos" :key="p.id_pdomicilio">
             <div class="slide-up rounded-3xl overflow-hidden"
-                 :class="p._nuevo ? 'ring-2 ring-[#fd7e14]' : ''"
+                 :class="p._nuevo ? 'ring-2 ring-[#15803d]' : ''"
                  style="background: #131c2e; border: 1px solid rgba(255,255,255,.07);">
 
                 {{-- Banda superior con degradado de estado --}}
                 <div class="h-1.5 w-full"
                      :class="{
                         'bg-gradient-to-r from-slate-600 to-slate-500': p.status_reparto == 0,
-                        'bg-gradient-to-r from-amber-500 to-amber-400': p.status_reparto == 1,
-                        'bg-gradient-to-r from-[#fd7e14] to-amber-400': p.status_reparto == 2,
+                        'bg-gradient-to-r from-green-800 to-green-700': p.status_reparto == 1,
+                        'bg-gradient-to-r from-[#15803d] to-green-700': p.status_reparto == 2,
                         'bg-gradient-to-r from-green-500 to-emerald-400': p.status_reparto == 3,
                      }">
                 </div>
@@ -41,13 +41,13 @@
                     {{-- Folio prominente --}}
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2.5">
-                            <div class="bg-[#fd7e14]/15 border border-[#fd7e14]/30 rounded-2xl px-3 py-1.5 flex items-center gap-1.5">
-                                <span class="text-[10px] font-black text-[#fd7e14]/60 uppercase tracking-widest">#</span>
-                                <span class="text-2xl font-black text-[#fd7e14] leading-none tracking-tight"
+                            <div class="bg-[#15803d]/15 border border-[#15803d]/30 rounded-2xl px-3 py-1.5 flex items-center gap-1.5">
+                                <span class="text-[10px] font-black text-[#15803d]/60 uppercase tracking-widest">#</span>
+                                <span class="text-2xl font-black text-[#15803d] leading-none tracking-tight"
                                       x-text="p.id_venta"></span>
                             </div>
                             <span x-show="p._nuevo" x-cloak
-                                  class="text-[9px] font-black bg-[#fd7e14] text-white px-2 py-0.5 rounded-full uppercase tracking-wider animate-pulse">
+                                  class="text-[9px] font-black bg-[#15803d] text-white px-2 py-0.5 rounded-full uppercase tracking-wider animate-pulse">
                                 Nuevo
                             </span>
                         </div>
@@ -61,7 +61,7 @@
                         <div class="flex flex-col items-center gap-1">
                             <div class="w-8 h-8 rounded-full flex items-center justify-center text-xs font-black transition-all"
                                  :class="p.status_reparto >= 1
-                                    ? (p.status_reparto == 1 ? 'bg-amber-500 text-white pulse-ring' : 'bg-amber-500/30 text-amber-400')
+                                    ? (p.status_reparto == 1 ? 'bg-green-800 text-white pulse-ring' : 'bg-green-800/30 text-yellow-400')
                                     : 'bg-white/[.08] text-slate-600'">
                                 <template x-if="p.status_reparto > 1">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
@@ -71,20 +71,20 @@
                                 </template>
                             </div>
                             <span class="text-[9px] font-black uppercase tracking-wider"
-                                  :class="p.status_reparto >= 1 ? 'text-amber-400' : 'text-slate-600'">
+                                  :class="p.status_reparto >= 1 ? 'text-yellow-400' : 'text-slate-600'">
                                 Tomado
                             </span>
                         </div>
 
                         {{-- Línea 1→2 --}}
                         <div class="flex-1 h-0.5 mb-4 mx-1 transition-all"
-                             :class="p.status_reparto >= 2 ? 'bg-[#fd7e14]' : 'bg-white/[.08]'"></div>
+                             :class="p.status_reparto >= 2 ? 'bg-[#15803d]' : 'bg-white/[.08]'"></div>
 
                         {{-- Paso 2: En camino --}}
                         <div class="flex flex-col items-center gap-1">
                             <div class="w-8 h-8 rounded-full flex items-center justify-center text-xs font-black transition-all"
                                  :class="p.status_reparto >= 2
-                                    ? (p.status_reparto == 2 ? 'bg-[#fd7e14] text-white pulse-ring' : 'bg-[#fd7e14]/30 text-orange-400')
+                                    ? (p.status_reparto == 2 ? 'bg-[#15803d] text-white pulse-ring' : 'bg-[#15803d]/30 text-yellow-400')
                                     : 'bg-white/[.08] text-slate-600'">
                                 <template x-if="p.status_reparto > 2">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
@@ -96,7 +96,7 @@
                                 </template>
                             </div>
                             <span class="text-[9px] font-black uppercase tracking-wider"
-                                  :class="p.status_reparto >= 2 ? 'text-orange-400' : 'text-slate-600'">
+                                  :class="p.status_reparto >= 2 ? 'text-yellow-400' : 'text-slate-600'">
                                 En camino
                             </span>
                         </div>
@@ -149,7 +149,7 @@
                     {{-- Total --}}
                     <div class="flex items-center justify-between bg-white/[.04] rounded-2xl px-4 py-3">
                         <span class="text-xs text-slate-400 font-bold uppercase tracking-widest">Total a cobrar</span>
-                        <span class="font-black text-[#fd7e14] text-xl" x-text="'$' + Number(p.total).toFixed(2)"></span>
+                        <span class="font-black text-[#15803d] text-xl" x-text="'$' + Number(p.total).toFixed(2)"></span>
                     </div>
 
                     {{-- ── BOTÓN DE ACCIÓN ── --}}
@@ -158,7 +158,7 @@
                     <template x-if="p.status_reparto == 0">
                         <button @click="tomar(p)" :disabled="p._loading"
                                 class="w-full py-4 rounded-2xl font-black text-sm uppercase tracking-widest flex items-center justify-center gap-2.5 transition-all"
-                                style="background: linear-gradient(135deg, #fd7e14, #ffc107); color: #000;">
+                                style="background: linear-gradient(135deg, #15803d, #ffc107); color: #000;">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
                             </svg>
@@ -170,7 +170,7 @@
                     <template x-if="p.status_reparto == 1 && p.id_repartidor == {{ $user->id_emp }}">
                         <button @click="salir(p)" :disabled="p._loading"
                                 class="w-full py-4 rounded-2xl font-black text-sm uppercase tracking-widest flex items-center justify-center gap-2.5 transition-all text-white"
-                                style="background: linear-gradient(135deg, #fd7e14, #e96b00);">
+                                style="background: linear-gradient(135deg, #15803d, #e96b00);">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M19 7c0-1.1-.9-2-2-2h-3l2 4h3c1.1 0 2-.9 2-2zM4.5 11H2v2h2.09A5.004 5.004 0 002 17c0 2.76 2.24 5 5 5s5-2.24 5-5c0-.34-.04-.67-.1-1H14v-1.5l-1-3H9.5L8 11H4.5zm2.5 8c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm10-1c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm0-6c-2.21 0-4 1.79-4 4h2c0-1.1.9-2 2-2v-2z"/>
                             </svg>

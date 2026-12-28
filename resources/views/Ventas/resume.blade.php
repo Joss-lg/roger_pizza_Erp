@@ -5,13 +5,13 @@
 <style>
     [x-cloak] { display: none !important; }
     
-    /* Variables de diseño Pizzetos */
+    /* Variables de diseño Roger Pizzas */
     :root {
-        --pizzetos-amber: #fbbf24;
-        --pizzetos-radius: 20px;
+        --roger_pizzas-amber: #fbbf24;
+        --roger_pizzas-radius: 20px;
     }
 
-    .pizzetos-table-header {
+    .roger_pizzas-table-header {
         font-weight: 900 !important;
         font-style: italic !important;
         text-transform: uppercase !important;
@@ -123,7 +123,7 @@
         box-shadow: inset 0 0 0 1px rgba(47,60,83,0.45), 0 18px 36px rgba(0,0,0,0.18) !important;
     }
 
-    html.app-dark .resume-page-shell .pizzetos-table-header,
+    html.app-dark .resume-page-shell .roger_pizzas-table-header,
     html.app-dark .resume-page-shell thead tr,
     html.app-dark .resume-page-shell thead th {
         background-color: #131c2e !important;
@@ -216,21 +216,21 @@
             </div>
 
             <form action="{{ route('ventas.resume') }}" method="GET" class="w-full lg:w-auto grid grid-cols-1 md:grid-cols-[minmax(180px,1fr)_minmax(190px,1fr)_auto] items-center gap-3">
-            <select name="fecha" class="border border-gray-200 text-gray-700 font-bold rounded-2xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 bg-slate-50 min-w-[160px]">
+            <select name="fecha" class="border border-gray-200 text-gray-700 font-bold rounded-2xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-yellow-400 bg-slate-50 min-w-[160px]">
                 <option value="hoy" {{ ($filtroFecha ?? 'hoy') == 'hoy' ? 'selected' : '' }}>Hoy</option>
                 <option value="semana" {{ ($filtroFecha ?? '') == 'semana' ? 'selected' : '' }}>Esta semana</option>
                 <option value="mes" {{ ($filtroFecha ?? '') == 'mes' ? 'selected' : '' }}>Este mes</option>
                 <option value="todos" {{ ($filtroFecha ?? '') == 'todos' ? 'selected' : '' }}>Todos los registros</option>
             </select>
 
-            <select name="estado" class="border border-gray-200 text-gray-700 font-bold rounded-2xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 bg-slate-50 min-w-[160px]">
+            <select name="estado" class="border border-gray-200 text-gray-700 font-bold rounded-2xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-yellow-400 bg-slate-50 min-w-[160px]">
                 <option value="todos" {{ ($filtroEstado ?? 'todos') == 'todos' ? 'selected' : '' }}>Todos los estados</option>
                 <option value="0" {{ ($filtroEstado ?? '') == '0' ? 'selected' : '' }}>Esperando / Abierta</option>
                 <option value="1" {{ ($filtroEstado ?? '') == '1' ? 'selected' : '' }}>Pagado</option>
                 <option value="3" {{ ($filtroEstado ?? '') == '3' ? 'selected' : '' }}>Cancelado</option>
             </select>
 
-            <button type="submit" class="bg-amber-400 hover:bg-amber-500 text-black px-6 py-3 rounded-2xl text-sm font-black italic uppercase tracking-tighter flex items-center justify-center gap-2 transition-all shadow-md active:scale-95">
+            <button type="submit" class="bg-green-700 hover:bg-green-800 text-black px-6 py-3 rounded-2xl text-sm font-black italic uppercase tracking-tighter flex items-center justify-center gap-2 transition-all shadow-md active:scale-95">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
                 Actualizar
             </button>
@@ -250,7 +250,7 @@
         <div class="overflow-x-auto border border-gray-100 rounded-[30px] shadow-inner bg-slate-50/50">
             <table class="w-full text-left border-collapse">
                 <thead>
-                    <tr class="bg-slate-100/60 border-b border-gray-200 pizzetos-table-header">
+                    <tr class="bg-slate-100/60 border-b border-gray-200 roger_pizzas-table-header">
                         <th class="px-6 py-5">Folio Virtual</th>
                         <th class="px-6 py-5">Fecha / Hora</th>
                         <th class="px-6 py-5">Atendió</th>
@@ -432,7 +432,7 @@
     <div x-show="modalCortesia" x-cloak class="fixed inset-0 bg-black/60 z-[150] flex items-center justify-center p-4 backdrop-blur-sm"
          @keydown.enter.window="if(modalCortesia) confirmarCortesia()">
         <div class="bg-white rounded-2xl shadow-2xl w-[380px]" @click.away="modalCortesia = false; _pendingCortesia = null;">
-            <div class="bg-amber-500 p-5 rounded-t-2xl flex justify-between items-center text-white">
+            <div class="bg-green-800 p-5 rounded-t-2xl flex justify-between items-center text-white">
                 <div>
                     <p class="text-[10px] font-black uppercase tracking-widest opacity-80">Autorización Requerida</p>
                     <h3 class="font-black text-[18px] uppercase italic tracking-wide leading-tight">Aplicar Descuento</h3>
@@ -450,7 +450,7 @@
                            x-model="cortesiaPassInput"
                            @keydown.enter="confirmarCortesia()"
                            placeholder="Contraseña..."
-                           class="w-full border-2 border-gray-200 rounded-xl py-3 px-4 text-[14px] font-bold focus:outline-none focus:border-amber-400 transition-colors">
+                           class="w-full border-2 border-gray-200 rounded-xl py-3 px-4 text-[14px] font-bold focus:outline-none focus:border-green-700 transition-colors">
                     <p x-show="cortesiaPassError" x-text="cortesiaPassError" class="text-red-500 text-xs font-bold mt-2" x-cloak></p>
                 </div>
             </div>
@@ -460,7 +460,7 @@
                     Cancelar
                 </button>
                 <button @click="confirmarCortesia()"
-                        class="flex-1 font-black bg-amber-500 hover:bg-amber-600 text-white rounded-xl py-3 uppercase italic tracking-wide transition-colors">
+                        class="flex-1 font-black bg-green-800 hover:bg-green-900 text-white rounded-xl py-3 uppercase italic tracking-wide transition-colors">
                     Confirmar
                 </button>
             </div>
@@ -482,15 +482,15 @@
                 {{-- BOTONES DE DESCUENTO --}}
                 <div class="grid grid-cols-3 gap-2 mb-4">
                     <button @click="cortesia = 0; autoFillAfterCortesia()" :class="cortesia === 0 ? 'bg-slate-800 text-white' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'" class="py-2.5 rounded-xl font-black text-[10px] uppercase tracking-widest transition-colors shadow-sm">Sin Descuento</button>
-                    <button @click="pedirCortesia(40)" :class="cortesia === 40 ? 'bg-amber-500 text-white' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'" class="py-2.5 rounded-xl font-black text-[10px] uppercase tracking-widest transition-colors shadow-sm">Descuento 40%</button>
-                    <button @click="pedirCortesia(100)" :class="cortesia === 100 ? 'bg-amber-500 text-white' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'" class="py-2.5 rounded-xl font-black text-[10px] uppercase tracking-widest transition-colors shadow-sm">Descuento 100%</button>
+                    <button @click="pedirCortesia(40)" :class="cortesia === 40 ? 'bg-green-800 text-white' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'" class="py-2.5 rounded-xl font-black text-[10px] uppercase tracking-widest transition-colors shadow-sm">Descuento 40%</button>
+                    <button @click="pedirCortesia(100)" :class="cortesia === 100 ? 'bg-green-800 text-white' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'" class="py-2.5 rounded-xl font-black text-[10px] uppercase tracking-widest transition-colors shadow-sm">Descuento 100%</button>
                 </div>
 
                 <div class="text-[10px] font-black text-slate-400 uppercase italic mb-1 tracking-widest">Total a Cobrar</div>
                 <div class="font-black text-slate-900 text-5xl leading-none tracking-tighter italic" x-text="'$' + getGranTotal().toFixed(2)"></div>
                 
                 {{-- Muestra el subtotal tachado si hay cortesía --}}
-                <div x-show="cortesia > 0" class="text-sm font-bold text-amber-500 mt-2" x-cloak>
+                <div x-show="cortesia > 0" class="text-sm font-bold text-yellow-500 mt-2" x-cloak>
                     Subtotal Original: <span class="line-through" x-text="'$' + total_pago.toFixed(2)"></span> (-<span x-text="cortesia"></span>%)
                 </div>
 
@@ -501,16 +501,16 @@
 
             {{-- OCULTA LOS PAGOS SI ES 100% CORTESÍA --}}
             <div class="flex-1 overflow-y-auto p-6 bg-slate-50/50 space-y-4" x-show="cortesia !== 100">
-                <div class="border-2 rounded-[25px] overflow-hidden transition-all bg-white" :class="pagos.efectivo.activo ? 'border-amber-400 shadow-lg shadow-amber-50' : 'border-slate-100'">
+                <div class="border-2 rounded-[25px] overflow-hidden transition-all bg-white" :class="pagos.efectivo.activo ? 'border-green-700 shadow-lg shadow-green-50' : 'border-slate-100'">
                     <label class="flex items-center gap-3 p-4 cursor-pointer select-none">
-                        <input type="checkbox" x-model="pagos.efectivo.activo" @change="autoFillPago('efectivo')" class="w-5 h-5 rounded-lg border-gray-300 text-amber-400 focus:ring-amber-400">
+                        <input type="checkbox" x-model="pagos.efectivo.activo" @change="autoFillPago('efectivo')" class="w-5 h-5 rounded-lg border-gray-300 text-yellow-400 focus:ring-yellow-400">
                         <span class="font-black italic uppercase text-xs text-slate-700">Efectivo</span>
                     </label>
                     <div x-show="pagos.efectivo.activo" class="px-5 pb-5 pt-1 space-y-4">
                         <div class="grid grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-[9px] font-black text-slate-400 uppercase mb-1 italic">Monto</label>
-                                <input type="number" step="0.01" min="0" x-model.number="pagos.efectivo.monto" class="w-full border-2 border-slate-100 rounded-xl px-4 py-2 text-sm font-black focus:outline-none focus:border-amber-400">
+                                <input type="number" step="0.01" min="0" x-model.number="pagos.efectivo.monto" class="w-full border-2 border-slate-100 rounded-xl px-4 py-2 text-sm font-black focus:outline-none focus:border-green-700">
                             </div>
                             <div>
                                 <label class="block text-[9px] font-black text-green-500 uppercase mb-1 italic">Recibido</label>
@@ -520,27 +520,27 @@
                     </div>
                 </div>
 
-                <div class="border-2 rounded-[25px] overflow-hidden transition-all bg-white" :class="pagos.tarjeta.activo ? 'border-amber-400 shadow-lg shadow-amber-50' : 'border-slate-100'">
+                <div class="border-2 rounded-[25px] overflow-hidden transition-all bg-white" :class="pagos.tarjeta.activo ? 'border-green-700 shadow-lg shadow-green-50' : 'border-slate-100'">
                     <label class="flex items-center gap-3 p-4 cursor-pointer select-none">
-                        <input type="checkbox" x-model="pagos.tarjeta.activo" @change="autoFillPago('tarjeta')" class="w-5 h-5 rounded-lg border-gray-300 text-amber-400 focus:ring-amber-400">
+                        <input type="checkbox" x-model="pagos.tarjeta.activo" @change="autoFillPago('tarjeta')" class="w-5 h-5 rounded-lg border-gray-300 text-yellow-400 focus:ring-yellow-400">
                         <span class="font-black italic uppercase text-xs text-slate-700">Tarjeta</span>
                     </label>
                     <div x-show="pagos.tarjeta.activo" class="px-5 pb-5 pt-1">
                         <label class="block text-[9px] font-black text-slate-400 uppercase mb-1 italic">Monto Tarjeta</label>
-                        <input type="number" step="0.01" min="0" x-model.number="pagos.tarjeta.monto" class="w-full border-2 border-slate-100 rounded-xl px-4 py-2 text-sm font-black focus:outline-none focus:border-amber-400">
+                        <input type="number" step="0.01" min="0" x-model.number="pagos.tarjeta.monto" class="w-full border-2 border-slate-100 rounded-xl px-4 py-2 text-sm font-black focus:outline-none focus:border-green-700">
                     </div>
                 </div>
 
-                <div class="border-2 rounded-[25px] overflow-hidden transition-all bg-white" :class="pagos.transferencia.activo ? 'border-amber-400 shadow-lg shadow-amber-50' : 'border-slate-100'">
+                <div class="border-2 rounded-[25px] overflow-hidden transition-all bg-white" :class="pagos.transferencia.activo ? 'border-green-700 shadow-lg shadow-green-50' : 'border-slate-100'">
                     <label class="flex items-center gap-3 p-4 cursor-pointer select-none">
-                        <input type="checkbox" x-model="pagos.transferencia.activo" @change="autoFillPago('transferencia')" class="w-5 h-5 rounded-lg border-gray-300 text-amber-400 focus:ring-amber-400">
+                        <input type="checkbox" x-model="pagos.transferencia.activo" @change="autoFillPago('transferencia')" class="w-5 h-5 rounded-lg border-gray-300 text-yellow-400 focus:ring-yellow-400">
                         <span class="font-black italic uppercase text-xs text-slate-700">Transferencia</span>
                     </label>
                     <div x-show="pagos.transferencia.activo" class="px-5 pb-5 pt-1 space-y-3">
                         <div class="grid grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-[9px] font-black text-slate-400 uppercase mb-1 italic">Monto</label>
-                                <input type="number" step="0.01" min="0" x-model.number="pagos.transferencia.monto" class="w-full border-2 border-slate-100 rounded-xl px-4 py-2 text-sm font-black focus:outline-none focus:border-amber-400">
+                                <input type="number" step="0.01" min="0" x-model.number="pagos.transferencia.monto" class="w-full border-2 border-slate-100 rounded-xl px-4 py-2 text-sm font-black focus:outline-none focus:border-green-700">
                             </div>
                             <div>
                                 <label class="block text-[9px] font-black text-blue-500 uppercase mb-1 italic">Referencia</label>
@@ -602,7 +602,7 @@
                     
                     window.open(
                         '/venta/pos/ticket/' + id, 
-                        'TicketPizzetos', 
+                        'TicketRoger Pizzas', 
                         `width=${width},height=${height},left=${left},top=${top},toolbar=no,location=no,status=no,menubar=no,scrollbars=yes,resizable=yes`
                     );
                 },

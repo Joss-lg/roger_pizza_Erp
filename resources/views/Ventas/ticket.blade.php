@@ -289,7 +289,7 @@
     <div class="printer-machine">
         <div class="printer-top-row">
             <div class="printer-brand">
-                <img src="{{ asset('pizzetos.png') }}" alt="Pizzetos" style="height:28px;width:auto;object-fit:contain;filter:brightness(0) invert(1);vertical-align:middle;">
+                <img src="{{ asset('roger_pizzas.png') }}" alt="Roger Pizzas" style="height:28px;width:auto;object-fit:contain;filter:brightness(0) invert(1);vertical-align:middle;">
             </div>
             <div class="printer-folio">
                 <div class="printer-folio-label">Folio</div>
@@ -338,7 +338,7 @@
 
             {{-- Encabezado --}}
             <div class="text-center mb-1">
-                <img src="{{ asset('pizzetos.png') }}" alt="Pizzetos Logo" class="ticket-logo">
+                <img src="{{ asset('roger_pizzas.png') }}" alt="Roger Pizzas Logo" class="ticket-logo">
                 <div style="font-size: 12px;">TICKET DE VENTA</div>
                 <div class="font-bold mt-1" style="font-size: 16px;">
                     FOLIO: {{ str_pad($venta->id_venta, STR_PAD_LEFT) }}

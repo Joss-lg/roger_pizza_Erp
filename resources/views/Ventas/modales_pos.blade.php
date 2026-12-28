@@ -107,29 +107,29 @@
         <div class="p-6 overflow-y-auto flex-1">
             <p class="font-bold text-gray-800 mb-3">1. Selecciona el tamaño:</p>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-                <div class="border rounded-lg p-3 text-center cursor-pointer hover:border-orange-500">
+                <div class="border rounded-lg p-3 text-center cursor-pointer hover:border-green-700">
                     <p class="font-bold text-sm">Chica</p><p class="text-green-600 font-black text-xs">$180.00</p>
                 </div>
-                <div class="border border-orange-500 bg-orange-50 rounded-lg p-3 text-center cursor-pointer">
+                <div class="border border-green-700 bg-green-50 rounded-lg p-3 text-center cursor-pointer">
                     <p class="font-bold text-sm">Mediana</p><p class="text-green-600 font-black text-xs">$255.00</p>
                 </div>
-                <div class="border rounded-lg p-3 text-center cursor-pointer hover:border-orange-500">
+                <div class="border rounded-lg p-3 text-center cursor-pointer hover:border-green-700">
                     <p class="font-bold text-sm">Grande</p><p class="text-green-600 font-black text-xs">$315.00</p>
                 </div>
-                <div class="border rounded-lg p-3 text-center cursor-pointer hover:border-orange-500">
+                <div class="border rounded-lg p-3 text-center cursor-pointer hover:border-green-700">
                     <p class="font-bold text-sm">Familiar</p><p class="text-green-600 font-black text-xs">$375.00</p>
                 </div>
             </div>
             <p class="font-bold text-gray-800 mb-3">2. Selecciona los ingredientes:</p>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4">
-                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-orange-50">Jamón</button>
-                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-orange-50">Pepperoni</button>
-                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-orange-50">Salchicha</button>
-                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-orange-50">Tocino</button>
-                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-orange-50">Champiñón</button>
-                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-orange-50">Cebolla</button>
-                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-orange-50">Jalapeño</button>
-                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-orange-50">Queso</button>
+                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-green-50">Jamón</button>
+                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-green-50">Pepperoni</button>
+                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-green-50">Salchicha</button>
+                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-green-50">Tocino</button>
+                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-green-50">Champiñón</button>
+                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-green-50">Cebolla</button>
+                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-green-50">Jalapeño</button>
+                <button class="border rounded py-2 text-sm text-gray-700 hover:bg-green-50">Queso</button>
             </div>
         </div>
         <div class="p-4 border-t bg-gray-50 flex gap-3">
@@ -149,7 +149,7 @@
             </select>
             <div x-show="id_clie !== ''" class="space-y-2 max-h-40 overflow-y-auto">
                 <template x-for="dir in direcciones.filter(d => d.id_clie == id_clie)" :key="dir.id_dir">
-                    <label class="flex items-start gap-2 p-3 border rounded cursor-pointer" :class="id_dir == dir.id_dir ? 'border-orange-500 bg-orange-50' : ''">
+                    <label class="flex items-start gap-2 p-3 border rounded cursor-pointer" :class="id_dir == dir.id_dir ? 'border-green-700 bg-green-50' : ''">
                         <input type="radio" :value="dir.id_dir" x-model="id_dir" class="mt-1">
                         <div><p class="font-bold text-sm" x-text="dir.calle"></p><p class="text-xs text-gray-500" x-text="dir.colonia"></p></div>
                     </label>

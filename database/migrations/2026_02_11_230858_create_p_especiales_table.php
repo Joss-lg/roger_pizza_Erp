@@ -21,7 +21,7 @@ return new class extends Migration
             $table->datetime('fecha_entrega')->nullable();
             $table->integer('status')->default(1);
 
-            $table->foreign('id_venta')->references('id_venta')->on('Venta');
+            $table->foreign('id_venta')->references('id_venta')->on('Venta')->onDelete('cascade');
             $table->foreign('id_dir')->references('id_dir')->on('Direcciones');
             $table->foreign('id_clie')->references('id_clie')->on('Clientes');
         });

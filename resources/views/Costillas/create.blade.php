@@ -18,18 +18,18 @@
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Tipo de Orden <span class="text-red-500">*</span></label>
             <input type="text" name="orden" required placeholder="Ej. Medio Costillar, Costillar Entero..." 
-                   class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 focus:border-amber-400 outline-none text-gray-600 bg-white transition-all">
+                   class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 focus:border-green-700 outline-none text-gray-600 bg-white transition-all">
         </div>
 
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Precio ($) <span class="text-red-500">*</span></label>
             <input type="number" step="0.01" name="precio" required placeholder="Ej. 180.00" 
-                   class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 focus:border-amber-400 outline-none text-gray-600 bg-white transition-all">
+                   class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 focus:border-green-700 outline-none text-gray-600 bg-white transition-all">
         </div>
 
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-2">Categoría <span class="text-red-500">*</span></label>
-            <select name="id_cat" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-amber-400 focus:border-amber-400 outline-none text-gray-600 bg-white transition-all">
+            <select name="id_cat" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-yellow-400 focus:border-green-700 outline-none text-gray-600 bg-white transition-all">
                 <option value="" disabled selected>Selecciona una categoría</option>
                 @foreach($categorias as $cat)
                     <option value="{{ $cat->id_cat }}">{{ $cat->descripcion }}</option>
@@ -38,7 +38,7 @@
         </div>
 
         <div class="flex items-center gap-3 pt-4">
-            <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2 transition-colors shadow-sm cursor-pointer">
+            <button type="submit" class="bg-green-800 hover:bg-green-900 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2 transition-colors shadow-sm cursor-pointer">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4" />
                 </svg>

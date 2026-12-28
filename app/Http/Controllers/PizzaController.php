@@ -15,7 +15,7 @@ class PizzaController extends Controller
     {
         $pizzas = DB::table('Pizzas')
             ->join('Especialidades', 'Pizzas.id_esp', '=', 'Especialidades.id_esp')
-            ->join('TamanosPizza', 'Pizzas.id_tamano', '=', 'TamanosPizza.id_tamañop')
+            ->join('TamanosPizza', 'Pizzas.id_tamano_pizza', '=', 'TamanosPizza.id_tamano_pizza')
             ->join('CategoriasProd', 'Pizzas.id_cat', '=', 'CategoriasProd.id_cat')
             ->select(
                 'Pizzas.id_pizza', 
@@ -47,13 +47,13 @@ class PizzaController extends Controller
     {
         $request->validate([
             'id_esp' => 'required|integer', 
-            'id_tamano' => 'required|integer', 
+            'id_tamano_pizza' => 'required|integer', 
             'id_cat' => 'required|integer'
         ]);
 
         DB::table('Pizzas')->insert([
             'id_esp' => $request->id_esp, 
-            'id_tamano' => $request->id_tamano, 
+            'id_tamano_pizza' => $request->id_tamano_pizza,
             'id_cat' => $request->id_cat
         ]);
 
@@ -85,13 +85,13 @@ class PizzaController extends Controller
     {
         $request->validate([
             'id_esp' => 'required|integer', 
-            'id_tamano' => 'required|integer', 
+            'id_tamano_pizza' => 'required|integer', 
             'id_cat' => 'required|integer'
         ]);
         
         DB::table('Pizzas')->where('id_pizza', $id)->update([
             'id_esp' => $request->id_esp,
-            'id_tamano' => $request->id_tamano,
+            'id_tamano_pizza' => $request->id_tamano_pizza,
             'id_cat' => $request->id_cat
         ]);
         

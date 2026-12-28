@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sin acceso — Pizzetos</title>
+    <title>Sin acceso — Roger Pizzas</title>
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body {
@@ -77,7 +77,7 @@
 </head>
 <body>
     <div class="card">
-        <img src="{{ asset('pizzetos.png') }}" alt="Pizzetos" class="logo">
+        <img src="{{ asset('roger_pizzas.png') }}" alt="Roger Pizzas" class="logo">
 
         <div class="icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"

@@ -16,7 +16,7 @@ return new class extends Migration
             $table->decimal('monto', 10, 2);
             $table->string('referencia', 100)->nullable();
 
-            $table->foreign('id_venta')->references('id_venta')->on('Venta');
+            $table->foreign('id_venta')->references('id_venta')->on('Venta')->onDelete('cascade');
             $table->foreign('id_metpago')->references('id_metpago')->on('MetodosPago');
         });
     }

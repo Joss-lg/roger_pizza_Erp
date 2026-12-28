@@ -10,7 +10,7 @@
     }
 
     html.app-dark .orders-route-panel h3 {
-        color: #fd7e14 !important;
+        color: #15803d !important;
         border-color: #475569 !important;
     }
 
@@ -49,7 +49,7 @@
             <p class="text-sm text-gray-500 mt-1">Control de pedidos locales y envíos a domicilio</p>
         </div>
         <div class="text-right">
-            <span class="block text-2xl font-black text-[#fd7e14]" x-text="currentTime"></span>
+            <span class="block text-2xl font-black text-[#15803d]" x-text="currentTime"></span>
             <span class="text-xs text-gray-500 font-bold uppercase tracking-widest">Hora Local</span>
         </div>
     </div>
@@ -69,7 +69,7 @@
 
                 <template x-for="p in pedidosPorEnviar" :key="p.id_venta">
                     <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-4 hover:shadow-md transition-shadow relative overflow-hidden"
-                         :class="p.tipo_servicio == 3 ? 'border-l-4 border-l-[#fd7e14]' : (p.tipo_servicio == 1 ? 'border-l-4 border-l-blue-500' : 'border-l-4 border-l-purple-500')">
+                         :class="p.tipo_servicio == 3 ? 'border-l-4 border-l-[#15803d]' : (p.tipo_servicio == 1 ? 'border-l-4 border-l-blue-500' : 'border-l-4 border-l-purple-500')">
                         
                         <div class="absolute top-0 right-0 bg-gray-100 px-3 py-1 rounded-bl-lg font-black text-[13px]" :class="tiempoTranscurrido(p.fecha_hora) > 30 ? 'text-red-600 bg-red-50' : 'text-gray-700'">
                             Espera: <span x-text="tiempoTranscurrido(p.fecha_hora)"></span> min
@@ -77,7 +77,7 @@
                         
                         <h4 class="font-black text-[18px] text-gray-900 mb-1 mt-1">Ticket #<span x-text="p.id_venta"></span></h4>
                         <p class="font-bold text-[15px] mb-3 leading-none" 
-                           :class="p.tipo_servicio == 3 ? 'text-[#fd7e14]' : (p.tipo_servicio == 1 ? 'text-blue-600' : 'text-purple-600')" 
+                           :class="p.tipo_servicio == 3 ? 'text-[#15803d]' : (p.tipo_servicio == 1 ? 'text-blue-600' : 'text-purple-600')" 
                            x-text="formatearNombre(p)">
                         </p>
 
@@ -102,7 +102,7 @@
                             <form :action="`/venta/pedidos/${p.id_venta}/status`" method="POST" class="flex gap-2">
                                 @csrf @method('PUT')
                                 <input type="hidden" name="accion" value="en_camino">
-                                <input type="text" name="repartidor" required placeholder="Nombre del repartidor..." class="flex-1 border border-gray-300 rounded text-sm font-bold px-3 py-2.5 focus:ring-[#fd7e14] focus:border-[#fd7e14] outline-none bg-white shadow-inner">
+                                <input type="text" name="repartidor" required placeholder="Nombre del repartidor..." class="flex-1 border border-gray-300 rounded text-sm font-bold px-3 py-2.5 focus:ring-[#15803d] focus:border-[#15803d] outline-none bg-white shadow-inner">
                                 <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 px-4 rounded text-[13px] shadow transition-colors flex items-center gap-1 shrink-0">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path></svg> Enviar
                                 </button>
@@ -124,20 +124,20 @@
             </div>
         </div>
 
-        <div class="orders-route-panel bg-orange-50 rounded-2xl p-5 border border-orange-200 shadow-inner">
-            <h3 class="font-black text-[18px] text-orange-800 mb-4 flex items-center gap-2 border-b border-orange-200 pb-3">
-                <svg class="w-6 h-6 text-[#fd7e14]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
+        <div class="orders-route-panel bg-green-50 rounded-2xl p-5 border border-green-200 shadow-inner">
+            <h3 class="font-black text-[18px] text-green-800 mb-4 flex items-center gap-2 border-b border-green-200 pb-3">
+                <svg class="w-6 h-6 text-[#15803d]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
                 En Camino (<span x-text="pedidosEnCamino.length"></span>)
             </h3>
             
             <div class="space-y-4">
                 <template x-if="pedidosEnCamino.length === 0">
-                    <div class="orders-route-empty text-center py-10 text-orange-400 font-medium">Ningún pedido está en ruta actualmente.</div>
+                    <div class="orders-route-empty text-center py-10 text-yellow-400 font-medium">Ningún pedido está en ruta actualmente.</div>
                 </template>
 
                 <template x-for="p in pedidosEnCamino" :key="p.id_venta">
-                    <div class="orders-route-card bg-white rounded-xl shadow-sm border border-orange-200 p-4 border-l-4 border-l-[#fd7e14] hover:shadow-md transition-shadow relative overflow-hidden">
-                        <div class="absolute top-0 right-0 bg-orange-100 text-orange-800 px-3 py-1 rounded-bl-lg font-black text-[13px] flex items-center gap-1">
+                    <div class="orders-route-card bg-white rounded-xl shadow-sm border border-green-200 p-4 border-l-4 border-l-[#15803d] hover:shadow-md transition-shadow relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-green-100 text-green-800 px-3 py-1 rounded-bl-lg font-black text-[13px] flex items-center gap-1">
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                             <span x-text="tiempoTranscurrido(p.fecha_hora)"></span> min totales
                         </div>
@@ -145,14 +145,14 @@
                         <h4 class="font-black text-[18px] text-gray-900 mb-1 mt-1">Ticket #<span x-text="p.id_venta"></span></h4>
                         <p class="font-bold text-gray-700 text-[15px] mb-3 leading-none" x-text="formatearNombre(p)"></p>
 
-                        <div class="orders-route-info bg-orange-50 border border-orange-100 rounded-lg p-3 mb-4 text-sm text-gray-700">
-                            <p class="font-black text-[#fd7e14] text-[15px] flex items-center gap-2 mb-1.5">
+                        <div class="orders-route-info bg-green-50 border border-green-100 rounded-lg p-3 mb-4 text-sm text-gray-700">
+                            <p class="font-black text-[#15803d] text-[15px] flex items-center gap-2 mb-1.5">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
                                 <span x-text="'Repartidor: ' + p.repartidorAsignado"></span>
                             </p>
                             <p class="font-medium text-gray-500 text-xs mb-2 italic" x-text="'Se fue a las ' + p.horaSalida"></p>
                             
-                            <p class="flex items-start gap-1.5 text-xs text-gray-600 border-t border-orange-100 pt-2">
+                            <p class="flex items-start gap-1.5 text-xs text-gray-600 border-t border-green-100 pt-2">
                                 <svg class="w-3.5 h-3.5 text-gray-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path></svg>
                                 <span x-html="formatearDetalle(p)"></span>
                             </p>

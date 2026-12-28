@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>@yield('title', 'Repartidor') — Pizzetos</title>
+    <title>@yield('title', 'Repartidor') — Roger Pizzas</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
     <style>
@@ -29,8 +29,8 @@
 {{-- Navbar mínimo --}}
 <header class="sticky top-0 z-50 bg-[#0b1220]/95 backdrop-blur border-b border-white/[.06] px-4 py-3 flex items-center justify-between">
     <div class="flex items-center gap-2.5">
-        <img src="{{ asset('pizzetos.png') }}" alt="Pizzetos" class="h-7 w-7 rounded-lg bg-white p-0.5">
-        <span class="text-xs font-black uppercase tracking-widest text-amber-400">Pizzetos</span>
+        <img src="{{ asset('roger_pizzas.png') }}" alt="Roger Pizzas" class="h-7 w-7 rounded-lg bg-white p-0.5">
+        <span class="text-xs font-black uppercase tracking-widest text-yellow-400">Roger Pizzas</span>
     </div>
     <div class="flex items-center gap-3">
         <span class="text-xs font-bold text-slate-400">{{ Auth::user()->nombre }}</span>

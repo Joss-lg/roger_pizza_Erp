@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Cierre de Caja - Pizzetos</title>
+    <title>Cierre de Caja - Roger Pizzas</title>
     <style>
         * { box-sizing: border-box; }
         body { font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #1e293b; margin: 0; padding: 0; background: #fff; }
@@ -155,7 +155,7 @@
             letter-spacing: 0.5px;
             white-space: nowrap;
         }
-        .badge-mesa     { background-color: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; }
+        .badge-mesa     { background-color: #fff7ed; color: #166534; border: 1px solid #fed7aa; }
         .badge-llevar   { background-color: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
         .badge-domicilio{ background-color: #faf5ff; color: #7e22ce; border: 1px solid #e9d5ff; }
         .badge-cancelado{ background-color: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
@@ -192,10 +192,10 @@
         <tr>
             <td style="vertical-align:middle;">
                 <p class="page-header-title">Cierre de Caja #{{ $caja->folio_virtual }}</p>
-                <p class="page-header-sub">Pizzetos Management - Reporte de Turno</p>
+                <p class="page-header-sub">Roger Pizzas Management - Reporte de Turno</p>
             </td>
             <td style="text-align:right; vertical-align:middle;">
-                <img src="{{ public_path('pizzetos.png') }}" style="max-height:48px; max-width:120px;">
+                <img src="{{ public_path('roger_pizzas.png') }}" style="max-height:48px; max-width:120px;">
             </td>
         </tr>
     </table>
@@ -308,7 +308,7 @@
     </div>
 
     <div class="page-footer">
-        Generado por Pizzetos ERP - {{ \Carbon\Carbon::now()->format('d/m/Y H:i') }} - Pagina 1 de 3
+        Generado por Roger Pizzas ERP - {{ \Carbon\Carbon::now()->format('d/m/Y H:i') }} - Pagina 1 de 3
     </div>
 </div>
 
@@ -320,7 +320,7 @@
 
 <div class="page-header">
     <p class="page-header-title">Detalles de Gastos - Caja #{{ $caja->folio_virtual }}</p>
-    <p class="page-header-sub">Pizzetos Management - Turno: {{ \Carbon\Carbon::parse($caja->fecha_apertura)->format('d/m/Y') }}</p>
+    <p class="page-header-sub">Roger Pizzas Management - Turno: {{ \Carbon\Carbon::parse($caja->fecha_apertura)->format('d/m/Y') }}</p>
 </div>
 <div class="accent-bar"></div>
 
@@ -360,7 +360,7 @@
     </table>
 
     <div class="page-footer">
-        Generado por Pizzetos ERP - {{ \Carbon\Carbon::now()->format('d/m/Y H:i') }} - Pagina 2 de 3
+        Generado por Roger Pizzas ERP - {{ \Carbon\Carbon::now()->format('d/m/Y H:i') }} - Pagina 2 de 3
     </div>
 </div>
 
@@ -372,7 +372,7 @@
 
 <div class="page-header">
     <p class="page-header-title">Detalles de Ventas - Caja #{{ $caja->folio_virtual }}</p>
-    <p class="page-header-sub">Pizzetos Management - Turno: {{ \Carbon\Carbon::parse($caja->fecha_apertura)->format('d/m/Y') }}</p>
+    <p class="page-header-sub">Roger Pizzas Management - Turno: {{ \Carbon\Carbon::parse($caja->fecha_apertura)->format('d/m/Y') }}</p>
 </div>
 <div class="accent-bar"></div>
 
@@ -487,7 +487,7 @@
     </table>
 
     <div class="page-footer">
-        Generado por Pizzetos ERP - {{ \Carbon\Carbon::now()->format('d/m/Y H:i') }} - Pagina 3 de 3
+        Generado por Roger Pizzas ERP - {{ \Carbon\Carbon::now()->format('d/m/Y H:i') }} - Pagina 3 de 3
     </div>
 </div>
 

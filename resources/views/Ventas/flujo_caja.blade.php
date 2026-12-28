@@ -4,24 +4,24 @@
 <style>
     /* VARIABLES DE DISEÑO PIZZETOS ACTUALIZADAS */
     :root {
-        --pizzetos-amber: #fbbf24;
-        --pizzetos-radius: 45px;
-        --pizzetos-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.05);
+        --roger_pizzas-amber: #fbbf24;
+        --roger_pizzas-radius: 45px;
+        --roger_pizzas-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.05);
     }
 
-    .pizzetos-card {
+    .roger_pizzas-card {
         background: #ffffff !important;
-        border-radius: var(--pizzetos-radius) !important;
+        border-radius: var(--roger_pizzas-radius) !important;
         border: 1px solid #f1f5f9 !important;
-        box-shadow: var(--pizzetos-shadow) !important;
+        box-shadow: var(--roger_pizzas-shadow) !important;
         padding: 2rem;
         display: flex;
         flex-direction: column;
         justify-content: center;
     }
 
-    .pizzetos-title { font-weight: 900 !important; font-style: italic !important; text-transform: uppercase !important; letter-spacing: -1px !important; }
-    .pizzetos-label { font-size: 9px !important; font-weight: 900 !important; text-transform: uppercase !important; color: #94a3b8 !important; letter-spacing: 1px; font-style: italic; margin-bottom: 8px; }
+    .roger_pizzas-title { font-weight: 900 !important; font-style: italic !important; text-transform: uppercase !important; letter-spacing: -1px !important; }
+    .roger_pizzas-label { font-size: 9px !important; font-weight: 900 !important; text-transform: uppercase !important; color: #94a3b8 !important; letter-spacing: 1px; font-style: italic; margin-bottom: 8px; }
 
     .pay-badge-split { display: flex; align-items: center; border-radius: 10px; overflow: hidden; font-size: 9px; font-weight: 900; text-transform: uppercase; border: 1px solid #f1f5f9; margin-bottom: 4px; }
     .pay-method { padding: 3px 8px; }
@@ -31,8 +31,8 @@
     .bg-tarjeta { background: #eff6ff; color: #2563eb; }
     .bg-transf { background: #faf5ff; color: #9333ea; }
 
-    .pizzetos-btn {
-        background: var(--pizzetos-amber) !important;
+    .roger_pizzas-btn {
+        background: var(--roger_pizzas-amber) !important;
         border-radius: 20px !important;
         padding: 1.2rem;
         font-weight: 900 !important;
@@ -46,26 +46,26 @@
         display: block;
         width: 100%;
     }
-    .pizzetos-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(251, 191, 36, 0.3); }
+    .roger_pizzas-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(251, 191, 36, 0.3); }
 
-    .app-dark .pizzetos-card {
+    .app-dark .roger_pizzas-card {
         background: #182235 !important;
         border-color: #2f3c53 !important;
         box-shadow: 0 18px 36px rgba(0, 0, 0, 0.18) !important;
     }
 
-    .app-dark .pizzetos-label {
+    .app-dark .roger_pizzas-label {
         color: #94a3b8 !important;
     }
 
-    .app-dark .pizzetos-title,
-    .app-dark .pizzetos-card .text-slate-900,
-    .app-dark .pizzetos-card .text-slate-800 {
+    .app-dark .roger_pizzas-title,
+    .app-dark .roger_pizzas-card .text-slate-900,
+    .app-dark .roger_pizzas-card .text-slate-800 {
         color: #f8fafc !important;
     }
 
-    .app-dark .pizzetos-card .text-slate-400,
-    .app-dark .pizzetos-card .text-slate-500 {
+    .app-dark .roger_pizzas-card .text-slate-400,
+    .app-dark .roger_pizzas-card .text-slate-500 {
         color: #94a3b8 !important;
     }
 
@@ -108,13 +108,13 @@
     .app-dark .bg-tarjeta { background: rgba(59, 130, 246, 0.12) !important; color: #60a5fa !important; }
     .app-dark .bg-transf { background: rgba(147, 51, 234, 0.14) !important; color: #c084fc !important; }
 
-    .app-dark .pizzetos-btn {
+    .app-dark .roger_pizzas-btn {
         background: #d97706 !important;
         color: #fff7ed !important;
         box-shadow: 0 12px 24px rgba(0, 0, 0, 0.22) !important;
     }
 
-    .app-dark .pizzetos-btn:hover {
+    .app-dark .roger_pizzas-btn:hover {
         box-shadow: 0 14px 28px rgba(0, 0, 0, 0.28) !important;
     }
 </style>
@@ -149,21 +149,21 @@
     @if(!$cajaAbierta)
         {{-- VISTA DE APERTURA --}}
         <div class="flex flex-col items-center justify-center min-h-[70vh]">
-            <div class="pizzetos-card w-full max-w-md text-center border-t-[10px] border-amber-400">
+            <div class="roger_pizzas-card w-full max-w-md text-center border-t-[10px] border-green-700">
                 <div class="bg-amber-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
                     <svg class="w-10 h-10 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
                 </div>
-                <h2 class="text-4xl pizzetos-title text-slate-900 mb-2 italic">Abrir Turno</h2>
+                <h2 class="text-4xl roger_pizzas-title text-slate-900 mb-2 italic">Abrir Turno</h2>
                 <p class="text-slate-400 font-bold uppercase text-[10px] tracking-widest mb-10">Ingresa el fondo inicial para comenzar</p>
                 
                 <form action="{{ route('flujo.caja.abrir') }}" method="POST" class="space-y-6">
                     @csrf
                     <div class="relative">
-                        <span class="absolute left-6 top-1/2 -translate-y-1/2 font-black text-2xl text-amber-500">$</span>
+                        <span class="absolute left-6 top-1/2 -translate-y-1/2 font-black text-2xl text-yellow-500">$</span>
                         <input type="number" name="monto_inicial" step="0.01" required placeholder="0.00"
-                               class="w-full bg-slate-50 border-2 border-slate-100 rounded-3xl py-6 pl-12 pr-6 text-4xl font-black focus:border-amber-400 focus:outline-none transition-all text-center italic tracking-tighter">
+                               class="w-full bg-slate-50 border-2 border-slate-100 rounded-3xl py-6 pl-12 pr-6 text-4xl font-black focus:border-green-700 focus:outline-none transition-all text-center italic tracking-tighter">
                     </div>
-                    <button type="submit" class="pizzetos-btn shadow-lg shadow-amber-100 py-5 text-xl">
+                    <button type="submit" class="roger_pizzas-btn shadow-lg shadow-green-100 py-5 text-xl">
                         Iniciar Operaciones
                     </button>
                 </form>
@@ -180,63 +180,63 @@
         {{-- MONITOR DE CAJA ABIERTA --}}
         <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
             <div>
-                <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-[10px] pizzetos-title border border-green-200">Terminal Online</span>
-                <h1 class="text-6xl pizzetos-title text-slate-900 mt-4 leading-none uppercase italic">Caja {{ $cajaAbierta->folio_virtual }}</h1>
-                <p class="text-sm font-bold text-slate-400 uppercase italic">Responsable: <span class="text-amber-500">{{ $cajaAbierta->cajero_nombre }}</span></p>
+                <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-[10px] roger_pizzas-title border border-green-200">Terminal Online</span>
+                <h1 class="text-6xl roger_pizzas-title text-slate-900 mt-4 leading-none uppercase italic">Caja {{ $cajaAbierta->folio_virtual }}</h1>
+                <p class="text-sm font-bold text-slate-400 uppercase italic">Responsable: <span class="text-yellow-500">{{ $cajaAbierta->cajero_nombre }}</span></p>
             </div>
             
             <div class="flex gap-4">
-                <div class="pizzetos-card" style="min-width: 250px; text-align: center; border-bottom: 8px solid var(--pizzetos-amber) !important; padding: 1.5rem !important;">
-                    <span class="pizzetos-label">Fondo de Inicio</span>
-                    <div class="text-4xl pizzetos-title text-slate-800 italic">${{ number_format($cajaAbierta->monto_inicial, 2) }}</div>
+                <div class="roger_pizzas-card" style="min-width: 250px; text-align: center; border-bottom: 8px solid var(--roger_pizzas-amber) !important; padding: 1.5rem !important;">
+                    <span class="roger_pizzas-label">Fondo de Inicio</span>
+                    <div class="text-4xl roger_pizzas-title text-slate-800 italic">${{ number_format($cajaAbierta->monto_inicial, 2) }}</div>
                 </div>
             </div>
         </div>
 
         {{-- DESGLOSE POR MÉTODO DE PAGO --}}
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div class="pizzetos-card" style="border-left: 8px solid #2563eb !important; padding: 1.5rem !important;">
-                <span class="pizzetos-label">Tarjeta</span>
-                <div class="text-3xl pizzetos-title text-blue-600 italic">${{ number_format($stats['tarjeta'], 2) }}</div>
+            <div class="roger_pizzas-card" style="border-left: 8px solid #2563eb !important; padding: 1.5rem !important;">
+                <span class="roger_pizzas-label">Tarjeta</span>
+                <div class="text-3xl roger_pizzas-title text-blue-600 italic">${{ number_format($stats['tarjeta'], 2) }}</div>
             </div>
-            <div class="pizzetos-card" style="border-left: 8px solid #9333ea !important; padding: 1.5rem !important;">
-                <span class="pizzetos-label">Transferencia</span>
-                <div class="text-3xl pizzetos-title text-purple-600 italic">${{ number_format($stats['transferencia'], 2) }}</div>
+            <div class="roger_pizzas-card" style="border-left: 8px solid #9333ea !important; padding: 1.5rem !important;">
+                <span class="roger_pizzas-label">Transferencia</span>
+                <div class="text-3xl roger_pizzas-title text-purple-600 italic">${{ number_format($stats['transferencia'], 2) }}</div>
             </div>
         </div>
 
         {{-- MÉTRICAS RESUMEN --}}
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="pizzetos-card">
-                <span class="pizzetos-label">Venta Total</span>
-                <div class="text-3xl pizzetos-title text-slate-900 italic">${{ number_format($stats['venta_total_bruta'], 2) }}</div>
+            <div class="roger_pizzas-card">
+                <span class="roger_pizzas-label">Venta Total</span>
+                <div class="text-3xl roger_pizzas-title text-slate-900 italic">${{ number_format($stats['venta_total_bruta'], 2) }}</div>
             </div>
-            <div class="pizzetos-card">
-                <span class="pizzetos-label" style="color: var(--pizzetos-amber) !important;">Tickets Válidos</span>
-                <div class="text-4xl pizzetos-title italic" style="color: var(--pizzetos-amber) !important;">{{ $stats['num_ventas'] }}</div>
+            <div class="roger_pizzas-card">
+                <span class="roger_pizzas-label" style="color: var(--roger_pizzas-amber) !important;">Tickets Válidos</span>
+                <div class="text-4xl roger_pizzas-title italic" style="color: var(--roger_pizzas-amber) !important;">{{ $stats['num_ventas'] }}</div>
             </div>
-            <div class="pizzetos-card">
-                <span class="pizzetos-label text-red-400">Gastos</span>
-                <div class="text-3xl pizzetos-title text-red-500 italic">${{ number_format($stats['total_gastos'], 2) }}</div>
+            <div class="roger_pizzas-card">
+                <span class="roger_pizzas-label text-red-400">Gastos</span>
+                <div class="text-3xl roger_pizzas-title text-red-500 italic">${{ number_format($stats['total_gastos'], 2) }}</div>
             </div>
-            <div class="pizzetos-card" style="border-bottom: 8px solid #10b981 !important;">
-                <span class="pizzetos-label text-green-500">Efectivo</span>
-                <div class="text-4xl pizzetos-title text-green-600 italic">${{ number_format($stats['efectivo_real_en_sobre'], 2) }}</div>
+            <div class="roger_pizzas-card" style="border-bottom: 8px solid #10b981 !important;">
+                <span class="roger_pizzas-label text-green-500">Efectivo</span>
+                <div class="text-4xl roger_pizzas-title text-green-600 italic">${{ number_format($stats['efectivo_real_en_sobre'], 2) }}</div>
             </div>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div class="lg:col-span-2 space-y-8">
                 {{-- TABLA PEDIDOS DEL TURNO --}}
-                <div class="pizzetos-card" style="padding: 0 !important; overflow: hidden;">
+                <div class="roger_pizzas-card" style="padding: 0 !important; overflow: hidden;">
                     <div class="p-8 border-b border-gray-50 flex justify-between items-center">
-                        <h3 class="text-2xl pizzetos-title text-slate-800 italic uppercase">Pedidos del Turno</h3>
-                        <div style="width: 80px; height: 6px; background: var(--pizzetos-amber); border-radius: 10px;"></div>
+                        <h3 class="text-2xl roger_pizzas-title text-slate-800 italic uppercase">Pedidos del Turno</h3>
+                        <div style="width: 80px; height: 6px; background: var(--roger_pizzas-amber); border-radius: 10px;"></div>
                     </div>
                     <div class="overflow-x-auto">
                         <table class="w-full text-left italic">
                             <thead class="bg-slate-50">
-                                <tr class="pizzetos-label">
+                                <tr class="roger_pizzas-label">
                                     <th class="px-8 py-5">Folio Virtual</th>
                                     <th class="px-8 py-5">Cliente</th>
                                     <th class="px-8 py-5">Métodos</th>
@@ -280,14 +280,14 @@
                                             @else
                                                 @if($esCortesia100)
                                                     <div class="pay-badge-split w-fit mb-1 border-amber-200">
-                                                        <span class="pay-method bg-amber-500 text-white">CORTESÍA</span>
+                                                        <span class="pay-method bg-green-800 text-white">CORTESÍA</span>
                                                         <span class="pay-amount font-black text-amber-700 bg-amber-50">100%</span>
                                                     </div>
                                                 @endif
 
                                                 @if($esCortesia40)
                                                     <div class="pay-badge-split w-fit mb-1 border-amber-200">
-                                                        <span class="pay-method bg-amber-500 text-white">CORTESÍA</span>
+                                                        <span class="pay-method bg-green-800 text-white">CORTESÍA</span>
                                                         <span class="pay-amount font-black text-amber-700 bg-amber-50">40%</span>
                                                     </div>
                                                 @endif
@@ -322,15 +322,15 @@
                 </div>
 
                 {{-- TABLA DETALLES DE GASTOS CON RESPONSABLE --}}
-                <div class="pizzetos-card" style="padding: 0 !important; overflow: hidden; border-top: 5px solid #ef4444 !important;">
+                <div class="roger_pizzas-card" style="padding: 0 !important; overflow: hidden; border-top: 5px solid #ef4444 !important;">
                     <div class="p-8 border-b border-gray-50 flex justify-between items-center">
-                        <h3 class="text-2xl pizzetos-title text-white-600 italic uppercase">Detalles de Gastos</h3>
+                        <h3 class="text-2xl roger_pizzas-title text-white-600 italic uppercase">Detalles de Gastos</h3>
                         <div style="width: 80px; height: 6px; background: #fca5a5; border-radius: 10px;"></div>
                     </div>
                     <div class="overflow-x-auto">
                         <table class="w-full text-left italic">
                             <thead class="bg-white-50">
-                                <tr class="pizzetos-label">
+                                <tr class="roger_pizzas-label">
                                     <th class="px-8 py-5">Motivo / Concepto</th>
                                     <th class="px-8 py-5">Responsable</th>
                                     <th class="px-8 py-5 text-right">Monto</th>
@@ -365,8 +365,8 @@
 
             {{-- SIDEBAR ARQUEO --}}
             <div x-data="{ modal: false, contado: '', esperado: {{ $stats['efectivo_real_en_sobre'] }} }">
-                <div class="pizzetos-card" style="border-top: 10px solid var(--pizzetos-amber) !important;">
-                    <h3 class="text-3xl pizzetos-title text-center mb-8 italic">Arqueo Final</h3>
+                <div class="roger_pizzas-card" style="border-top: 10px solid var(--roger_pizzas-amber) !important;">
+                    <h3 class="text-3xl roger_pizzas-title text-center mb-8 italic">Arqueo Final</h3>
 
                     @php $hayMesasAbiertas = isset($mesasAbiertas) && $mesasAbiertas->isNotEmpty(); @endphp
 
@@ -374,7 +374,7 @@
                         {{-- Banner principal de bloqueo --}}
                         <div style="background: linear-gradient(135deg, #fff1f1 0%, #fff7ed 100%); border: 2px solid #fca5a5; border-radius: 20px; overflow: hidden; margin-bottom: 1.75rem; box-shadow: 0 4px 20px -4px rgba(239,68,68,.2);">
                             {{-- Header rojo --}}
-                            <div style="background: linear-gradient(90deg, #dc2626 0%, #ea580c 100%); padding: .9rem 1.4rem; display: flex; align-items: center; gap: .75rem;">
+                            <div style="background: linear-gradient(90deg, #dc2626 0%, #15803d 100%); padding: .9rem 1.4rem; display: flex; align-items: center; gap: .75rem;">
                                 <div style="width:32px; height:32px; background:rgba(255,255,255,.2); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:16px; flex-shrink:0;">🔒</div>
                                 <div>
                                     <p style="font-size:8px; font-weight:900; text-transform:uppercase; letter-spacing:1.5px; color:rgba(255,255,255,.75); margin:0 0 1px;">Cierre bloqueado</p>
@@ -394,7 +394,7 @@
                                                 <span style="width:28px; height:28px; background:#fed7aa; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:13px;">🍽</span>
                                                 <span style="font-size:13px; font-weight:900; color:#7c2d12; letter-spacing:-.3px;">Mesa {{ $m->mesa }}</span>
                                                 @if($m->nombreClie)
-                                                    <span style="font-size:10px; font-weight:700; color:#ea580c; background:#fff7ed; padding:.15rem .5rem; border-radius:6px;">{{ $m->nombreClie }}</span>
+                                                    <span style="font-size:10px; font-weight:700; color:#15803d; background:#fff7ed; padding:.15rem .5rem; border-radius:6px;">{{ $m->nombreClie }}</span>
                                                 @endif
                                             </div>
                                             <span style="font-size:15px; font-weight:900; color:#dc2626; font-style:italic; letter-spacing:-.5px;">${{ number_format($m->total, 2) }}</span>
@@ -419,17 +419,17 @@
                     <form id="formCerrar" action="{{ route('flujo.caja.cerrar', $cajaAbierta->id_caja) }}" method="POST" class="space-y-6">
                         @csrf
                         <div class="text-center" @if($hayMesasAbiertas) style="opacity:.45; pointer-events:none;" @endif>
-                            <label class="pizzetos-label block mb-3 italic font-black">Efectivo Físico Real</label>
+                            <label class="roger_pizzas-label block mb-3 italic font-black">Efectivo Físico Real</label>
                             <input type="number" step="0.01" name="monto_final" x-model="contado" @if($hayMesasAbiertas) disabled @endif required class="w-full bg-white border-2 border-slate-100 rounded-[30px] py-6 text-center font-black italic text-5xl outline-none tracking-tighter">
                         </div>
 
                         <div style="background: #fff; padding: 1.5rem; border-radius: 20px; border: 1px solid #f1f5f9; @if($hayMesasAbiertas) opacity:.45; @endif">
-                            <div class="flex justify-between pizzetos-label mb-3">
+                            <div class="flex justify-between roger_pizzas-label mb-3">
                                 <span>Esperado en Efectivo:</span>
                                 <span class="text-slate-700">${{ number_format($stats['efectivo_real_en_sobre'], 2) }}</span>
                             </div>
-                            <div class="flex justify-between pizzetos-title border-t border-slate-100 pt-4 items-center">
-                                <span class="text-amber-500 text-[10px]">DIFERENCIA:</span>
+                            <div class="flex justify-between roger_pizzas-title border-t border-slate-100 pt-4 items-center">
+                                <span class="text-yellow-500 text-[10px]">DIFERENCIA:</span>
                                 <span style="font-size: 1.4rem;" :class="(contado - esperado) > 0 ? 'text-green-500' : ((contado - esperado) < 0 ? 'text-red-500' : 'text-slate-700')" x-text="contado === '' ? '$0.00' : '$' + (contado - esperado).toFixed(2)"></span>
                             </div>
                         </div>
@@ -442,7 +442,7 @@
                                 </button>
                             </div>
                         @else
-                            <button type="button" @click="if(contado !== '') { modal = true } else { alert('Ingresa el monto contado.') }" class="pizzetos-btn w-full shadow-xl shadow-amber-200 py-6 text-xl">
+                            <button type="button" @click="if(contado !== '') { modal = true } else { alert('Ingresa el monto contado.') }" class="roger_pizzas-btn w-full shadow-xl shadow-green-200 py-6 text-xl">
                                 Cerrar Caja y Turno
                             </button>
                         @endif
@@ -450,8 +450,8 @@
 
                         <template x-teleport="body">
                             <div x-show="modal" x-cloak class="fixed inset-0 z-[1000] flex items-center justify-center bg-slate-950/85 backdrop-blur-[26px] backdrop-brightness-[0.18] backdrop-saturate-50 p-4 sm:p-6" style="-webkit-backdrop-filter: blur(26px) brightness(0.18) saturate(50%); backdrop-filter: blur(26px) brightness(0.18) saturate(50%);">
-                                <div class="cash-close-modal relative pizzetos-card w-[min(92vw,420px)] max-h-[88vh] overflow-y-auto text-center border border-white/70 shadow-[0_45px_140px_-40px_rgba(15,23,42,0.95)]" style="margin: 0 auto; isolation: isolate;">
-                                    <h3 class="cash-close-title text-3xl pizzetos-title text-slate-900 mb-4 italic uppercase">¿Confirmar Cierre?</h3>
+                                <div class="cash-close-modal relative roger_pizzas-card w-[min(92vw,420px)] max-h-[88vh] overflow-y-auto text-center border border-white/70 shadow-[0_45px_140px_-40px_rgba(15,23,42,0.95)]" style="margin: 0 auto; isolation: isolate;">
+                                    <h3 class="cash-close-title text-3xl roger_pizzas-title text-slate-900 mb-4 italic uppercase">¿Confirmar Cierre?</h3>
                                     <p class="cash-close-copy text-slate-400 font-bold italic text-[11px] mb-8 uppercase tracking-widest leading-relaxed">Se generará el reporte final y se lanzará el PDF automáticamente.</p>
                                     <div class="flex flex-col sm:flex-row gap-4">
                                         <button @click="modal = false" type="button" class="cash-close-cancel flex-1 py-5 font-black uppercase italic rounded-2xl bg-slate-100 text-slate-500 text-xs tracking-tighter">Cancelar</button>

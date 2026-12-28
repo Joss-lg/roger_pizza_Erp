@@ -17,7 +17,7 @@ return new class extends Migration
             $table->string('colonia', 100)->nullable();
             $table->string('referencia', 100)->nullable();
             $table->integer('status')->default(1);
-            $table->foreign('id_clie')->references('id_clie')->on('Clientes');
+            $table->foreign('id_clie')->references('id_clie')->on('Clientes')->onDelete('cascade');
         });
     }
 

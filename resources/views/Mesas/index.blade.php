@@ -36,8 +36,8 @@ html:not(.app-dark) .mapa-wrap {
     backdrop-filter: blur(4px); padding: 6px 8px;
 }
 .mesa-card:hover { transform: translate(-50%, -50%) scale(1.06); border-color: rgba(253,126,20,.5); background: rgba(253,126,20,.08); box-shadow: 0 0 20px rgba(253,126,20,.15); z-index: 10; }
-.mesa-card.ocupada { border-color: rgba(253,126,20,.55); background: rgba(253,126,20,.1); box-shadow: 0 0 16px rgba(253,126,20,.2); }
-.mesa-card.ocupada:hover { border-color: #fd7e14; background: rgba(253,126,20,.18); box-shadow: 0 0 28px rgba(253,126,20,.35); }
+.mesa-card.ocupada { border-color: rgba(253,126,20,.55); background: rgba(21,128,61,.12); box-shadow: 0 0 16px rgba(21,128,61,.22); }
+.mesa-card.ocupada:hover { border-color: #15803d; background: rgba(253,126,20,.18); box-shadow: 0 0 28px rgba(253,126,20,.35); }
 .mesa-card.libre { border-color: rgba(74,222,128,.2); background: rgba(74,222,128,.04); }
 .mesa-card.libre:hover { border-color: rgba(74,222,128,.5); background: rgba(74,222,128,.1); box-shadow: 0 0 20px rgba(74,222,128,.15); }
 
@@ -86,7 +86,7 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
 .app-dark .pos-pago-card-on { border-color: #28a745 !important; background: rgba(40,167,69,0.14) !important; box-shadow: 0 0 0 3px rgba(40,167,69,0.14) !important; }
 .pos-pago-icon-wrap { width:38px; height:38px; border-radius:10px; display:flex; align-items:center; justify-content:center; }
 .pos-pago-green  { background: linear-gradient(135deg, #28a745, #20c997); }
-.pos-pago-cyan   { background: linear-gradient(135deg, #17a2b8, #0dcaf0); }
+.pos-pago-cyan   { background: linear-gradient(135deg, #eab308, #0dcaf0); }
 .pos-pago-purple { background: linear-gradient(135deg, #6f42c1, #9d6fe8); }
 .pos-pago-label { font-size:14px; font-weight:700; color:#374151; }
 .app-dark .pos-pago-label { color:#e2e8f0 !important; }
@@ -136,16 +136,16 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
     {{-- Header --}}
     <div class="flex flex-wrap justify-between items-center gap-4 mb-5">
         <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#fd7e14] to-[#ffc107] flex items-center justify-center shadow-md text-xl shrink-0">🍕</div>
+            <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#15803d] to-[#ffc107] flex items-center justify-center shadow-md text-xl shrink-0">🍕</div>
             <div>
                 <h1 class="text-xl font-black text-gray-900 tracking-tight leading-none">Mapa de Mesas</h1>
-                <p class="text-[11px] text-gray-400 font-bold mt-0.5 uppercase tracking-widest">Pizzetos · Piso único</p>
+                <p class="text-[11px] text-gray-400 font-bold mt-0.5 uppercase tracking-widest">Roger Pizzas · Piso único</p>
             </div>
         </div>
         <div class="flex items-center gap-4">
             <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-wide">
                 <span class="flex items-center gap-1.5"><span class="inline-block w-3 h-3 rounded-full bg-green-400 opacity-70"></span>Libre</span>
-                <span class="flex items-center gap-1.5"><span class="inline-block w-3 h-3 rounded-full bg-orange-400"></span>Ocupada</span>
+                <span class="flex items-center gap-1.5"><span class="inline-block w-3 h-3 rounded-full bg-green-700"></span>Ocupada</span>
             </div>
             <div class="text-[11px] font-black text-gray-400 bg-gray-100 px-3 py-1.5 rounded-full">
                 <span x-text="ocupadas"></span>/11 ocupadas
@@ -188,7 +188,7 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
                  :class="estado[{{ $num }}] ? 'ocupada' : 'libre'"
                  @click="abrirMesa({{ $num }})">
                 <div class="mesa-inner">
-                    <div class="mesa-dot" :class="estado[{{ $num }}] ? 'bg-orange-400' : 'bg-green-400 opacity-60'"></div>
+                    <div class="mesa-dot" :class="estado[{{ $num }}] ? 'bg-green-700' : 'bg-green-400 opacity-60'"></div>
                     <span class="mesa-num">Mesa {{ $num }}</span>
                     <template x-if="estado[{{ $num }}]">
                         <span class="mesa-clie" x-text="estado[{{ $num }}].nombreClie || '—'"></span>
@@ -227,7 +227,7 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
                         </div>
                         <p class="font-black text-gray-300 text-sm">Mesa disponible</p>
                         <a :href="'/venta/pos?mesa=' + mesaActual"
-                           class="mt-2 w-full bg-gradient-to-r from-[#fd7e14] to-[#ffc107] text-white font-black rounded-xl py-3 text-sm text-center transition-all hover:brightness-110">
+                           class="mt-2 w-full bg-gradient-to-r from-[#15803d] to-[#ffc107] text-white font-black rounded-xl py-3 text-sm text-center transition-all hover:brightness-110">
                             Abrir nueva orden
                         </a>
                     </div>
@@ -240,14 +240,14 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
                             <div class="flex gap-3">
                                 <div class="text-center">
                                     <p class="text-[9px] font-black text-gray-500 uppercase tracking-widest">Tiempo</p>
-                                    <p class="text-[15px] font-black text-orange-400" x-text="tiempoTranscurrido(comanda.fecha_hora)"></p>
+                                    <p class="text-[15px] font-black text-yellow-400" x-text="tiempoTranscurrido(comanda.fecha_hora)"></p>
                                 </div>
                                 <div class="text-center">
                                     <p class="text-[9px] font-black text-gray-500 uppercase tracking-widest">Total</p>
-                                    <p class="text-[15px] font-black text-amber-400" x-text="'$' + parseFloat(comanda.total || 0).toFixed(2)"></p>
+                                    <p class="text-[15px] font-black text-yellow-400" x-text="'$' + parseFloat(comanda.total || 0).toFixed(2)"></p>
                                 </div>
                             </div>
-                            <span class="text-[10px] font-black px-3 py-1 rounded-full bg-orange-400/15 text-orange-400 uppercase tracking-wide">Ocupada</span>
+                            <span class="text-[10px] font-black px-3 py-1 rounded-full bg-green-700/15 text-yellow-400 uppercase tracking-wide">Ocupada</span>
                         </div>
                         <div class="cm-items bg-black/20 rounded-xl p-3 mb-4 max-h-48 overflow-y-auto space-y-2">
                             <template x-if="cargandoItems">
@@ -262,7 +262,7 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
                             <template x-for="item in comanda.items" :key="item.nombre + item.cantidad">
                                 <div class="flex justify-between items-center">
                                     <div class="flex items-center gap-2">
-                                        <span class="text-[11px] font-black text-orange-400 w-5 text-center" x-text="'×' + item.cantidad"></span>
+                                        <span class="text-[11px] font-black text-yellow-400 w-5 text-center" x-text="'×' + item.cantidad"></span>
                                         <span class="cm-item-name text-[13px] font-bold text-gray-200" x-text="item.nombre"></span>
                                     </div>
                                     <span class="cm-item-price text-[12px] font-black text-gray-400" x-text="item.precio ? '$' + parseFloat(item.precio * item.cantidad).toFixed(2) : ''"></span>
@@ -271,7 +271,7 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
                         </div>
                         <div class="flex gap-2">
                             <a :href="'/venta/pos?edit=' + comanda.id_venta + '&from=mesas'"
-                               class="flex-1 bg-gradient-to-r from-[#fd7e14] to-[#ffc107] text-white font-black rounded-xl py-3 text-sm text-center flex items-center justify-center gap-2 hover:brightness-110 transition-all">
+                               class="flex-1 bg-gradient-to-r from-[#15803d] to-[#ffc107] text-white font-black rounded-xl py-3 text-sm text-center flex items-center justify-center gap-2 hover:brightness-110 transition-all">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path></svg>
                                 Agregar
                             </a>
@@ -384,12 +384,12 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
                 {{-- Falta cobrar --}}
                 <div x-show="cortesia !== 100"
                      class="falta-box"
-                     :class="faltaPagar() === 0 ? 'bg-green-50 border-green-200' : (faltaPagar() < 0 ? 'bg-red-50 border-red-200' : 'bg-orange-50 border-orange-200')">
+                     :class="faltaPagar() === 0 ? 'bg-green-50 border-green-200' : (faltaPagar() < 0 ? 'bg-red-50 border-red-200' : 'bg-green-50 border-green-200')">
                     <span class="text-[11px] font-black uppercase"
-                          :class="faltaPagar() === 0 ? 'text-green-700' : (faltaPagar() < 0 ? 'text-red-700' : 'text-orange-700')"
+                          :class="faltaPagar() === 0 ? 'text-green-700' : (faltaPagar() < 0 ? 'text-red-700' : 'text-green-800')"
                           x-text="faltaPagar() > 0 ? 'Falta Cobrar:' : (faltaPagar() < 0 ? 'Excede:' : 'Completado')"></span>
                     <span class="text-xl font-black"
-                          :class="faltaPagar() === 0 ? 'text-green-700' : (faltaPagar() < 0 ? 'text-red-700' : 'text-orange-700')"
+                          :class="faltaPagar() === 0 ? 'text-green-700' : (faltaPagar() < 0 ? 'text-red-700' : 'text-green-800')"
                           x-text="Math.abs(faltaPagar()).toFixed(2)"></span>
                 </div>
 
@@ -421,7 +421,7 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
     <div x-show="modalCortesia" x-cloak class="fixed inset-0 bg-black/60 z-[150] flex items-center justify-center p-4 backdrop-blur-sm"
          @keydown.enter.window="if(modalCortesia) confirmarCortesia()">
         <div class="bg-white rounded-2xl shadow-2xl w-[380px]" @click.away="modalCortesia = false; _pendingCortesia = null;">
-            <div class="bg-amber-500 p-5 rounded-t-2xl flex justify-between items-center text-white">
+            <div class="bg-green-800 p-5 rounded-t-2xl flex justify-between items-center text-white">
                 <div>
                     <p class="text-[10px] font-black uppercase tracking-widest opacity-80">Autorización Requerida</p>
                     <h3 class="font-black text-[18px] uppercase italic tracking-wide leading-tight">Aplicar Descuento</h3>
@@ -439,7 +439,7 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
                            x-model="cortesiaPassInput"
                            @keydown.enter="confirmarCortesia()"
                            placeholder="Contraseña..."
-                           class="w-full border-2 border-gray-200 rounded-xl py-3 px-4 text-[14px] font-bold focus:outline-none focus:border-amber-400 transition-colors">
+                           class="w-full border-2 border-gray-200 rounded-xl py-3 px-4 text-[14px] font-bold focus:outline-none focus:border-green-700 transition-colors">
                     <p x-show="cortesiaPassError" x-text="cortesiaPassError" class="text-red-500 text-xs font-bold mt-2" x-cloak></p>
                 </div>
             </div>
@@ -449,7 +449,7 @@ html:not(.app-dark) .cm-empty    { color: #9ca3af !important; }
                     Cancelar
                 </button>
                 <button @click="confirmarCortesia()"
-                        class="flex-1 font-black bg-amber-500 hover:bg-amber-600 text-white rounded-xl py-3 uppercase italic tracking-wide transition-colors">
+                        class="flex-1 font-black bg-green-800 hover:bg-green-900 text-white rounded-xl py-3 uppercase italic tracking-wide transition-colors">
                     Confirmar
                 </button>
             </div>
@@ -736,7 +736,7 @@ function mesasApp() {
             const width = 420, height = 700;
             const left = Math.round((window.screen.width  / 2) - (width  / 2));
             const top  = Math.round((window.screen.height / 2) - (height / 2));
-            window.open('/venta/pos/ticket/' + id, 'TicketPizzetos',
+            window.open('/venta/pos/ticket/' + id, 'TicketRoger Pizzas',
                 `width=${width},height=${height},left=${left},top=${top},menubar=no,toolbar=no,location=no,status=no,scrollbars=yes`);
         },
 

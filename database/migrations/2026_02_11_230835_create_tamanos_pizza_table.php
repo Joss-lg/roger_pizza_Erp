@@ -9,7 +9,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('TamanosPizza', function (Blueprint $table) {
-            $table->integer('id_tamañop')->autoIncrement();
+            $table->integer('id_tamano_pizza')->autoIncrement();
             $table->string('tamano', 50);
             $table->decimal('precio', 10, 2);
         });

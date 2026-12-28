@@ -76,10 +76,10 @@ class PuntoVentaController extends Controller
         $id_sucursal = 1; 
         $cajaAbierta = DB::table('Caja')->where('status', 1)->where('id_suc', $id_sucursal)->first();
 
-        $pizzas_raw = DB::table('Pizzas')->join('Especialidades', 'Pizzas.id_esp', '=', 'Especialidades.id_esp')->join('TamanosPizza', 'Pizzas.id_tamano', '=', 'TamanosPizza.id_tamañop')->select('Especialidades.nombre', 'TamanosPizza.tamano', 'TamanosPizza.precio', 'Pizzas.id_pizza')->get();
+        $pizzas_raw = DB::table('Pizzas')->join('Especialidades', 'Pizzas.id_esp', '=', 'Especialidades.id_esp')->join('TamanosPizza', 'Pizzas.id_tamano_pizza', '=', 'TamanosPizza.id_tamano_pizza')->select('Especialidades.nombre', 'TamanosPizza.tamano', 'TamanosPizza.precio', 'Pizzas.id_pizza')->get();
         $pizzas = []; foreach($pizzas_raw as $p) { if(!isset($pizzas[$p->nombre])) $pizzas[$p->nombre] = ['nombre' => $p->nombre, 'tamanos' => []]; $pizzas[$p->nombre]['tamanos'][] = ['id' => $p->id_pizza, 'tamano' => $p->tamano, 'precio' => $p->precio]; }
 
-        $mariscos_raw = DB::table('PizzasMariscos')->join('TamanosPizza', 'PizzasMariscos.id_tamañop', '=', 'TamanosPizza.id_tamañop')->select('PizzasMariscos.nombre', 'TamanosPizza.tamano', 'TamanosPizza.precio', 'PizzasMariscos.id_maris')->get();
+        $mariscos_raw = DB::table('PizzasMariscos')->join('TamanosPizza', 'PizzasMariscos.id_tamano_pizza', '=', 'TamanosPizza.id_tamano_pizza')->select('PizzasMariscos.nombre', 'TamanosPizza.tamano', 'TamanosPizza.precio', 'PizzasMariscos.id_maris')->get();
         $mariscos = []; foreach($mariscos_raw as $m) { $nom = str_replace('Pizza ', '', $m->nombre); if(!isset($mariscos[$nom])) $mariscos[$nom] = ['nombre' => $nom, 'tamanos' => []]; $mariscos[$nom]['tamanos'][] = ['id' => $m->id_maris, 'tamano' => $m->tamano, 'precio' => $m->precio]; }
 
         $bebidas_raw = DB::table('Refrescos')->join('TamanosRefrescos', 'Refrescos.id_tamano', '=', 'TamanosRefrescos.id_tamano')->select('Refrescos.id_refresco as id', 'Refrescos.nombre', 'TamanosRefrescos.tamano', 'TamanosRefrescos.precio')->get();
@@ -148,11 +148,11 @@ class PuntoVentaController extends Controller
                     ];
 
                     if ($det->id_pizza) {
-                        $p = DB::table('Pizzas')->join('Especialidades', 'Pizzas.id_esp', '=', 'Especialidades.id_esp')->join('TamanosPizza', 'Pizzas.id_tamano', '=', 'TamanosPizza.id_tamañop')->where('Pizzas.id_pizza', $det->id_pizza)->first();
+                        $p = DB::table('Pizzas')->join('Especialidades', 'Pizzas.id_esp', '=', 'Especialidades.id_esp')->join('TamanosPizza', 'Pizzas.id_tamano_pizza', '=', 'TamanosPizza.id_tamano_pizza')->where('Pizzas.id_pizza', $det->id_pizza)->first();
                         $item['es_pizza'] = true; $item['tipo'] = 'pizza_normal'; $item['col'] = 'id_pizza'; $item['db_id'] = $det->id_pizza;
                         if($p) { $item['nombre_base'] = "Pizza " . $p->tamano; $item['variante'] = $p->nombre; }
                     } elseif ($det->id_maris) {
-                        $m = DB::table('PizzasMariscos')->join('TamanosPizza', 'PizzasMariscos.id_tamañop', '=', 'TamanosPizza.id_tamañop')->where('PizzasMariscos.id_maris', $det->id_maris)->first();
+                        $m = DB::table('PizzasMariscos')->join('TamanosPizza', 'PizzasMariscos.id_tamano_pizza', '=', 'TamanosPizza.id_tamano_pizza')->where('PizzasMariscos.id_maris', $det->id_maris)->first();
                         $item['es_pizza'] = true; $item['tipo'] = 'pizza_normal'; $item['col'] = 'id_maris'; $item['db_id'] = $det->id_maris;
                         if($m) { $item['nombre_base'] = "Mariscos " . $m->tamano; $item['variante'] = $m->nombre; }
                     } elseif ($det->id_hamb) { $item['col'] = 'id_hamb'; $item['db_id'] = $det->id_hamb; $item['nombre_base'] = DB::table('Hamburguesas')->where('id_hamb', $det->id_hamb)->value('paquete'); }
@@ -586,7 +586,7 @@ public function pagarOrden(Request $request)
             $p_orilla = $ing->p_orilla ?? 0;
 
             if ($det->id_pizza) {
-                $p = DB::table('Pizzas')->join('Especialidades', 'Pizzas.id_esp', '=', 'Especialidades.id_esp')->join('TamanosPizza', 'Pizzas.id_tamano', '=', 'TamanosPizza.id_tamañop')->where('Pizzas.id_pizza', $det->id_pizza)->first();
+                $p = DB::table('Pizzas')->join('Especialidades', 'Pizzas.id_esp', '=', 'Especialidades.id_esp')->join('TamanosPizza', 'Pizzas.id_tamano_pizza', '=', 'TamanosPizza.id_tamano_pizza')->where('Pizzas.id_pizza', $det->id_pizza)->first();
                 if($p) { 
                     $es_pizza = true; 
                     $size_clean = $cleanTamano($p->tamano); 
@@ -594,7 +594,7 @@ public function pagarOrden(Request $request)
                 }
             } 
             elseif ($det->id_maris) {
-                $m = DB::table('PizzasMariscos')->join('TamanosPizza', 'PizzasMariscos.id_tamañop', '=', 'TamanosPizza.id_tamañop')->where('PizzasMariscos.id_maris', $det->id_maris)->first();
+                $m = DB::table('PizzasMariscos')->join('TamanosPizza', 'PizzasMariscos.id_tamano_pizza', '=', 'TamanosPizza.id_tamano_pizza')->where('PizzasMariscos.id_maris', $det->id_maris)->first();
                 if($m) { 
                     $es_pizza = true; 
                     $size_clean = $cleanTamano($m->tamano); 

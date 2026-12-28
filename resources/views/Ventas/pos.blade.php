@@ -77,13 +77,13 @@
     color: #334155;
 }
 .pos-cat-pill-active {
-    background: #fd7e14;
+    background: #15803d;
     color: #fff;
-    border-color: #fd7e14;
+    border-color: #15803d;
     box-shadow: 0 4px 14px rgba(253,126,20,0.30);
 }
 .pos-cat-pill-active-mariscos { background: #0ea5e9 !important; border-color: #0ea5e9 !important; box-shadow: 0 4px 14px rgba(14,165,233,0.28) !important; }
-.pos-cat-pill-active-bebidas  { background: #17a2b8 !important; border-color: #17a2b8 !important; box-shadow: 0 4px 14px rgba(23,162,184,0.28) !important; }
+.pos-cat-pill-active-bebidas  { background: #eab308 !important; border-color: #eab308 !important; box-shadow: 0 4px 14px rgba(23,162,184,0.28) !important; }
 .pos-cat-pill-active-snack    { background: #6366f1 !important; border-color: #6366f1 !important; box-shadow: 0 4px 14px rgba(99,102,241,0.28) !important; }
 /* Dark mode para pills */
 .app-dark .pos-cat-pill-inactive { background: rgba(255,255,255,0.07) !important; color: #94a3b8 !important; border-color: rgba(255,255,255,0.1) !important; }
@@ -105,13 +105,13 @@
     transition: border-color 150ms, box-shadow 150ms;
 }
 .pos-search-input:focus {
-    border-color: #fd7e14;
+    border-color: #15803d;
     background: #fff;
     box-shadow: 0 0 0 3px rgba(253,126,20,0.10);
 }
 .pos-search-input::placeholder { color: #94a3b8; font-weight: 500; }
 .app-dark .pos-search-input { background: #1e293b !important; border-color: #334155 !important; color: #e2e8f0 !important; }
-.app-dark .pos-search-input:focus { border-color: #fd7e14 !important; background: #0f172a !important; }
+.app-dark .pos-search-input:focus { border-color: #15803d !important; background: #0f172a !important; }
 /* Card price tag */
 .pos-price-tag { font-size: 17px; font-weight: 900; line-height: 1; color: #1e293b; }
 .pos-choice-card {
@@ -153,7 +153,7 @@
     color: #ffffff !important;
 }
 .app-dark .pos-category-tab-active {
-    background-color: #f97316 !important;
+    background-color: #16a34a !important;
     border-color: #fb923c !important;
     color: #ffffff !important;
     box-shadow: 0 8px 18px rgba(249, 115, 22, 0.18);
@@ -205,7 +205,7 @@
 }
 .app-dark .pos-address-card.is-selected {
     background-color: #183a3d !important;
-    border-color: #17a2b8 !important;
+    border-color: #eab308 !important;
 }
 .app-dark .pos-address-card span {
     color: #e5e7eb !important;
@@ -220,8 +220,8 @@
     border-color: #94a3b8 !important;
 }
 .app-dark .pos-cart-check:checked {
-    background-color: #fd7e14 !important;
-    border-color: #fd7e14 !important;
+    background-color: #15803d !important;
+    border-color: #15803d !important;
 }
 .app-dark .pos-options-modal-panel {
     background-color: #111c2b !important;
@@ -244,7 +244,7 @@
 }
 .app-dark .pos-size-option:hover {
     background-color: #243447 !important;
-    border-color: #fd7e14 !important;
+    border-color: #15803d !important;
     box-shadow: 0 6px 18px rgba(253,126,20,0.15) !important;
 }
 .app-dark .pos-size-option span:first-child {
@@ -294,7 +294,7 @@
 /* Acento violeta en dark */
 .app-dark .pos-product-card .bg-violet-400 { background-color: #7c3aed !important; }
 /* Etiquetas de acción */
-.app-dark .pos-product-card .text-amber-500 { color: #fbbf24 !important; }
+.app-dark .pos-product-card .text-yellow-500 { color: #fbbf24 !important; }
 .app-dark .pos-product-card .text-cyan-600  { color: #22d3ee !important; }
 /* Botones + en dark */
 .app-dark .pos-add-btn.bg-violet-500 { background-color: #7c3aed !important; }
@@ -563,8 +563,8 @@
     background-color: rgba(255,255,255,0.09) !important;
     border-color: rgba(255,255,255,0.15) !important;
 }
-/* hover:bg-orange-50 → casi blanco en dark */
-.app-dark label.hover\:bg-orange-50:hover {
+/* hover:bg-green-50 → casi blanco en dark */
+.app-dark label.hover\:bg-green-50:hover {
     background-color: rgba(253,126,20,0.14) !important;
 }
 /* hover:bg-gray-200 en botones discount cuando inactive */
@@ -578,7 +578,7 @@
     background: rgba(0,0,0,0.25) !important;
     border-color: rgba(255,255,255,0.1) !important;
 }
-/* Ingredient row hover: override hover:bg-orange-50 (#fff7ed) */
+/* Ingredient row hover: override hover:bg-green-50 (#fff7ed) */
 .app-dark .pos-ing-label:hover {
     background: rgba(253,126,20,0.14) !important;
 }
@@ -624,7 +624,7 @@
     display: flex; align-items: center; justify-content: center;
 }
 .pos-pago-green  { background: linear-gradient(135deg, #28a745, #20c997); }
-.pos-pago-cyan   { background: linear-gradient(135deg, #17a2b8, #0dcaf0); }
+.pos-pago-cyan   { background: linear-gradient(135deg, #eab308, #0dcaf0); }
 .pos-pago-purple { background: linear-gradient(135deg, #6f42c1, #9d6fe8); }
 /* Label */
 .pos-pago-label { font-size: 14px; font-weight: 700; color: #374151; }
@@ -735,9 +735,9 @@
                 <div>
                     <label class="block text-[10px] font-black text-gray-400 uppercase mb-2 italic text-left ml-4">Monto Inicial en Caja ($)</label>
                     <input type="number" name="monto_inicial" step="0.01" placeholder="0.00" required 
-                           class="w-full bg-gray-50 border-2 border-gray-100 rounded-2xl py-4 px-6 text-2xl font-black text-center focus:border-amber-400 focus:ring-0 transition-all">
+                           class="w-full bg-gray-50 border-2 border-gray-100 rounded-2xl py-4 px-6 text-2xl font-black text-center focus:border-green-700 focus:ring-0 transition-all">
                 </div>
-                <button type="submit" class="w-full bg-amber-400 hover:bg-amber-500 text-black font-black py-5 rounded-2xl shadow-lg shadow-amber-100 uppercase italic tracking-tighter transition-all active:scale-95">
+                <button type="submit" class="w-full bg-green-700 hover:bg-green-800 text-black font-black py-5 rounded-2xl shadow-lg shadow-green-100 uppercase italic tracking-tighter transition-all active:scale-95">
                     Abrir Caja y Comenzar
                 </button>
             </form>
@@ -786,17 +786,17 @@
                         Magno
                     </button>
 
-                    <button @click="abrirRectangularGeneral()" :class="modalRectangular ? 'ring-2 ring-[#fd7e14] ring-offset-1' : ''" class="pos-quick-chip bg-[#fd7e14] text-white">
+                    <button @click="abrirRectangularGeneral()" :class="modalRectangular ? 'ring-2 ring-[#15803d] ring-offset-1' : ''" class="pos-quick-chip bg-[#15803d] text-white">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2" stroke-width="2"/></svg>
                         Rectangular
                     </button>
 
-                    <button @click="abrirBarraGeneral()" :class="modalBarra ? 'ring-2 ring-[#17a2b8] ring-offset-1' : ''" class="pos-quick-chip bg-[#17a2b8] text-white">
+                    <button @click="abrirBarraGeneral()" :class="modalBarra ? 'ring-2 ring-[#eab308] ring-offset-1' : ''" class="pos-quick-chip bg-[#eab308] text-white">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
                         Barra
                     </button>
 
-                    <button @click="abrirModalIngredientes()" class="pos-quick-chip bg-[#fd7e14] text-white">
+                    <button @click="abrirModalIngredientes()" class="pos-quick-chip bg-[#15803d] text-white">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
                         Por Ing.
                     </button>
@@ -855,12 +855,12 @@
                     <div x-show="view === 'pizzas'" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-3 content-start pr-1">
                         <template x-for="p in getListaTamanos()" :key="p.nombre">
                             <button @click="abrirOpciones(p)"
-                                    class="pos-product-card bg-white border border-amber-200/60 p-4 flex flex-col justify-between text-left min-h-[110px] shadow-sm hover:border-amber-400 group">
+                                    class="pos-product-card bg-white border border-amber-200/60 p-4 flex flex-col justify-between text-left min-h-[110px] shadow-sm hover:border-green-700 group">
                                 {{-- Acento color pizza --}}
                                 <div class="w-8 h-1 rounded-full bg-[#ffc107] mb-3 group-hover:w-10 transition-all duration-200"></div>
                                 <span class="font-black text-[#212529] text-[14px] sm:text-[15px] leading-tight uppercase pr-1" x-text="p.nombre"></span>
                                 <div class="mt-auto pt-3 flex items-center justify-between">
-                                    <span class="text-[11px] font-black text-amber-500 uppercase tracking-wide">Ver opciones</span>
+                                    <span class="text-[11px] font-black text-yellow-500 uppercase tracking-wide">Ver opciones</span>
                                     <span class="pos-add-btn bg-[#ffc107] text-[#1a1100] shadow-sm group-hover:shadow-md">
                                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/></svg>
                                     </span>
@@ -874,11 +874,11 @@
                         <template x-for="b in getListaBebidas()" :key="'beb_'+b.nombre">
                             <button @click="abrirBebida(b)"
                                     class="pos-product-card bg-white border border-cyan-200/60 p-4 flex flex-col justify-between text-left min-h-[110px] shadow-sm hover:border-cyan-400 group">
-                                <div class="w-8 h-1 rounded-full bg-[#17a2b8] mb-3 group-hover:w-10 transition-all duration-200"></div>
+                                <div class="w-8 h-1 rounded-full bg-[#eab308] mb-3 group-hover:w-10 transition-all duration-200"></div>
                                 <span class="font-black text-[#212529] text-[14px] sm:text-[15px] leading-tight uppercase pr-1" x-text="b.nombre"></span>
                                 <div class="mt-auto pt-3 flex items-center justify-between">
                                     <span class="text-[11px] font-black text-cyan-600 uppercase tracking-wide">Elegir tamaño</span>
-                                    <span class="pos-add-btn bg-[#17a2b8] text-white shadow-sm group-hover:shadow-md">
+                                    <span class="pos-add-btn bg-[#eab308] text-white shadow-sm group-hover:shadow-md">
                                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/></svg>
                                     </span>
                                 </div>
@@ -905,7 +905,7 @@
 
 
             <div x-ref="cartPanel" class="pos-cart-panel lg:col-span-4 bg-white rounded-3xl shadow-xl border border-gray-100/80 flex flex-col lg:h-full lg:min-h-0 max-lg:mt-4 pb-20 lg:pb-0 overflow-hidden">
-                <div class="h-1.5 bg-gradient-to-r from-[#fd7e14] to-[#ffc107] shrink-0"></div>
+                <div class="h-1.5 bg-gradient-to-r from-[#15803d] to-[#ffc107] shrink-0"></div>
 
                 <div class="px-5 py-4 border-b border-gray-100 flex justify-between items-center shrink-0">
                     <div>
@@ -914,7 +914,7 @@
                         <p x-show="cartGroups.length === 0" class="text-[#6c757d] text-[12px] mt-1">Sin productos aún</p>
                     </div>
                     <div x-show="cartGroups.length > 0" x-cloak
-                         class="w-9 h-9 rounded-full bg-[#fd7e14] text-white flex items-center justify-center font-black text-[13px] shadow-sm">
+                         class="w-9 h-9 rounded-full bg-[#15803d] text-white flex items-center justify-center font-black text-[13px] shadow-sm">
                         <span x-text="cart.reduce((s,i) => s + i.qty, 0)"></span>
                     </div>
                 </div>
@@ -949,9 +949,9 @@
                                                     </button>
                                                 </div>
                                                 <div class="flex justify-between items-center pt-2.5 border-t border-gray-100">
-                                                    <label class="flex items-center gap-2 text-[13px] font-bold text-gray-600 cursor-pointer hover:text-[#fd7e14] transition-colors">
-                                                        <input type="checkbox" :checked="p.item.orilla_queso" @change="toggleOrilla(p.item.uid, $event.target.checked)" class="pos-cart-check rounded border-gray-300 text-[#fd7e14] focus:ring-[#fd7e14] w-4 h-4">
-                                                        Orilla Queso <span class="text-[#fd7e14]" x-text="'+$' + p.item.precio_orilla"></span>
+                                                    <label class="flex items-center gap-2 text-[13px] font-bold text-gray-600 cursor-pointer hover:text-[#15803d] transition-colors">
+                                                        <input type="checkbox" :checked="p.item.orilla_queso" @change="toggleOrilla(p.item.uid, $event.target.checked)" class="pos-cart-check rounded border-gray-300 text-[#15803d] focus:ring-[#15803d] w-4 h-4">
+                                                        Orilla Queso <span class="text-[#15803d]" x-text="'+$' + p.item.precio_orilla"></span>
                                                     </label>
                                                     <span class="text-[16px] font-black text-[#212529]" x-text="'$' + p.item.precioFinal.toFixed(2)"></span>
                                                 </div>
@@ -995,13 +995,13 @@
 
                                             <template x-if="group.item.is_magno || group.item.col === 'id_rec' || group.item.col === 'id_barr'">
                                                 <label class="flex items-center gap-2 text-[12px] text-[#495057] cursor-pointer mt-2 w-max bg-white px-2 py-1 rounded border border-gray-200 shadow-sm hover:bg-gray-50">
-                                                    <input type="checkbox" x-model="group.item.orilla_queso" @change="if(group.item.orilla_queso) fixPrecioOrilla(group.item); if(group.item.is_old) group.item.is_old = false; recalc()" class="pos-cart-check rounded border-gray-300 text-[#fd7e14] focus:ring-[#fd7e14] w-3.5 h-3.5">Orilla de queso <span class="font-bold text-[#fd7e14]" x-text="'+$' + (group.item.precio_orilla || dbPreciosOrilla.familiar)"></span>
+                                                    <input type="checkbox" x-model="group.item.orilla_queso" @change="if(group.item.orilla_queso) fixPrecioOrilla(group.item); if(group.item.is_old) group.item.is_old = false; recalc()" class="pos-cart-check rounded border-gray-300 text-[#15803d] focus:ring-[#15803d] w-3.5 h-3.5">Orilla de queso <span class="font-bold text-[#15803d]" x-text="'+$' + (group.item.precio_orilla || dbPreciosOrilla.familiar)"></span>
                                                 </label>
                                             </template>
 
                                             <template x-if="group.item.refresco_600 !== undefined">
                                                 <label class="flex items-center gap-2 text-[12px] text-[#495057] cursor-pointer mt-2 w-max bg-white px-2 py-1 rounded border border-gray-200 shadow-sm hover:bg-gray-50">
-                                                    <input type="checkbox" x-model="group.item.refresco_600" @change="if(group.item.is_old) group.item.is_old = false; recalc()" class="pos-cart-check rounded border-gray-300 text-[#17a2b8] focus:ring-[#17a2b8] w-3.5 h-3.5">+600ml <span class="font-bold text-[#17a2b8]">+$10</span>
+                                                    <input type="checkbox" x-model="group.item.refresco_600" @change="if(group.item.is_old) group.item.is_old = false; recalc()" class="pos-cart-check rounded border-gray-300 text-[#eab308] focus:ring-[#eab308] w-3.5 h-3.5">+600ml <span class="font-bold text-[#eab308]">+$10</span>
                                                 </label>
                                             </template>
 
@@ -1010,14 +1010,14 @@
                                                     <span class="text-[11px] font-black text-gray-500 uppercase tracking-widest block mb-2">Elegir Orilla Rellena (+$<span x-text="group.item.precio_orilla"></span>)</span>
                                                     <div class="space-y-1.5">
                                                         <template x-for="(pz, pIdx) in group.item.pizzas_paq" :key="pIdx">
-                                                            <label class="flex items-center gap-2 text-[12px] font-bold text-gray-700 cursor-pointer bg-white px-2.5 py-2 rounded shadow-sm border border-gray-100 hover:border-amber-400 transition-colors">
-                                                                <input type="checkbox" x-model="pz.orilla" @change="recalcPaqOrillas(group.item)" class="pos-cart-check rounded border-gray-300 text-[#fd7e14] focus:ring-[#fd7e14] w-4 h-4">
+                                                            <label class="flex items-center gap-2 text-[12px] font-bold text-gray-700 cursor-pointer bg-white px-2.5 py-2 rounded shadow-sm border border-gray-100 hover:border-green-700 transition-colors">
+                                                                <input type="checkbox" x-model="pz.orilla" @change="recalcPaqOrillas(group.item)" class="pos-cart-check rounded border-gray-300 text-[#15803d] focus:ring-[#15803d] w-4 h-4">
                                                                 <span x-text="pz.nombre"></span>
                                                             </label>
                                                         </template>
                                                     </div>
                                                     <div x-show="group.item.extra_paq" class="mt-2 pt-2 border-t border-gray-200 text-[12px] font-bold text-slate-700 px-1">
-                                                        <span class="text-amber-500 mr-1">+</span> <span x-text="group.item.extra_paq"></span>
+                                                        <span class="text-yellow-500 mr-1">+</span> <span x-text="group.item.extra_paq"></span>
                                                     </div>
                                                 </div>
                                             </template>
@@ -1066,18 +1066,18 @@
                         <button x-show="servicio === 1" type="button"
                                 @click="abrirSelectorMesa()"
                                 class="w-1/3 h-full bg-white border-2 rounded-xl px-3 text-[13px] font-black transition-all shadow-sm flex items-center justify-center gap-1.5 shrink-0"
-                                :class="mesa ? 'border-[#fd7e14] text-[#fd7e14]' : 'border-gray-300 text-gray-400 hover:border-[#fd7e14] hover:text-[#fd7e14]'">
+                                :class="mesa ? 'border-[#15803d] text-[#15803d]' : 'border-gray-300 text-gray-400 hover:border-[#15803d] hover:text-[#15803d]'">
                             <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>
                             <span x-text="mesa ? 'Mesa ' + mesa : 'Mesa'"></span>
                         </button>
-                        <input type="text" x-model="nombreClienteMesa" :class="servicio === 1 ? 'w-2/3' : 'w-full'" placeholder="Nombre del cliente *" class="h-full bg-white border border-gray-300 rounded-xl py-2 px-3 text-[14px] font-bold focus:outline-none focus:border-[#fd7e14] shadow-sm">
+                        <input type="text" x-model="nombreClienteMesa" :class="servicio === 1 ? 'w-2/3' : 'w-full'" placeholder="Nombre del cliente *" class="h-full bg-white border border-gray-300 rounded-xl py-2 px-3 text-[14px] font-bold focus:outline-none focus:border-[#15803d] shadow-sm">
                     </div>
 
                     {{-- Selector servicio + Enviar Orden --}}
                     <div class="flex h-[50px] relative gap-2">
                         {{-- Botón selector --}}
                         <button @click="openServicio = !openServicio"
-                                class="h-full bg-[#fd7e14] hover:bg-[#e36b0c] text-white font-bold text-[13px] flex justify-between items-center px-4 rounded-xl border-none transition-colors shadow-sm w-[46%] shrink-0">
+                                class="h-full bg-[#15803d] hover:bg-[#166534] text-white font-bold text-[13px] flex justify-between items-center px-4 rounded-xl border-none transition-colors shadow-sm w-[46%] shrink-0">
                             <div class="flex items-center gap-2">
                                 <svg x-show="servicio === 3" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
                                 <svg x-show="servicio === 1" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
@@ -1091,19 +1091,19 @@
                         {{-- Dropdown servicio --}}
                         <div x-show="openServicio" @click.away="openServicio = false" x-cloak
                              class="absolute bottom-full left-0 w-[240px] mb-2 bg-white border border-gray-200 rounded-2xl shadow-2xl z-50 py-1 overflow-hidden">
-                            <button @click="servicio = 3; openServicio = false" class="w-full text-left px-5 py-3 text-[14px] flex items-center gap-3 transition-colors border-b border-gray-100" :class="servicio === 3 ? 'text-[#fd7e14] font-black bg-orange-50' : 'text-[#495057] font-bold hover:bg-gray-50'">
+                            <button @click="servicio = 3; openServicio = false" class="w-full text-left px-5 py-3 text-[14px] flex items-center gap-3 transition-colors border-b border-gray-100" :class="servicio === 3 ? 'text-[#15803d] font-black bg-green-50' : 'text-[#495057] font-bold hover:bg-gray-50'">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
                                 A Domicilio
                             </button>
-                            <button @click="servicio = 1; openServicio = false" class="w-full text-left px-5 py-3 text-[14px] flex items-center gap-3 transition-colors border-b border-gray-100" :class="servicio === 1 ? 'text-[#fd7e14] font-black bg-orange-50' : 'text-[#495057] font-bold hover:bg-gray-50'">
+                            <button @click="servicio = 1; openServicio = false" class="w-full text-left px-5 py-3 text-[14px] flex items-center gap-3 transition-colors border-b border-gray-100" :class="servicio === 1 ? 'text-[#15803d] font-black bg-green-50' : 'text-[#495057] font-bold hover:bg-gray-50'">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                                 Comer Aquí
                             </button>
-                            <button @click="servicio = 2; openServicio = false" class="w-full text-left px-5 py-3 text-[14px] flex items-center gap-3 transition-colors border-b border-gray-100" :class="servicio === 2 ? 'text-[#fd7e14] font-black bg-orange-50' : 'text-[#495057] font-bold hover:bg-gray-50'">
+                            <button @click="servicio = 2; openServicio = false" class="w-full text-left px-5 py-3 text-[14px] flex items-center gap-3 transition-colors border-b border-gray-100" :class="servicio === 2 ? 'text-[#15803d] font-black bg-green-50' : 'text-[#495057] font-bold hover:bg-gray-50'">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
                                 Para Llevar
                             </button>
-                            <button @click="servicio = 4; openServicio = false" class="w-full text-left px-5 py-3 text-[14px] flex items-center gap-3 transition-colors" :class="servicio === 4 ? 'text-[#17a2b8] font-black bg-cyan-50' : 'text-[#495057] font-bold hover:bg-gray-50'">
+                            <button @click="servicio = 4; openServicio = false" class="w-full text-left px-5 py-3 text-[14px] flex items-center gap-3 transition-colors" :class="servicio === 4 ? 'text-[#eab308] font-black bg-cyan-50' : 'text-[#495057] font-bold hover:bg-gray-50'">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
                                 Pedido Especial
                             </button>
@@ -1113,10 +1113,10 @@
                         <button @click="procesarOrden()"
                                 :disabled="cart.length === 0 || isProcessing"
                                 :class="(cart.length === 0 || isProcessing)
-                                    ? 'bg-[#fd7e14]/40 text-white cursor-not-allowed'
+                                    ? 'bg-[#15803d]/40 text-white cursor-not-allowed'
                                     : (servicio === 4
-                                        ? 'bg-[#17a2b8] hover:bg-[#138496] text-white shadow-md shadow-cyan-500/20'
-                                        : 'bg-[#fd7e14] hover:bg-[#e36b0c] text-white shadow-md shadow-orange-500/20')"
+                                        ? 'bg-[#eab308] hover:bg-[#ca8a04] text-white shadow-md shadow-cyan-500/20'
+                                        : 'bg-[#15803d] hover:bg-[#166534] text-white shadow-md shadow-green-500/20')"
                                 class="flex-1 h-full font-black text-[15px] rounded-xl transition-all active:scale-[0.98]">
                             <span x-text="isProcessing ? 'Enviando...' : (id_venta_edit ? 'Guardar Cambios' : (servicio === 4 ? 'Programar Especial' : 'Enviar Orden'))"></span>
                         </button>
@@ -1133,11 +1133,11 @@
                     <button @click="modalComentarios = false" class="text-gray-400 hover:text-black font-bold text-xl">&times;</button>
                 </div>
                 <div class="p-5 bg-white">
-                    <textarea x-model="comentariosGeneralesTemp" rows="4" placeholder="Ej. Sin cebolla, extra servilletas..." class="w-full border border-gray-300 rounded-[8px] p-3 text-[14px] focus:outline-none focus:border-[#fd7e14]"></textarea>
+                    <textarea x-model="comentariosGeneralesTemp" rows="4" placeholder="Ej. Sin cebolla, extra servilletas..." class="w-full border border-gray-300 rounded-[8px] p-3 text-[14px] focus:outline-none focus:border-[#15803d]"></textarea>
                 </div>
                 <div class="p-5 bg-gray-50 border-t border-gray-100 flex justify-end gap-3">
                     <button @click="modalComentarios = false" class="px-4 py-2 bg-white border border-gray-300 rounded text-gray-600 font-bold">Cancelar</button>
-                    <button @click="guardarComentarios()" class="px-4 py-2 bg-[#fd7e14] text-white rounded font-bold shadow-sm">Guardar</button>
+                    <button @click="guardarComentarios()" class="px-4 py-2 bg-[#15803d] text-white rounded font-bold shadow-sm">Guardar</button>
                 </div>
             </div>
         </div>
@@ -1157,7 +1157,7 @@
                 <div class="pos-options-modal-header px-6 pt-6 pb-4 border-b border-slate-100 flex justify-between items-start">
                     <div>
                         <h2 class="pos-options-modal-title text-xl font-black text-slate-800 tracking-tight" x-text="opcItem?.nombre"></h2>
-                        <p class="text-[10px] font-black text-[#fd7e14] uppercase tracking-widest mt-0.5">Selecciona el tamaño</p>
+                        <p class="text-[10px] font-black text-[#15803d] uppercase tracking-widest mt-0.5">Selecciona el tamaño</p>
                     </div>
                     <button @click="modalOpc = false" class="pos-pressable w-9 h-9 flex items-center justify-center rounded-xl bg-slate-100 hover:bg-rose-50 text-slate-400 hover:text-rose-500 border border-slate-200 transition-all ml-3 shrink-0">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -1165,9 +1165,9 @@
                 </div>
                 <div class="pos-options-modal-body p-5 space-y-2.5 max-h-[60vh] overflow-y-auto scrollbar-hide">
                     <template x-for="t in opcItem?.tamanos" :key="t.id">
-                        <button @click="addOpc(t, $event)" class="pos-choice-card pos-size-option w-full flex justify-between items-center bg-white border border-slate-200 rounded-2xl px-5 py-4 hover:border-[#fd7e14] hover:ring-2 hover:ring-[#fd7e14]/20 hover:shadow-sm transition-all active:scale-[0.98] outline-none">
+                        <button @click="addOpc(t, $event)" class="pos-choice-card pos-size-option w-full flex justify-between items-center bg-white border border-slate-200 rounded-2xl px-5 py-4 hover:border-[#15803d] hover:ring-2 hover:ring-[#15803d]/20 hover:shadow-sm transition-all active:scale-[0.98] outline-none">
                             <span class="font-bold text-slate-800 text-[15px]" x-text="cleanSize(t.tamano)"></span>
-                            <span class="font-black text-[#fd7e14] text-[16px]" x-text="'$' + parseFloat(t.precio).toFixed(2)"></span>
+                            <span class="font-black text-[#15803d] text-[16px]" x-text="'$' + parseFloat(t.precio).toFixed(2)"></span>
                         </button>
                     </template>
                 </div>
@@ -1186,7 +1186,7 @@
                 <div class="px-6 pt-6 pb-4 border-b border-slate-100 flex justify-between items-start">
                     <div>
                         <h2 class="text-xl font-black text-slate-800 tracking-tight" x-text="bebidaItem?.nombre"></h2>
-                        <p class="text-[10px] font-black text-[#17a2b8] uppercase tracking-widest mt-0.5">Selecciona el tamaño</p>
+                        <p class="text-[10px] font-black text-[#eab308] uppercase tracking-widest mt-0.5">Selecciona el tamaño</p>
                     </div>
                     <button @click="modalBebida = false" class="pos-pressable w-9 h-9 flex items-center justify-center rounded-xl bg-slate-100 hover:bg-rose-50 text-slate-400 hover:text-rose-500 border border-slate-200 transition-all ml-3 shrink-0">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -1194,9 +1194,9 @@
                 </div>
                 <div class="p-5 space-y-2.5 max-h-[60vh] overflow-y-auto scrollbar-hide">
                     <template x-for="opc in bebidaItem?.opciones" :key="opc.id">
-                        <button @click="addBebida(opc, $event)" class="pos-choice-card w-full flex justify-between items-center bg-white border border-slate-200 rounded-2xl px-5 py-4 hover:border-[#17a2b8] hover:ring-2 hover:ring-[#17a2b8]/20 hover:shadow-sm transition-all active:scale-[0.98] outline-none">
+                        <button @click="addBebida(opc, $event)" class="pos-choice-card w-full flex justify-between items-center bg-white border border-slate-200 rounded-2xl px-5 py-4 hover:border-[#eab308] hover:ring-2 hover:ring-[#eab308]/20 hover:shadow-sm transition-all active:scale-[0.98] outline-none">
                             <span class="font-bold text-slate-800 text-[15px]" x-text="opc.tamano"></span>
-                            <span class="font-black text-[#17a2b8] text-[16px]" x-text="'$' + parseFloat(opc.precio).toFixed(2)"></span>
+                            <span class="font-black text-[#eab308] text-[16px]" x-text="'$' + parseFloat(opc.precio).toFixed(2)"></span>
                         </button>
                     </template>
                 </div>
@@ -1285,7 +1285,7 @@
         <div x-show="modalRectangular" x-cloak x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 translate-y-6" x-transition:enter-end="opacity-100 translate-y-0" x-transition:leave="transition ease-in duration-180" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 translate-y-8" class="fixed inset-0 bg-black/40 z-[100] flex items-center justify-center p-4 backdrop-blur-sm">
             <div class="bg-white rounded-xl shadow-2xl w-[700px] flex flex-col h-[85vh] overflow-hidden" @click.away="modalRectangular = false">
                 <div
-                    class="mobile-sheet-header bg-[#fd7e14] p-5 flex justify-between items-center text-white"
+                    class="mobile-sheet-header bg-[#15803d] p-5 flex justify-between items-center text-white"
                     @touchstart.passive="productModalTouchStartY = $event.touches[0].clientY"
                     @touchend.passive="if (($event.changedTouches[0].clientY - productModalTouchStartY) > 45) modalRectangular = false"
                 >
@@ -1297,10 +1297,10 @@
                     <div class="w-full md:w-[60%] p-6 overflow-y-auto border-r border-gray-100 bg-[#f8f9fa] scrollbar-hide flex flex-col">
                         <div class="grid grid-cols-2 gap-2 shrink-0">
                             <template x-for="i in 4">
-                                <div class="border-2 rounded-[8px] p-3 text-center transition-all h-[60px] flex items-center justify-center relative" :class="rectSel[i-1] ? 'border-[#fd7e14] bg-orange-50' : 'border-dashed border-gray-300 bg-white'">
+                                <div class="border-2 rounded-[8px] p-3 text-center transition-all h-[60px] flex items-center justify-center relative" :class="rectSel[i-1] ? 'border-[#15803d] bg-green-50' : 'border-dashed border-gray-300 bg-white'">
                                     <template x-if="rectSel[i-1]">
                                         <div class="w-full flex justify-between items-center px-1">
-                                            <span class="text-[12px] font-bold text-[#fd7e14] truncate" x-text="rectSel[i-1]"></span>
+                                            <span class="text-[12px] font-bold text-[#15803d] truncate" x-text="rectSel[i-1]"></span>
                                             <button @click="removeRectEsp(i-1)" class="text-red-500 font-bold ml-1">&times;</button>
                                         </div>
                                     </template>
@@ -1310,24 +1310,24 @@
 
                         <div class="flex-1 flex flex-col min-h-0 pt-4">
                             <div class="mb-3 flex rounded-md overflow-hidden border border-gray-300 bg-white shrink-0">
-                                <button @click="showIngs = false" :class="!showIngs ? 'bg-[#fd7e14] text-white font-bold' : 'text-gray-600'" class="flex-1 py-1.5 text-[12px] transition-colors">Especialidades</button>
-                                <button @click="showIngs = true" :class="showIngs ? 'bg-[#fd7e14] text-white font-bold' : 'text-gray-600'" class="flex-1 py-1.5 text-[12px] transition-colors">Por Ingrediente</button>
+                                <button @click="showIngs = false" :class="!showIngs ? 'bg-[#15803d] text-white font-bold' : 'text-gray-600'" class="flex-1 py-1.5 text-[12px] transition-colors">Especialidades</button>
+                                <button @click="showIngs = true" :class="showIngs ? 'bg-[#15803d] text-white font-bold' : 'text-gray-600'" class="flex-1 py-1.5 text-[12px] transition-colors">Por Ingrediente</button>
                             </div>
                             <div x-show="!showIngs" class="grid grid-cols-2 gap-2 overflow-y-auto pr-1 scrollbar-hide pb-2">
                                 <template x-for="esp in dbEspecialidades" :key="esp.id_esp">
-                                    <button @click="addRectEsp(esp.nombre)" :disabled="rectSel.length >= 4" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold text-left bg-white text-gray-700 hover:border-orange-400 disabled:opacity-50 transition-colors" x-text="esp.nombre"></button>
+                                    <button @click="addRectEsp(esp.nombre)" :disabled="rectSel.length >= 4" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold text-left bg-white text-gray-700 hover:border-green-600 disabled:opacity-50 transition-colors" x-text="esp.nombre"></button>
                                 </template>
                             </div>
                             <div x-show="showIngs" x-cloak class="flex flex-col h-full overflow-hidden">
                                 <div class="grid grid-cols-2 gap-1.5 overflow-y-auto pr-1 mb-2 flex-1 scrollbar-hide">
                                     <template x-for="ing in dbIngredientes" :key="ing.id_ingrediente">
                                         <label class="flex items-center gap-1.5 cursor-pointer text-[11px] font-bold text-gray-600 p-1.5 border border-gray-100 rounded hover:bg-gray-50 bg-white transition-colors">
-                                            <input type="checkbox" :value="ing.ingrediente" x-model="tempIngs" class="w-3.5 h-3.5 text-[#fd7e14] rounded border-gray-300 focus:ring-[#fd7e14]">
+                                            <input type="checkbox" :value="ing.ingrediente" x-model="tempIngs" class="w-3.5 h-3.5 text-[#15803d] rounded border-gray-300 focus:ring-[#15803d]">
                                             <span x-text="ing.ingrediente" class="truncate leading-tight"></span>
                                         </label>
                                     </template>
                                 </div>
-                                <button @click="if(tempIngs.length > 0) { addRectEsp(tempIngs.join(', ')); tempIngs=[]; showIngs=false; }" :disabled="tempIngs.length === 0 || rectSel.length >= 4" class="pos-pressable w-full bg-[#fd7e14] hover:bg-[#e36b0c] text-white font-bold py-2 rounded-[6px] text-[12px] disabled:opacity-50 transition-colors shadow-sm shrink-0">
+                                <button @click="if(tempIngs.length > 0) { addRectEsp(tempIngs.join(', ')); tempIngs=[]; showIngs=false; }" :disabled="tempIngs.length === 0 || rectSel.length >= 4" class="pos-pressable w-full bg-[#15803d] hover:bg-[#166534] text-white font-bold py-2 rounded-[6px] text-[12px] disabled:opacity-50 transition-colors shadow-sm shrink-0">
                                     Añadir Personalizada
                                 </button>
                             </div>
@@ -1343,7 +1343,7 @@
                                 <span class="text-gray-500 text-[14px] font-bold">Total</span>
                                 <span class="font-black text-[#28a745] text-[26px]" x-text="'$' + (rectItem ? parseFloat(rectItem.precio).toFixed(2) : '0.00')"></span>
                             </div>
-                            <button @click="addRectangular($event)" :disabled="rectSel.length !== 4" :class="rectSel.length !== 4 ? 'bg-[#ced4da] text-gray-500 cursor-not-allowed' : 'bg-[#fd7e14] text-white hover:bg-[#e36b0c]'" class="pos-pressable w-full font-bold py-3.5 rounded-[8px] text-[14px]">Añadir</button>
+                            <button @click="addRectangular($event)" :disabled="rectSel.length !== 4" :class="rectSel.length !== 4 ? 'bg-[#ced4da] text-gray-500 cursor-not-allowed' : 'bg-[#15803d] text-white hover:bg-[#166534]'" class="pos-pressable w-full font-bold py-3.5 rounded-[8px] text-[14px]">Añadir</button>
                         </div>
                     </div>
                 </div>
@@ -1355,7 +1355,7 @@
         <div x-show="modalBarra" x-cloak x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 translate-y-6" x-transition:enter-end="opacity-100 translate-y-0" x-transition:leave="transition ease-in duration-180" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 translate-y-8" class="fixed inset-0 bg-black/40 z-[100] flex items-center justify-center p-4 backdrop-blur-sm">
             <div class="bg-white rounded-xl shadow-2xl w-[700px] flex flex-col h-[85vh] overflow-hidden" @click.away="modalBarra = false">
                 <div
-                    class="mobile-sheet-header bg-[#17a2b8] p-5 flex justify-between items-center text-white"
+                    class="mobile-sheet-header bg-[#eab308] p-5 flex justify-between items-center text-white"
                     @touchstart.passive="productModalTouchStartY = $event.touches[0].clientY"
                     @touchend.passive="if (($event.changedTouches[0].clientY - productModalTouchStartY) > 45) modalBarra = false"
                 >
@@ -1367,10 +1367,10 @@
                     <div class="w-full md:w-[60%] p-6 overflow-y-auto border-r border-gray-100 bg-[#f8f9fa] scrollbar-hide flex flex-col">
                         <div class="grid grid-cols-2 gap-2 shrink-0">
                             <template x-for="i in 2">
-                                <div class="border-2 rounded-[8px] p-3 text-center transition-all h-[60px] flex items-center justify-center relative" :class="barraSel[i-1] ? 'border-[#17a2b8] bg-cyan-50' : 'border-dashed border-gray-300 bg-white'">
+                                <div class="border-2 rounded-[8px] p-3 text-center transition-all h-[60px] flex items-center justify-center relative" :class="barraSel[i-1] ? 'border-[#eab308] bg-cyan-50' : 'border-dashed border-gray-300 bg-white'">
                                     <template x-if="barraSel[i-1]">
                                         <div class="w-full flex justify-between items-center px-1">
-                                            <span class="text-[12px] font-bold text-[#17a2b8]" x-text="barraSel[i-1]"></span>
+                                            <span class="text-[12px] font-bold text-[#eab308]" x-text="barraSel[i-1]"></span>
                                             <button @click="removeBarraEsp(i-1)" class="text-red-500 font-bold ml-1">&times;</button>
                                         </div>
                                     </template>
@@ -1380,24 +1380,24 @@
 
                         <div class="flex-1 flex flex-col min-h-0 pt-4">
                             <div class="mb-3 flex rounded-md overflow-hidden border border-gray-300 bg-white shrink-0">
-                                <button @click="showIngs = false" :class="!showIngs ? 'bg-[#17a2b8] text-white font-bold' : 'text-gray-600'" class="flex-1 py-1.5 text-[12px] transition-colors">Especialidades</button>
-                                <button @click="showIngs = true" :class="showIngs ? 'bg-[#17a2b8] text-white font-bold' : 'text-gray-600'" class="flex-1 py-1.5 text-[12px] transition-colors">Por Ingrediente</button>
+                                <button @click="showIngs = false" :class="!showIngs ? 'bg-[#eab308] text-white font-bold' : 'text-gray-600'" class="flex-1 py-1.5 text-[12px] transition-colors">Especialidades</button>
+                                <button @click="showIngs = true" :class="showIngs ? 'bg-[#eab308] text-white font-bold' : 'text-gray-600'" class="flex-1 py-1.5 text-[12px] transition-colors">Por Ingrediente</button>
                             </div>
                             <div x-show="!showIngs" class="grid grid-cols-2 gap-2 overflow-y-auto pr-1 scrollbar-hide pb-2">
                                 <template x-for="esp in dbEspecialidades" :key="esp.id_esp">
-                                    <button @click="addBarraEsp(esp.nombre)" :disabled="barraSel.length >= 2" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold text-left bg-white text-gray-700 hover:border-[#17a2b8] disabled:opacity-50 transition-colors" x-text="esp.nombre"></button>
+                                    <button @click="addBarraEsp(esp.nombre)" :disabled="barraSel.length >= 2" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold text-left bg-white text-gray-700 hover:border-[#eab308] disabled:opacity-50 transition-colors" x-text="esp.nombre"></button>
                                 </template>
                             </div>
                             <div x-show="showIngs" x-cloak class="flex flex-col h-full overflow-hidden">
                                 <div class="grid grid-cols-2 gap-1.5 overflow-y-auto pr-1 mb-2 flex-1 scrollbar-hide">
                                     <template x-for="ing in dbIngredientes" :key="ing.id_ingrediente">
                                         <label class="flex items-center gap-1.5 cursor-pointer text-[11px] font-bold text-gray-600 p-1.5 border border-gray-100 rounded hover:bg-gray-50 bg-white transition-colors">
-                                            <input type="checkbox" :value="ing.ingrediente" x-model="tempIngs" class="w-3.5 h-3.5 text-[#17a2b8] rounded border-gray-300 focus:ring-[#17a2b8]">
+                                            <input type="checkbox" :value="ing.ingrediente" x-model="tempIngs" class="w-3.5 h-3.5 text-[#eab308] rounded border-gray-300 focus:ring-[#eab308]">
                                             <span x-text="ing.ingrediente" class="truncate leading-tight"></span>
                                         </label>
                                     </template>
                                 </div>
-                                <button @click="if(tempIngs.length > 0) { addBarraEsp(tempIngs.join(', ')); tempIngs=[]; showIngs=false; }" :disabled="tempIngs.length === 0 || barraSel.length >= 2" class="pos-pressable w-full bg-[#17a2b8] hover:bg-[#138496] text-white font-bold py-2 rounded-[6px] text-[12px] disabled:opacity-50 transition-colors shadow-sm shrink-0">
+                                <button @click="if(tempIngs.length > 0) { addBarraEsp(tempIngs.join(', ')); tempIngs=[]; showIngs=false; }" :disabled="tempIngs.length === 0 || barraSel.length >= 2" class="pos-pressable w-full bg-[#eab308] hover:bg-[#ca8a04] text-white font-bold py-2 rounded-[6px] text-[12px] disabled:opacity-50 transition-colors shadow-sm shrink-0">
                                     Añadir Personalizada
                                 </button>
                             </div>
@@ -1413,7 +1413,7 @@
                                 <span class="text-gray-500 text-[14px] font-bold">Total</span>
                                 <span class="font-black text-[#28a745] text-[26px]" x-text="'$' + (barraItem ? parseFloat(barraItem.precio).toFixed(2) : '0.00')"></span>
                             </div>
-                            <button @click="addBarra($event)" :disabled="barraSel.length !== 2" :class="barraSel.length !== 2 ? 'bg-[#ced4da] text-gray-500 cursor-not-allowed' : 'bg-[#17a2b8] text-white hover:bg-[#138496]'" class="pos-pressable w-full font-bold py-3.5 rounded-[8px] text-[14px]">Añadir</button>
+                            <button @click="addBarra($event)" :disabled="barraSel.length !== 2" :class="barraSel.length !== 2 ? 'bg-[#ced4da] text-gray-500 cursor-not-allowed' : 'bg-[#eab308] text-white hover:bg-[#ca8a04]'" class="pos-pressable w-full font-bold py-3.5 rounded-[8px] text-[14px]">Añadir</button>
                         </div>
                     </div>
                 </div>
@@ -1433,8 +1433,8 @@
                 <div class="flex flex-col md:flex-row flex-1 overflow-hidden">
                     <div class="w-full md:w-[65%] p-6 overflow-y-auto border-r border-gray-100 bg-[#f8f9fa] scrollbar-hide flex flex-col">
                         <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 shrink-0">
-                            <template x-for="tam in dbTamanosBase" :key="tam.id_tamañop">
-                                <button @click="mitTam = tam; mitSel = []" :class="mitTam?.id_tamañop === tam.id_tamañop ? 'border-red-500 bg-red-50 shadow' : 'border-gray-200 bg-white'" class="pos-choice-card border rounded-[8px] py-4 text-center">
+                            <template x-for="tam in dbTamanosBase" :key="tam.id_tamano_pizza">
+                                <button @click="mitTam = tam; mitSel = []" :class="mitTam?.id_tamano_pizza === tam.id_tamano_pizza ? 'border-red-500 bg-red-50 shadow' : 'border-gray-200 bg-white'" class="pos-choice-card border rounded-[8px] py-4 text-center">
                                     <span class="block font-bold text-black text-[14px]" x-text="cleanSize(tam.tamano)"></span>
                                 </button>
                             </template>
@@ -1507,7 +1507,7 @@
                     </ul>
 
                     <label class="flex items-center gap-2 mt-2 mb-4 cursor-pointer bg-white border border-gray-200 p-2.5 rounded-[8px] shadow-sm w-max">
-                        <input type="checkbox" x-model="paq1MitadesMode" @change="paq1Pizzas=[]; paq1Halves=[]" class="rounded border-gray-300 text-[#fd7e14] focus:ring-[#fd7e14] w-4 h-4">
+                        <input type="checkbox" x-model="paq1MitadesMode" @change="paq1Pizzas=[]; paq1Halves=[]" class="rounded border-gray-300 text-[#15803d] focus:ring-[#15803d] w-4 h-4">
                         <span class="text-[13px] font-bold text-gray-700">Armar Pizzas Mitad y Mitad</span>
                     </label>
 
@@ -1605,7 +1605,7 @@
 
                             {{-- Checkbox mitad y mitad --}}
                             <label class="flex items-center gap-2 mb-2 cursor-pointer bg-white border border-gray-200 p-2.5 rounded-[8px] shadow-sm shrink-0">
-                                <input type="checkbox" x-model="paq2MitadesMode" @change="paq2MitadesArr=[]; paq2Pizza=''" class="rounded border-gray-300 text-[#fd7e14] focus:ring-[#fd7e14] w-4 h-4">
+                                <input type="checkbox" x-model="paq2MitadesMode" @change="paq2MitadesArr=[]; paq2Pizza=''" class="rounded border-gray-300 text-[#15803d] focus:ring-[#15803d] w-4 h-4">
                                 <span class="text-[13px] font-bold text-gray-700">Hacer pizza Mitad y Mitad</span>
                             </label>
 
@@ -1620,14 +1620,14 @@
                                 {{-- Modo normal: selección única --}}
                                 <div x-show="!paq2MitadesMode" class="grid grid-cols-2 gap-2 overflow-y-auto pr-1 scrollbar-hide pb-2">
                                     <template x-for="esp in dbEspecialidades" :key="esp.id_esp">
-                                        <button @click="addPaq2Esp(esp.nombre)" :class="paq2Pizza === esp.nombre ? 'border-[#ffc107] bg-[#fff9c4]' : 'bg-white border-gray-200'" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold hover:border-amber-400 transition-colors" x-text="esp.nombre"></button>
+                                        <button @click="addPaq2Esp(esp.nombre)" :class="paq2Pizza === esp.nombre ? 'border-[#ffc107] bg-[#fff9c4]' : 'bg-white border-gray-200'" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold hover:border-green-700 transition-colors" x-text="esp.nombre"></button>
                                     </template>
                                 </div>
                                 {{-- Modo mitad y mitad --}}
                                 <div x-show="paq2MitadesMode" x-cloak class="flex flex-col h-full min-h-0">
                                     <div class="grid grid-cols-2 gap-2 overflow-y-auto pr-1 scrollbar-hide pb-2 flex-1">
                                         <template x-for="esp in dbEspecialidades" :key="esp.id_esp">
-                                            <button @click="addPaq2Esp(esp.nombre)" :disabled="paq2MitadesArr.length >= 2" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold bg-white hover:border-amber-400 disabled:opacity-50 transition-colors" x-text="esp.nombre"></button>
+                                            <button @click="addPaq2Esp(esp.nombre)" :disabled="paq2MitadesArr.length >= 2" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold bg-white hover:border-green-700 disabled:opacity-50 transition-colors" x-text="esp.nombre"></button>
                                         </template>
                                     </div>
                                 </div>
@@ -1638,7 +1638,7 @@
                                 <div class="grid grid-cols-2 gap-1.5 overflow-y-auto pr-1 mb-2 flex-1 scrollbar-hide bg-white border border-gray-100 rounded-lg p-2">
                                     <template x-for="ing in dbIngredientes" :key="ing.id_ingrediente">
                                         <label class="flex items-center gap-1.5 cursor-pointer text-[11px] font-bold text-gray-600 p-1.5 border border-gray-100 rounded hover:bg-gray-50 bg-white transition-colors">
-                                            <input type="checkbox" :value="ing.ingrediente" x-model="tempIngs" class="w-3.5 h-3.5 text-amber-500 rounded border-gray-300 focus:ring-amber-500">
+                                            <input type="checkbox" :value="ing.ingrediente" x-model="tempIngs" class="w-3.5 h-3.5 text-yellow-500 rounded border-gray-300 focus:ring-yellow-500">
                                             <span x-text="ing.ingrediente" class="truncate leading-tight"></span>
                                         </label>
                                     </template>
@@ -1755,7 +1755,7 @@
 
                         <div x-show="paqTab === 'esp'" class="grid grid-cols-2 gap-2 overflow-y-auto pr-1 scrollbar-hide pb-2">
                             <template x-for="esp in dbEspecialidades" :key="esp.id_esp">
-                                <button @click="if(paq3Pizzas.length < 3) paq3Pizzas.push(esp.nombre)" :disabled="paq3Pizzas.length >= 3" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold text-left bg-white text-gray-700 hover:border-amber-400 disabled:opacity-50 transition-colors" x-text="esp.nombre"></button>
+                                <button @click="if(paq3Pizzas.length < 3) paq3Pizzas.push(esp.nombre)" :disabled="paq3Pizzas.length >= 3" class="pos-choice-card border rounded-[8px] p-2.5 text-[12px] font-bold text-left bg-white text-gray-700 hover:border-green-700 disabled:opacity-50 transition-colors" x-text="esp.nombre"></button>
                             </template>
                         </div>
 
@@ -1835,21 +1835,21 @@
        <div x-show="modalIngredientes" x-cloak x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 translate-y-6" x-transition:enter-end="opacity-100 translate-y-0" x-transition:leave="transition ease-in duration-180" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 translate-y-8" class="fixed inset-0 bg-black/40 z-[100] flex items-center justify-center p-4 backdrop-blur-sm">
         <div class="bg-white rounded-xl shadow-2xl w-[600px] flex flex-col h-[85vh] overflow-hidden" @click.away="modalIngredientes = false">
             <div
-                class="mobile-sheet-header bg-[#fd7e14] p-5 flex justify-between items-center text-white"
+                class="mobile-sheet-header bg-[#15803d] p-5 flex justify-between items-center text-white"
                 @touchstart.passive="productModalTouchStartY = $event.touches[0].clientY"
                 @touchend.passive="if (($event.changedTouches[0].clientY - productModalTouchStartY) > 45) modalIngredientes = false"
             >
 
                 <h2 class="text-xl font-bold">Armar por Ingrediente (Pizza Completa)</h2>
-                <button @click="modalIngredientes = false" class="hover:text-orange-200 font-bold text-2xl leading-none">&times;</button>
+                <button @click="modalIngredientes = false" class="hover:text-green-200 font-bold text-2xl leading-none">&times;</button>
             </div>
             
             <div class="flex-1 overflow-y-auto p-6 bg-[#f8f9fa] space-y-5 scrollbar-hide">
                 <div>
                     <div class="text-[12px] font-black text-gray-400 uppercase tracking-widest mb-2">1. Selecciona el tamaño</div>
                     <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
-                        <template x-for="tam in dbTamanosBase" :key="tam.id_tamañop">
-                            <button @click="ingTam = tam" :class="ingTam?.id_tamañop === tam.id_tamañop ? 'border-orange-500 bg-orange-50 shadow' : 'border-gray-200 bg-white'" class="pos-choice-card border rounded-[8px] py-4 text-center transition-all">
+                        <template x-for="tam in dbTamanosBase" :key="tam.id_tamano_pizza">
+                            <button @click="ingTam = tam" :class="ingTam?.id_tamano_pizza === tam.id_tamano_pizza ? 'border-green-700 bg-green-50 shadow' : 'border-gray-200 bg-white'" class="pos-choice-card border rounded-[8px] py-4 text-center transition-all">
                                 <span class="block font-bold text-black text-[14px]" x-text="cleanSize(tam.tamano)"></span>
                             </button>
                         </template>
@@ -1860,29 +1860,29 @@
                     <div class="text-[12px] font-black text-gray-400 uppercase tracking-widest mb-2">2. Elige los ingredientes</div>
                     
                     <div class="flex border-b border-gray-200 mb-4 bg-white rounded-t-lg overflow-hidden">
-                        <button @click="ingModo = 'completa'" :class="ingModo === 'completa' ? 'border-[#fd7e14] text-[#fd7e14] bg-orange-50/50' : 'border-transparent text-gray-500 hover:text-gray-700 hover:bg-gray-50'" class="flex-1 py-3 font-bold text-sm border-b-2 transition-all">Completa</button>
-                        <button @click="ingModo = 'mitad1'" :class="ingModo === 'mitad1' ? 'border-[#fd7e14] text-[#fd7e14] bg-orange-50/50' : 'border-transparent text-gray-500 hover:text-gray-700 hover:bg-gray-50'" class="flex-1 py-3 font-bold text-sm border-b-2 transition-all">Mitad 1</button>
-                        <button @click="ingModo = 'mitad2'" :class="ingModo === 'mitad2' ? 'border-[#fd7e14] text-[#fd7e14] bg-orange-50/50' : 'border-transparent text-gray-500 hover:text-gray-700 hover:bg-gray-50'" class="flex-1 py-3 font-bold text-sm border-b-2 transition-all">Mitad 2</button>
+                        <button @click="ingModo = 'completa'" :class="ingModo === 'completa' ? 'border-[#15803d] text-[#15803d] bg-green-50/50' : 'border-transparent text-gray-500 hover:text-gray-700 hover:bg-gray-50'" class="flex-1 py-3 font-bold text-sm border-b-2 transition-all">Completa</button>
+                        <button @click="ingModo = 'mitad1'" :class="ingModo === 'mitad1' ? 'border-[#15803d] text-[#15803d] bg-green-50/50' : 'border-transparent text-gray-500 hover:text-gray-700 hover:bg-gray-50'" class="flex-1 py-3 font-bold text-sm border-b-2 transition-all">Mitad 1</button>
+                        <button @click="ingModo = 'mitad2'" :class="ingModo === 'mitad2' ? 'border-[#15803d] text-[#15803d] bg-green-50/50' : 'border-transparent text-gray-500 hover:text-gray-700 hover:bg-gray-50'" class="flex-1 py-3 font-bold text-sm border-b-2 transition-all">Mitad 2</button>
                     </div>
 
                     <div class="mb-3 relative">
                         <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
                         </span>
-                        <input type="text" x-model="searchIng" placeholder="Buscar ingrediente..." class="w-full pl-9 pr-3 py-2.5 border border-gray-300 rounded-[8px] text-[13px] font-medium focus:outline-none focus:border-[#fd7e14]">
+                        <input type="text" x-model="searchIng" placeholder="Buscar ingrediente..." class="w-full pl-9 pr-3 py-2.5 border border-gray-300 rounded-[8px] text-[13px] font-medium focus:outline-none focus:border-[#15803d]">
                     </div>
 
                     <div class="pos-modal-ing-grid grid grid-cols-2 sm:grid-cols-3 gap-2 bg-white border border-gray-200 rounded-[8px] p-4 shadow-sm min-h-[150px] max-h-[220px] overflow-y-auto scrollbar-hide">
                         <template x-for="ing in getIngredientesFiltrados()" :key="ing.id_ingrediente">
-                            <label class="pos-ing-label flex items-center gap-2 cursor-pointer text-[13px] text-[#495057] font-medium p-1.5 hover:bg-orange-50 rounded transition-colors">
+                            <label class="pos-ing-label flex items-center gap-2 cursor-pointer text-[13px] text-[#495057] font-medium p-1.5 hover:bg-green-50 rounded transition-colors">
                                 <template x-if="ingModo === 'completa'">
-                                    <input type="checkbox" :value="ing.ingrediente" x-model="ingSel" class="rounded border-gray-300 text-[#fd7e14] focus:ring-[#fd7e14] w-4 h-4">
+                                    <input type="checkbox" :value="ing.ingrediente" x-model="ingSel" class="rounded border-gray-300 text-[#15803d] focus:ring-[#15803d] w-4 h-4">
                                 </template>
                                 <template x-if="ingModo === 'mitad1'">
-                                    <input type="checkbox" :value="ing.ingrediente" x-model="ingMitad1" class="rounded border-gray-300 text-[#fd7e14] focus:ring-[#fd7e14] w-4 h-4">
+                                    <input type="checkbox" :value="ing.ingrediente" x-model="ingMitad1" class="rounded border-gray-300 text-[#15803d] focus:ring-[#15803d] w-4 h-4">
                                 </template>
                                 <template x-if="ingModo === 'mitad2'">
-                                    <input type="checkbox" :value="ing.ingrediente" x-model="ingMitad2" class="rounded border-gray-300 text-[#fd7e14] focus:ring-[#fd7e14] w-4 h-4">
+                                    <input type="checkbox" :value="ing.ingrediente" x-model="ingMitad2" class="rounded border-gray-300 text-[#15803d] focus:ring-[#15803d] w-4 h-4">
                                 </template>
                                 <span x-text="ing.ingrediente"></span>
                             </label>
@@ -1892,11 +1892,11 @@
                     <div x-show="ingModo !== 'completa'" class="mt-4 flex gap-3">
                         <div class="flex-1 bg-white border border-gray-200 rounded-lg p-3 shadow-sm">
                             <div class="text-[10px] font-black text-gray-400 uppercase mb-1">Mitad 1</div>
-                            <div class="text-[12px] font-bold text-orange-600 leading-tight" x-text="ingMitad1.length > 0 ? ingMitad1.join(', ') : 'SÓLO QUESO'"></div>
+                            <div class="text-[12px] font-bold text-green-700 leading-tight" x-text="ingMitad1.length > 0 ? ingMitad1.join(', ') : 'SÓLO QUESO'"></div>
                         </div>
                         <div class="flex-1 bg-white border border-gray-200 rounded-lg p-3 shadow-sm">
                             <div class="text-[10px] font-black text-gray-400 uppercase mb-1">Mitad 2</div>
-                            <div class="text-[12px] font-bold text-orange-600 leading-tight" x-text="ingMitad2.length > 0 ? ingMitad2.join(', ') : 'SÓLO QUESO'"></div>
+                            <div class="text-[12px] font-bold text-green-700 leading-tight" x-text="ingMitad2.length > 0 ? ingMitad2.join(', ') : 'SÓLO QUESO'"></div>
                         </div>
                     </div>
                 </div>
@@ -1907,7 +1907,7 @@
                     <span class="text-gray-500 font-bold">Total a cobrar:</span>
                     <span class="font-black text-[#28a745] text-2xl" x-text="'$' + (ingTam ? parseFloat(ingTam.precio).toFixed(2) : '0.00')"></span>
                 </div>
-                <button @click="addIngrediente($event)" :disabled="!ingresoValido()" :class="!ingresoValido() ? 'bg-[#ced4da] text-white cursor-not-allowed' : 'bg-[#fd7e14] hover:bg-[#e36b0c] text-white shadow-md active:scale-95'" class="pos-pressable w-full font-black uppercase italic tracking-widest py-4 rounded-[8px] text-[13px] transition-all">Añadir a la Orden</button>
+                <button @click="addIngrediente($event)" :disabled="!ingresoValido()" :class="!ingresoValido() ? 'bg-[#ced4da] text-white cursor-not-allowed' : 'bg-[#15803d] hover:bg-[#166534] text-white shadow-md active:scale-95'" class="pos-pressable w-full font-black uppercase italic tracking-widest py-4 rounded-[8px] text-[13px] transition-all">Añadir a la Orden</button>
             </div>
         </div>
     </div>
@@ -1916,7 +1916,7 @@
         <div class="bg-white rounded-xl shadow-2xl w-[900px] max-w-[95vw] flex flex-col max-h-[95vh] overflow-hidden">
             <div class="p-6 border-b border-gray-100 flex justify-between items-center bg-gray-50 shrink-0">
                 <h2 class="text-3xl font-black text-gray-800 flex items-center gap-3">
-                    <svg class="w-8 h-8 text-[#fd7e14]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
+                    <svg class="w-8 h-8 text-[#15803d]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
                     <span x-text="soloClienteMode ? 'Buscar Cliente' : 'Dirección de Entrega'"></span>
                 </h2>
                 <button @click="modalCliente = false; if(servicio === 4) modalEspecial = true;" class="text-gray-400 hover:text-black font-bold text-4xl leading-none">&times;</button>
@@ -1941,7 +1941,7 @@
                                    x-model="searchClienteText" 
                                    placeholder="Escribe el nombre o teléfono del cliente..." 
                                    autocomplete="off"
-                                   class="w-full border-2 border-gray-300 rounded-[8px] py-4 pl-12 pr-5 text-[20px] font-medium focus:border-[#fd7e14] focus:ring-4 focus:ring-orange-100 focus:outline-none transition-all">
+                                   class="w-full border-2 border-gray-300 rounded-[8px] py-4 pl-12 pr-5 text-[20px] font-medium focus:border-[#15803d] focus:ring-4 focus:ring-green-100 focus:outline-none transition-all">
                         </div>
                         
                         <div class="bg-white border border-gray-200 rounded-[8px] shadow-inner max-h-[300px] overflow-y-auto">
@@ -1952,7 +1952,7 @@
                             </template>
 
                             <template x-for="cl in getClientesFiltrados()" :key="cl.id_cliente || cl.id_clie || Math.random()">
-                                <div @click="seleccionarCliente(cl)" class="pos-client-row px-6 py-4 hover:bg-orange-50 cursor-pointer border-b border-gray-100 last:border-0 flex justify-between items-center transition-colors">
+                                <div @click="seleccionarCliente(cl)" class="pos-client-row px-6 py-4 hover:bg-green-50 cursor-pointer border-b border-gray-100 last:border-0 flex justify-between items-center transition-colors">
                                     <span class="font-bold text-[18px] text-gray-800" x-text="getClienteNombre(cl)"></span>
                                     <span class="text-[15px] text-gray-600 font-bold bg-gray-100 border border-gray-200 px-3 py-1.5 rounded-md shadow-sm" x-text="getClienteTelefono(cl)"></span>
                                 </div>
@@ -1977,16 +1977,16 @@
                         <div class="flex gap-4">
                             <div class="flex-1">
                                 <label class="block text-[15px] font-bold text-gray-600 mb-2">Nombre *</label>
-                                <input type="text" x-model="nuevoClienteData.nombre" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#fd7e14] focus:outline-none">
+                                <input type="text" x-model="nuevoClienteData.nombre" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#15803d] focus:outline-none">
                             </div>
                             <div class="flex-1">
                                 <label class="block text-[15px] font-bold text-gray-600 mb-2">Apellidos *</label>
-                                <input type="text" x-model="nuevoClienteData.apellido" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#fd7e14] focus:outline-none">
+                                <input type="text" x-model="nuevoClienteData.apellido" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#15803d] focus:outline-none">
                             </div>
                         </div>
                         <div>
                             <label class="block text-[15px] font-bold text-gray-600 mb-2">Teléfono *</label>
-                            <input type="text" x-model="nuevoClienteData.telefono" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#fd7e14] focus:outline-none">
+                            <input type="text" x-model="nuevoClienteData.telefono" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#15803d] focus:outline-none">
                         </div>
                     </div>
                 </div>
@@ -2002,9 +2002,9 @@
                     <div x-show="!dirFormVisible && direccionesCliente.length > 0" class="space-y-3 max-h-60 overflow-y-auto pr-1">
                         <template x-for="dir in direccionesCliente" :key="dir.id_direccion || dir.id_dir || Math.random()">
                             <label class="block cursor-pointer">
-                                <div class="pos-address-card border rounded-[8px] p-5 transition-colors" :class="dirSeleccionada === (dir.id_direccion || dir.id_dir) ? 'is-selected border-2 border-[#fd7e14] bg-orange-50 shadow-md' : 'border-gray-200 hover:bg-gray-50'">
+                                <div class="pos-address-card border rounded-[8px] p-5 transition-colors" :class="dirSeleccionada === (dir.id_direccion || dir.id_dir) ? 'is-selected border-2 border-[#15803d] bg-green-50 shadow-md' : 'border-gray-200 hover:bg-gray-50'">
                                     <div class="flex items-start gap-4">
-                                        <input type="radio" :value="dir.id_direccion || dir.id_dir" x-model="dirSeleccionada" class="mt-1 text-[#fd7e14] focus:ring-[#fd7e14] w-6 h-6">
+                                        <input type="radio" :value="dir.id_direccion || dir.id_dir" x-model="dirSeleccionada" class="mt-1 text-[#15803d] focus:ring-[#15803d] w-6 h-6">
                                         <div class="text-[15px] text-gray-700 leading-snug">
                                             <span class="font-black block text-[18px] text-black mb-1.5" x-text="dir.calle || dir.Calle || 'Sin calle'"></span>
                                             <span class="block text-gray-600 mb-1" x-text="'Manzana: ' + (dir.manzana||dir.Manzana||'-') + ' | Lote: ' + (dir.lote||dir.Lote||'-')"></span>
@@ -2024,25 +2024,25 @@
                         <h4 class="font-black text-[18px] text-gray-800 border-b border-gray-200 pb-3">Registrar Nueva Dirección</h4>
                         <div>
                             <label class="block text-[15px] font-bold text-gray-600 mb-2">Calle *</label>
-                            <input type="text" x-model="nuevaDirData.calle" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#fd7e14] focus:outline-none">
+                            <input type="text" x-model="nuevaDirData.calle" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#15803d] focus:outline-none">
                         </div>
                         <div class="flex gap-4">
                             <div class="flex-1">
                                 <label class="block text-[15px] font-bold text-gray-600 mb-2">Manzana</label>
-                                <input type="text" x-model="nuevaDirData.manzana" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#fd7e14] focus:outline-none">
+                                <input type="text" x-model="nuevaDirData.manzana" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#15803d] focus:outline-none">
                             </div>
                             <div class="flex-1">
                                 <label class="block text-[15px] font-bold text-gray-600 mb-2">Lote</label>
-                                <input type="text" x-model="nuevaDirData.lote" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#fd7e14] focus:outline-none">
+                                <input type="text" x-model="nuevaDirData.lote" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#15803d] focus:outline-none">
                             </div>
                         </div>
                         <div>
                             <label class="block text-[15px] font-bold text-gray-600 mb-2">Colonia</label>
-                            <input type="text" x-model="nuevaDirData.colonia" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#fd7e14] focus:outline-none">
+                            <input type="text" x-model="nuevaDirData.colonia" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#15803d] focus:outline-none">
                         </div>
                         <div>
                             <label class="block text-[15px] font-bold text-gray-600 mb-2">Referencia</label>
-                            <textarea x-model="nuevaDirData.referencia" rows="2" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#fd7e14] focus:outline-none resize-none"></textarea>
+                            <textarea x-model="nuevaDirData.referencia" rows="2" class="w-full border border-gray-300 rounded-[8px] py-3 px-4 text-[16px] focus:border-[#15803d] focus:outline-none resize-none"></textarea>
                         </div>
                     </div>
 
@@ -2051,11 +2051,11 @@
 
             <div class="p-6 flex gap-4 bg-gray-50 border-t border-gray-200 shrink-0">
                 <button @click="modalCliente = false; nuevoClienteData = {nombre:'',apellido:'',telefono:''}; nuevaDirData = {calle:'',manzana:'',lote:'',colonia:'',referencia:''}; clienteFormVisible = false; dirFormVisible = false; clienteSeleccionado = null; direccionesCliente = []; dirSeleccionada = null; if(servicio === 4) modalEspecial = true;" class="flex-1 bg-white border border-gray-300 hover:bg-gray-100 text-gray-700 font-bold py-4 rounded-[8px] text-[18px] transition-colors">Cancelar / Volver</button>
-                <button x-show="!soloClienteMode" @click="confirmarDomicilio()" :disabled="!esDomicilioValido() || guardandoCliente" :class="!esDomicilioValido() || guardandoCliente ? 'bg-[#fd7e14]/55 text-white/85 cursor-not-allowed' : 'bg-[#fd7e14] hover:bg-[#e36b0c] text-white shadow-md'" class="flex-1 font-black py-4 rounded-[8px] text-[18px] transition-colors flex items-center justify-center gap-2">
+                <button x-show="!soloClienteMode" @click="confirmarDomicilio()" :disabled="!esDomicilioValido() || guardandoCliente" :class="!esDomicilioValido() || guardandoCliente ? 'bg-[#15803d]/55 text-white/85 cursor-not-allowed' : 'bg-[#15803d] hover:bg-[#166534] text-white shadow-md'" class="flex-1 font-black py-4 rounded-[8px] text-[18px] transition-colors flex items-center justify-center gap-2">
                     <svg x-show="guardandoCliente" class="animate-spin w-5 h-5 text-white" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path></svg>
                     <span x-text="guardandoCliente ? 'Guardando...' : 'Confirmar Dirección'"></span>
                 </button>
-                <button x-show="soloClienteMode" @click="confirmarSoloCliente()" :disabled="!esClienteValido()" :class="!esClienteValido() ? 'bg-[#17a2b8]/50 text-white/80 cursor-not-allowed' : 'bg-[#17a2b8] hover:bg-[#138496] text-white shadow-md'" class="flex-1 font-black py-4 rounded-[8px] text-[18px] transition-colors">Confirmar Cliente</button>
+                <button x-show="soloClienteMode" @click="confirmarSoloCliente()" :disabled="!esClienteValido()" :class="!esClienteValido() ? 'bg-[#eab308]/50 text-white/80 cursor-not-allowed' : 'bg-[#eab308] hover:bg-[#ca8a04] text-white shadow-md'" class="flex-1 font-black py-4 rounded-[8px] text-[18px] transition-colors">Confirmar Cliente</button>
             </div>
         </div>
     </div>
@@ -2063,7 +2063,7 @@
     <div x-show="modalEspecial" x-cloak class="fixed inset-0 bg-black/40 z-[100] flex items-center justify-center p-4 backdrop-blur-sm">
         <div class="bg-white rounded-[35px] shadow-2xl w-[500px] max-w-full flex flex-col overflow-hidden" @click.away="modalEspecial = false">
             
-            <div class="bg-[#17a2b8] p-6 flex justify-between items-center text-white relative">
+            <div class="bg-[#eab308] p-6 flex justify-between items-center text-white relative">
                 <h2 class="text-xl font-black italic uppercase tracking-tighter">Programar Pedido Especial</h2>
                 <button @click="modalEspecial = false" class="hover:rotate-90 transition-transform font-black text-2xl leading-none">&times;</button>
             </div>
@@ -2072,11 +2072,11 @@
                 <div class="grid grid-cols-2 gap-4">
                     <div>
                         <label class="block text-[10px] font-black text-slate-400 uppercase mb-1 italic">Fecha de Entrega *</label>
-                        <input type="date" x-model="espData.fecha" class="w-full border-2 border-slate-100 rounded-xl py-3 px-4 font-bold focus:border-[#17a2b8] outline-none transition-all">
+                        <input type="date" x-model="espData.fecha" class="w-full border-2 border-slate-100 rounded-xl py-3 px-4 font-bold focus:border-[#eab308] outline-none transition-all">
                     </div>
                     <div>
                         <label class="block text-[10px] font-black text-slate-400 uppercase mb-1 italic">Hora de Entrega *</label>
-                        <input type="time" x-model="espData.hora" class="w-full border-2 border-slate-100 rounded-xl py-3 px-4 font-bold focus:border-[#17a2b8] outline-none transition-all">
+                        <input type="time" x-model="espData.hora" class="w-full border-2 border-slate-100 rounded-xl py-3 px-4 font-bold focus:border-[#eab308] outline-none transition-all">
                     </div>
                 </div>
 
@@ -2092,9 +2092,9 @@
                     </div>
                     
                     <div x-show="!clienteSeleccionado && !clienteFormVisible" class="pos-special-client-row flex items-center gap-2">
-                        <input type="text" x-model="espData.nombre" placeholder="Nombre (Paso rápido)" class="pos-special-client-input flex-1 border-2 border-slate-200 rounded-xl py-3 px-4 font-bold text-sm focus:border-[#17a2b8] outline-none transition-all">
+                        <input type="text" x-model="espData.nombre" placeholder="Nombre (Paso rápido)" class="pos-special-client-input flex-1 border-2 border-slate-200 rounded-xl py-3 px-4 font-bold text-sm focus:border-[#eab308] outline-none transition-all">
                         <span class="pos-special-client-or text-sm font-bold text-slate-400 italic">Ó</span>
-                        <button @click="modalEspecial = false; abrirModalCliente(true);" class="pos-special-client-button bg-[#17a2b8] hover:bg-[#138496] text-white px-4 py-3 rounded-xl font-black text-[11px] uppercase tracking-wider flex items-center gap-1 shadow-sm whitespace-nowrap transition-colors">
+                        <button @click="modalEspecial = false; abrirModalCliente(true);" class="pos-special-client-button bg-[#eab308] hover:bg-[#ca8a04] text-white px-4 py-3 rounded-xl font-black text-[11px] uppercase tracking-wider flex items-center gap-1 shadow-sm whitespace-nowrap transition-colors">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
                             Buscar / Reg.
                         </button>
@@ -2104,8 +2104,8 @@
                 <div>
                     <label class="block text-[10px] font-black text-slate-400 uppercase mb-2 italic">Método de Entrega *</label>
                     <div class="grid grid-cols-2 gap-2">
-                        <button @click="espData.modo = 'recoger'" :class="espData.modo === 'recoger' ? 'bg-[#17a2b8] text-white shadow-inner' : 'bg-slate-100 text-slate-400 hover:bg-slate-200'" class="py-3 rounded-xl font-black uppercase text-[11px] italic transition-all">Recoger en Tienda</button>
-                        <button @click="espData.modo = 'domicilio';" :class="espData.modo === 'domicilio' ? 'bg-[#17a2b8] text-white shadow-inner' : 'bg-slate-100 text-slate-400 hover:bg-slate-200'" class="py-3 rounded-xl font-black uppercase text-[11px] italic transition-all">A Domicilio</button>
+                        <button @click="espData.modo = 'recoger'" :class="espData.modo === 'recoger' ? 'bg-[#eab308] text-white shadow-inner' : 'bg-slate-100 text-slate-400 hover:bg-slate-200'" class="py-3 rounded-xl font-black uppercase text-[11px] italic transition-all">Recoger en Tienda</button>
+                        <button @click="espData.modo = 'domicilio';" :class="espData.modo === 'domicilio' ? 'bg-[#eab308] text-white shadow-inner' : 'bg-slate-100 text-slate-400 hover:bg-slate-200'" class="py-3 rounded-xl font-black uppercase text-[11px] italic transition-all">A Domicilio</button>
                     </div>
                 </div>
 
@@ -2119,8 +2119,8 @@
                     <div x-show="clienteSeleccionado || clienteFormVisible" class="space-y-3">
                         <div x-show="direccionesCliente.length > 0 && !dirFormVisible" class="space-y-2 max-h-32 overflow-y-auto custom-scroll pr-1">
                             <template x-for="dir in direccionesCliente" :key="dir.id_direccion || dir.id_dir">
-                                <label class="flex items-start gap-2 p-2 bg-white rounded-lg border cursor-pointer transition-colors" :class="dirSeleccionada === (dir.id_direccion || dir.id_dir) ? 'border-[#17a2b8] shadow-sm' : 'border-cyan-100 hover:border-[#17a2b8]'">
-                                    <input type="radio" :value="dir.id_direccion || dir.id_dir" x-model="dirSeleccionada" class="mt-1 text-[#17a2b8] focus:ring-[#17a2b8]">
+                                <label class="flex items-start gap-2 p-2 bg-white rounded-lg border cursor-pointer transition-colors" :class="dirSeleccionada === (dir.id_direccion || dir.id_dir) ? 'border-[#eab308] shadow-sm' : 'border-cyan-100 hover:border-[#eab308]'">
+                                    <input type="radio" :value="dir.id_direccion || dir.id_dir" x-model="dirSeleccionada" class="mt-1 text-[#eab308] focus:ring-[#eab308]">
                                     <div class="text-[11px] leading-tight text-gray-700">
                                         <span class="font-bold block text-black" x-text="dir.calle || dir.Calle"></span>
                                         <span x-text="'Col: ' + (dir.colonia || dir.Colonia || '-')"></span>
@@ -2133,18 +2133,18 @@
                             El cliente no tiene direcciones guardadas.
                         </div>
 
-                        <button x-show="!dirFormVisible" @click="dirFormVisible = true; dirSeleccionada = null" type="button" class="w-full bg-white border border-[#17a2b8] text-[#17a2b8] font-bold py-2 rounded-lg text-[11px] uppercase transition-colors hover:bg-cyan-50">
+                        <button x-show="!dirFormVisible" @click="dirFormVisible = true; dirSeleccionada = null" type="button" class="w-full bg-white border border-[#eab308] text-[#eab308] font-bold py-2 rounded-lg text-[11px] uppercase transition-colors hover:bg-cyan-50">
                             + Agregar Nuevo Domicilio
                         </button>
 
                         <div x-show="dirFormVisible" class="bg-white p-3 rounded-lg border border-cyan-200 space-y-2">
-                            <input type="text" x-model="nuevaDirData.calle" placeholder="Calle *" class="w-full border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#17a2b8] outline-none">
+                            <input type="text" x-model="nuevaDirData.calle" placeholder="Calle *" class="w-full border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#eab308] outline-none">
                             <div class="flex gap-2">
-                                <input type="text" x-model="nuevaDirData.manzana" placeholder="Manzana" class="w-1/2 border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#17a2b8] outline-none">
-                                <input type="text" x-model="nuevaDirData.lote" placeholder="Lote" class="w-1/2 border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#17a2b8] outline-none">
+                                <input type="text" x-model="nuevaDirData.manzana" placeholder="Manzana" class="w-1/2 border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#eab308] outline-none">
+                                <input type="text" x-model="nuevaDirData.lote" placeholder="Lote" class="w-1/2 border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#eab308] outline-none">
                             </div>
-                            <input type="text" x-model="nuevaDirData.colonia" placeholder="Colonia" class="w-full border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#17a2b8] outline-none">
-                            <input type="text" x-model="nuevaDirData.referencia" placeholder="Referencia" class="w-full border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#17a2b8] outline-none">
+                            <input type="text" x-model="nuevaDirData.colonia" placeholder="Colonia" class="w-full border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#eab308] outline-none">
+                            <input type="text" x-model="nuevaDirData.referencia" placeholder="Referencia" class="w-full border border-gray-300 rounded py-1.5 px-2 text-[11px] focus:border-[#eab308] outline-none">
                             
                             <button @click="dirFormVisible = false" type="button" class="w-full bg-gray-100 hover:bg-gray-200 text-gray-600 font-bold py-1.5 rounded text-[10px] uppercase transition-colors">Cancelar Nueva Dirección</button>
                         </div>
@@ -2178,7 +2178,7 @@
                             <label class="w-20 text-[11px] font-black text-slate-500 uppercase">Transf. $</label>
                             <div class="flex-1 flex gap-2">
                                 <input type="number" step="0.1" min="0" x-model.number="espData.anticipo_transferencia" placeholder="0.00" class="w-1/2 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 text-lg font-black text-[#28a745] focus:outline-none focus:border-[#28a745] transition-colors">
-                                <input type="text" x-model="espData.referencia_transferencia" placeholder="Ref." class="w-1/2 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 text-sm font-bold text-slate-600 focus:outline-none focus:border-[#17a2b8] transition-colors">
+                                <input type="text" x-model="espData.referencia_transferencia" placeholder="Ref." class="w-1/2 bg-white border-2 border-slate-200 rounded-xl py-2 px-3 text-sm font-bold text-slate-600 focus:outline-none focus:border-[#eab308] transition-colors">
                             </div>
                         </div>
                     </div>
@@ -2193,7 +2193,7 @@
 
             <div class="p-6 bg-white border-t border-slate-50 flex gap-3 shadow-inner">
                 <button @click="modalEspecial = false" class="flex-1 font-black py-4 rounded-2xl text-[14px] uppercase italic text-slate-400 bg-slate-50 hover:bg-slate-100 transition-all">Cancelar</button>
-                <button @click="confirmarEspecial()" :disabled="!isEspValido() || isProcessing" :class="!isEspValido() || isProcessing ? 'bg-[#17a2b8]/50 text-white/80' : 'bg-[#17a2b8] hover:bg-[#138496] text-white shadow-xl'" class="flex-1 font-black py-4 rounded-2xl text-[14px] uppercase italic transition-all">
+                <button @click="confirmarEspecial()" :disabled="!isEspValido() || isProcessing" :class="!isEspValido() || isProcessing ? 'bg-[#eab308]/50 text-white/80' : 'bg-[#eab308] hover:bg-[#ca8a04] text-white shadow-xl'" class="flex-1 font-black py-4 rounded-2xl text-[14px] uppercase italic transition-all">
                     <span x-show="!isProcessing" x-text="id_venta_edit ? 'Actualizar Especial' : 'Programar Especial'"></span>
                     <span x-show="isProcessing">Guardando...</span>
                 </button>
@@ -2211,7 +2211,7 @@
             {{-- Header --}}
             <div class="flex items-center justify-between px-5 py-4 border-b border-white/[.06]">
                 <div class="flex items-center gap-3">
-                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#fd7e14] to-[#ffc107] flex items-center justify-center text-lg shrink-0">🍕</div>
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#15803d] to-[#ffc107] flex items-center justify-center text-lg shrink-0">🍕</div>
                     <div>
                         <h2 class="text-base font-black text-gray-100 leading-none">Seleccionar Mesa</h2>
                         <p class="text-[10px] text-gray-500 font-bold mt-0.5 uppercase tracking-widest">Toca una mesa libre</p>
@@ -2220,7 +2220,7 @@
                 <div class="flex items-center gap-4">
                     <div class="flex items-center gap-3 text-[10px] font-bold text-gray-500 uppercase tracking-wide">
                         <span class="flex items-center gap-1.5"><span class="inline-block w-2.5 h-2.5 rounded-full bg-green-400 opacity-70"></span>Libre</span>
-                        <span class="flex items-center gap-1.5"><span class="inline-block w-2.5 h-2.5 rounded-full bg-orange-400"></span>Ocupada</span>
+                        <span class="flex items-center gap-1.5"><span class="inline-block w-2.5 h-2.5 rounded-full bg-green-700"></span>Ocupada</span>
                     </div>
                     <button @click="modalSelectorMesa = false" class="w-8 h-8 rounded-xl bg-white/[.07] hover:bg-white/[.12] flex items-center justify-center transition-colors">
                         <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
@@ -2254,7 +2254,7 @@
                              :class="estadoMesas[{{ $num }}] ? 'ocupada' : 'libre'"
                              @click="seleccionarMesa({{ $num }})">
                             <div class="pos-mesa-inner">
-                                <div class="pos-mesa-dot" :class="estadoMesas[{{ $num }}] ? 'bg-orange-400' : 'bg-green-400 opacity-70'"></div>
+                                <div class="pos-mesa-dot" :class="estadoMesas[{{ $num }}] ? 'bg-green-700' : 'bg-green-400 opacity-70'"></div>
                                 <span class="pos-mesa-num">{{ $num }}</span>
                                 <template x-if="estadoMesas[{{ $num }}]">
                                     <span class="pos-mesa-sub" x-text="estadoMesas[{{ $num }}].nombreClie || 'Ocupada'"></span>
@@ -2274,7 +2274,7 @@
     <div x-show="modalCortesia" x-cloak class="fixed inset-0 bg-black/60 z-[150] flex items-center justify-center p-4 backdrop-blur-sm"
          @keydown.enter.window="if(modalCortesia) confirmarCortesia()">
         <div class="bg-white rounded-2xl shadow-2xl w-[380px]" @click.away="modalCortesia = false; _pendingCortesia = null;">
-            <div class="bg-amber-500 p-5 rounded-t-2xl flex justify-between items-center text-white">
+            <div class="bg-green-800 p-5 rounded-t-2xl flex justify-between items-center text-white">
                 <div>
                     <p class="text-[10px] font-black uppercase tracking-widest opacity-80">Autorización Requerida</p>
                     <h3 class="font-black text-[18px] uppercase italic tracking-wide leading-tight">Aplicar Descuento</h3>
@@ -2292,7 +2292,7 @@
                            x-model="cortesiaPassInput"
                            @keydown.enter="confirmarCortesia()"
                            placeholder="Contraseña..."
-                           class="w-full border-2 border-gray-200 rounded-xl py-3 px-4 text-[14px] font-bold focus:outline-none focus:border-amber-400 transition-colors">
+                           class="w-full border-2 border-gray-200 rounded-xl py-3 px-4 text-[14px] font-bold focus:outline-none focus:border-green-700 transition-colors">
                     <p x-show="cortesiaPassError" x-text="cortesiaPassError" class="text-red-500 text-xs font-bold mt-2" x-cloak></p>
                 </div>
             </div>
@@ -2302,7 +2302,7 @@
                     Cancelar
                 </button>
                 <button @click="confirmarCortesia()"
-                        class="flex-1 font-black bg-amber-500 hover:bg-amber-600 text-white rounded-xl py-3 uppercase italic tracking-wide transition-colors">
+                        class="flex-1 font-black bg-green-800 hover:bg-green-900 text-white rounded-xl py-3 uppercase italic tracking-wide transition-colors">
                     Confirmar
                 </button>
             </div>
@@ -2394,9 +2394,9 @@
                         </label>
                     </div>
 
-                    <div x-show="cortesia !== 100" class="mt-4 p-3 rounded-xl border flex justify-between items-center transition-colors" :class="faltaPagar() === 0 ? 'bg-green-50 border-green-200' : (faltaPagar() < 0 ? 'bg-red-50 border-red-200' : 'bg-orange-50 border-orange-200')">
-                        <span class="text-[11px] font-black uppercase" :class="faltaPagar() === 0 ? 'text-green-700' : (faltaPagar() < 0 ? 'text-red-700' : 'text-orange-700')" x-text="faltaPagar() > 0 ? 'Falta Cobrar:' : (faltaPagar() < 0 ? 'Excede:' : 'Completado')"></span>
-                        <span class="text-xl font-black" :class="faltaPagar() === 0 ? 'text-green-700' : (faltaPagar() < 0 ? 'text-red-700' : 'text-orange-700')" x-text="Math.abs(faltaPagar()).toFixed(2)"></span>
+                    <div x-show="cortesia !== 100" class="mt-4 p-3 rounded-xl border flex justify-between items-center transition-colors" :class="faltaPagar() === 0 ? 'bg-green-50 border-green-200' : (faltaPagar() < 0 ? 'bg-red-50 border-red-200' : 'bg-green-50 border-green-200')">
+                        <span class="text-[11px] font-black uppercase" :class="faltaPagar() === 0 ? 'text-green-700' : (faltaPagar() < 0 ? 'text-red-700' : 'text-green-800')" x-text="faltaPagar() > 0 ? 'Falta Cobrar:' : (faltaPagar() < 0 ? 'Excede:' : 'Completado')"></span>
+                        <span class="text-xl font-black" :class="faltaPagar() === 0 ? 'text-green-700' : (faltaPagar() < 0 ? 'text-red-700' : 'text-green-800')" x-text="Math.abs(faltaPagar()).toFixed(2)"></span>
                     </div>
                 </div>
 
@@ -2640,9 +2640,9 @@
                     const colors = {
                         package: { main: '#ffc107', text: '#111827', soft: '#fff8db', deleteBg: 'rgba(255,255,255,0.22)', deleteText: '#7a5200' },
                         magno: { main: '#343a40', text: '#ffffff', soft: '#f1f5f9', deleteBg: 'rgba(255,255,255,0.16)', deleteText: '#ffffff' },
-                        rectangular: { main: '#fd7e14', text: '#ffffff', soft: '#fff4e8', deleteBg: 'rgba(255,255,255,0.18)', deleteText: '#ffffff' },
-                        barra: { main: '#17a2b8', text: '#ffffff', soft: '#e9fbfd', deleteBg: 'rgba(255,255,255,0.18)', deleteText: '#ffffff' },
-                        drink: { main: '#17a2b8', text: '#ffffff', soft: '#e9fbfd', deleteBg: 'rgba(255,255,255,0.18)', deleteText: '#ffffff' },
+                        rectangular: { main: '#15803d', text: '#ffffff', soft: '#fff4e8', deleteBg: 'rgba(255,255,255,0.18)', deleteText: '#ffffff' },
+                        barra: { main: '#eab308', text: '#ffffff', soft: '#e9fbfd', deleteBg: 'rgba(255,255,255,0.18)', deleteText: '#ffffff' },
+                        drink: { main: '#eab308', text: '#ffffff', soft: '#e9fbfd', deleteBg: 'rgba(255,255,255,0.18)', deleteText: '#ffffff' },
                         snack: { main: '#3b82f6', text: '#ffffff', soft: '#eff6ff', deleteBg: 'rgba(255,255,255,0.18)', deleteText: '#ffffff' },
                         default: { main: '#cbd5e1', text: '#212529', soft: '#ffffff', deleteBg: '#fee2e2', deleteText: '#dc3545' }
                     };
@@ -3204,7 +3204,7 @@
                     }
 
                     this.addPizzaToMainCart({ 
-                        db_id: this.ingTam.id_tamañop, 
+                        db_id: this.ingTam.id_tamano_pizza, 
                         col: 'id_pizza', 
                         tipo: 'piz_ing', 
                         nombre_base: nomFull, 
@@ -3745,7 +3745,7 @@ procesarOrdenFinal(esAbierta = false) {
     const ticketWidth = 420, ticketHeight = 700;
     const ticketLeft = Math.round((window.screen.width / 2) - (ticketWidth / 2));
     const ticketTop  = Math.round((window.screen.height / 2) - (ticketHeight / 2));
-    let ticketWindow = window.open('about:blank', 'TicketPizzetos', `width=${ticketWidth},height=${ticketHeight},left=${ticketLeft},top=${ticketTop},menubar=no,toolbar=no,location=no,status=no,scrollbars=yes`);
+    let ticketWindow = window.open('about:blank', 'TicketRoger Pizzas', `width=${ticketWidth},height=${ticketHeight},left=${ticketLeft},top=${ticketTop},menubar=no,toolbar=no,location=no,status=no,scrollbars=yes`);
 
     fetch("{{ route('ventas.pos.store') }}", {
         method: 'POST',
@@ -3798,7 +3798,7 @@ procesarOrdenFinal(esAbierta = false) {
             } else {
                 // Fallback por si la ventana fue cerrada o bloqueada
                 const w = 420, h = 700;
-                window.open(urlTicket, 'TicketPizzetos', `width=${w},height=${h},left=${Math.round((screen.width-w)/2)},top=${Math.round((screen.height-h)/2)},menubar=no,toolbar=no,location=no,status=no,scrollbars=yes`);
+                window.open(urlTicket, 'TicketRoger Pizzas', `width=${w},height=${h},left=${Math.round((screen.width-w)/2)},top=${Math.round((screen.height-h)/2)},menubar=no,toolbar=no,location=no,status=no,scrollbars=yes`);
             }
             
             if(this.id_venta_edit) {

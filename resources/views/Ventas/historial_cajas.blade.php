@@ -55,7 +55,7 @@
                     <td class="px-8 py-6 text-center">
                         {{-- BOTÓN PDF CON POPUP --}}
                         <button @click="imprimirCortePop({{ $c->id_caja }})" 
-                           class="inline-flex items-center gap-2 bg-white border-2 border-slate-100 hover:border-amber-400 hover:text-amber-600 text-slate-400 px-5 py-2.5 rounded-2xl shadow-sm text-[10px] font-black uppercase italic transition-all group-hover:scale-105 active:scale-95">
+                           class="inline-flex items-center gap-2 bg-white border-2 border-slate-100 hover:border-green-700 hover:text-amber-600 text-slate-400 px-5 py-2.5 rounded-2xl shadow-sm text-[10px] font-black uppercase italic transition-all group-hover:scale-105 active:scale-95">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
                             Ver Reporte
                         </button>
@@ -72,7 +72,7 @@
         @endif
     </div>
     
-    <div class="mt-8 pizzetos-pagination">
+    <div class="mt-8 roger_pizzas-pagination">
         {{ $cajas->links() }} 
     </div>
 </div>
@@ -99,7 +99,7 @@
 
 <style>
     /* Personalización de la paginación de Laravel */
-    .pizzetos-pagination nav div div p { font-weight: 900 !important; font-style: italic !important; text-transform: uppercase !important; font-size: 10px !important; }
-    .pizzetos-pagination nav { border-radius: 20px !important; overflow: hidden !important; }
+    .roger_pizzas-pagination nav div div p { font-weight: 900 !important; font-style: italic !important; text-transform: uppercase !important; font-size: 10px !important; }
+    .roger_pizzas-pagination nav { border-radius: 20px !important; overflow: hidden !important; }
 </style>
 @endsection
